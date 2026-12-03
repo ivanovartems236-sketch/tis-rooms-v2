@@ -17,6 +17,94 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:62e0d6bc67318b46d0dd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T173500
+DTEND;TZID=Europe/Moscow:20261123T191000
+SUMMARY:Энерго- и ресурсосбережение в систем
+ е ЖКХ (Лекция)
+LOCATION:К-201
+DESCRIPTION:6 пара · Макеенко И.П. · группы: З-Сж-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:5112862e4158c571791f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T155000
+DTEND;TZID=Europe/Moscow:20261124T172500
+SUMMARY:Экономический анализ деятельности с
+ ервисного предприятия (Лекция)
+LOCATION:К-208
+DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Сж-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:17a7606074fda5bd192c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T155000
+DTEND;TZID=Europe/Moscow:20261125T172500
+SUMMARY:Проектирование услуг на предприятия
+ х сервиса (Лекция)
+LOCATION:К-607
+DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Сж-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:ee726298f4e5a71d143f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T173500
+DTEND;TZID=Europe/Moscow:20261125T191000
+SUMMARY:Проектирование услуг на предприятия
+ х сервиса (Практика)
+LOCATION:К-208
+DESCRIPTION:6 пара · Субботин А.Е. / Лазарева Н.В.
+  · группы: З-Сж-231
+END:VEVENT
+BEGIN:VEVENT
+UID:8982f738e3f83bc4a825@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T140500
+DTEND;TZID=Europe/Moscow:20261126T154000
+SUMMARY:Управление качеством услуг сервиса (
+ Лекция)
+LOCATION:К-208
+DESCRIPTION:4 пара · Семенова Л.В. · группы: З-Сж-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:2eaeeba9b59a4540434d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T155000
+DTEND;TZID=Europe/Moscow:20261127T172500
+SUMMARY:Экономический анализ деятельности с
+ ервисного предприятия (Практика)
+LOCATION:К-607
+DESCRIPTION:5 пара · Ламанов С.Г. / Лазарева Н.В. 
+ · группы: З-Сж-231
+END:VEVENT
+BEGIN:VEVENT
+UID:9d22d10c48c5f2ea213c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T173500
+DTEND;TZID=Europe/Moscow:20261127T191000
+SUMMARY:Эксплуатация и обслуживание многокв
+ артирных домов (Лекция)
+LOCATION:К-205
+DESCRIPTION:6 пара · Макеенко И.П. · группы: З-Сж-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:d4d29756cddbd4474eb3@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T101500
+DTEND;TZID=Europe/Moscow:20261128T115000
+SUMMARY:Управление многоквартирными домами 
+ (Лекция)
+LOCATION:К-201
+DESCRIPTION:2 пара · Макеенко И.П. · группы: З-Сж-
+ 231
+END:VEVENT
+BEGIN:VEVENT
 UID:f34da83dba1fd82d9e87@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261130T155000
@@ -93,90 +181,87 @@ DESCRIPTION:1 пара · Макеенко И.П. · группы: З-Сж-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:84172b05a3cb91e3c113@tis-rooms
+UID:ad138af2329b06a9ba91@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T173500
-DTEND;TZID=Europe/Moscow:20261207T191000
-SUMMARY:Энерго- и ресурсосбережение в систем
- е ЖКХ (Лекция)
+DTSTART;TZID=Europe/Moscow:20261207T140500
+DTEND;TZID=Europe/Moscow:20261207T154000
+SUMMARY:Экспертиза и диагностика объектов и 
+ систем сервиса (Лекция)
+LOCATION:К-204
+DESCRIPTION:4 пара · Ториков А.В. · группы: З-Сж-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:65970e1543c4d5364ca5@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261208T140500
+DTEND;TZID=Europe/Moscow:20261208T154000
+SUMMARY:Инфраструктура предприятий сервиса 
+ (Лекция)
+LOCATION:К-607
+DESCRIPTION:4 пара · Фурсов В.А. · группы: З-Сж-231
+END:VEVENT
+BEGIN:VEVENT
+UID:393c242919242a3c30b3@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261209T140500
+DTEND;TZID=Europe/Moscow:20261209T154000
+SUMMARY:Инновации в сервисе (Лекция)
 LOCATION:К-201
-DESCRIPTION:6 пара · Макеенко И.П. · группы: З-Сж-
+DESCRIPTION:4 пара · Фурсов В.А. · группы: З-Сж-231
+END:VEVENT
+BEGIN:VEVENT
+UID:4971494c1d1f5166d851@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261210T122000
+DTEND;TZID=Europe/Moscow:20261210T135500
+SUMMARY:экз.Управление многоквартирными дом
+ ами
+LOCATION:К-602
+DESCRIPTION:3 пара · Макеенко И.П. · группы: З-Сж-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:ff325f120890c5009216@tis-rooms
+UID:08c10f0b8935e5346b6f@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T155000
-DTEND;TZID=Europe/Moscow:20261208T172500
-SUMMARY:Экономический анализ деятельности с
- ервисного предприятия (Лекция)
-LOCATION:К-208
-DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Сж-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:dc75651586d2a782d17e@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T155000
-DTEND;TZID=Europe/Moscow:20261209T172500
-SUMMARY:Проектирование услуг на предприятия
- х сервиса (Лекция)
+DTSTART;TZID=Europe/Moscow:20261211T101500
+DTEND;TZID=Europe/Moscow:20261211T115000
+SUMMARY:экз.Экономический анализ деятельнос
+ ти сервисного предприятия
 LOCATION:К-607
-DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Сж-
+DESCRIPTION:2 пара · Лазарева Н.В. · группы: З-Сж-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:a59d9acfe2f98f955b5c@tis-rooms
+UID:3fc525e884686b0a5aad@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T173500
-DTEND;TZID=Europe/Moscow:20261209T191000
-SUMMARY:Проектирование услуг на предприятия
- х сервиса (Практика)
-LOCATION:К-208
-DESCRIPTION:6 пара · Субботин А.Е. / Лазарева Н.В.
-  · группы: З-Сж-231
-END:VEVENT
-BEGIN:VEVENT
-UID:beeb53a1fa1b592776c2@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T140500
-DTEND;TZID=Europe/Moscow:20261210T154000
-SUMMARY:Управление качеством услуг сервиса (
- Лекция)
-LOCATION:К-208
-DESCRIPTION:4 пара · Семенова Л.В. · группы: З-Сж-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:41adbde02c8ae8dd067b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T155000
-DTEND;TZID=Europe/Moscow:20261211T172500
-SUMMARY:Экономический анализ деятельности с
- ервисного предприятия (Практика)
+DTSTART;TZID=Europe/Moscow:20261211T122000
+DTEND;TZID=Europe/Moscow:20261211T135500
+SUMMARY:экз.Экономический анализ деятельнос
+ ти сервисного предприятия
 LOCATION:К-607
-DESCRIPTION:5 пара · Ламанов С.Г. / Лазарева Н.В. 
- · группы: З-Сж-231
-END:VEVENT
-BEGIN:VEVENT
-UID:6691bbf479eb54b743ca@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T173500
-DTEND;TZID=Europe/Moscow:20261211T191000
-SUMMARY:Эксплуатация и обслуживание многокв
- артирных домов (Лекция)
-LOCATION:К-205
-DESCRIPTION:6 пара · Макеенко И.П. · группы: З-Сж-
+DESCRIPTION:3 пара · Лазарева Н.В. · группы: З-Сж-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:695b26ea6b274e915906@tis-rooms
+UID:a8c3f12bf55962549ee8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T140500
+DTEND;TZID=Europe/Moscow:20261211T154000
+SUMMARY:экз.Экономический анализ деятельнос
+ ти сервисного предприятия
+LOCATION:К-607
+DESCRIPTION:4 пара · Лазарева Н.В. · группы: З-Сж-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:2d38d113c59770d813ca@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261212T101500
 DTEND;TZID=Europe/Moscow:20261212T115000
-SUMMARY:Управление многоквартирными домами 
- (Лекция)
-LOCATION:К-201
+SUMMARY:зач.Энерго- и ресурсосбережение в си
+ стеме ЖКХ
+LOCATION:К-205
 DESCRIPTION:2 пара · Макеенко И.П. · группы: З-Сж-
  231
 END:VEVENT

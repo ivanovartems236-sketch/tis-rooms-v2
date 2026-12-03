@@ -17,142 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:26d3fa2b2b704c3c2cee@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T101500
-DTEND;TZID=Europe/Moscow:20261116T115000
-SUMMARY:Автоэксплуатационные материалы (Пра
- ктика)
-LOCATION:К-204
-DESCRIPTION:2 пара · Субботин А.Е. / Ториков А.В. 
- · группы: О-Ст-241
-END:VEVENT
-BEGIN:VEVENT
-UID:99c09285795c07024dc3@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T122000
-DTEND;TZID=Europe/Moscow:20261117T135500
-SUMMARY:Управление качеством услуг сервиса (
- Практика)
-LOCATION:К-201
-DESCRIPTION:3 пара · Ториков А.В. · группы: О-Сж-23
- 1\, О-Сп-231\, О-Ст-231
-END:VEVENT
-BEGIN:VEVENT
-UID:67e2cf68802fc02226c5@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T140500
-DTEND;TZID=Europe/Moscow:20261117T154000
-SUMMARY:География (Лекция)
-LOCATION:К-204
-DESCRIPTION:4 пара · Ториков А.В. · группы: О-Одл-
- 9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:a7a45b550d9d4f2c3e10@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T155000
-DTEND;TZID=Europe/Moscow:20261117T172500
-SUMMARY:Особые условия технической эксплуат
- ации и экологическая безопасность автом
- обилей (Практика)
-LOCATION:К-205
-DESCRIPTION:5 пара · Ториков А.В. · группы: О-МСТ-
- 251
-END:VEVENT
-BEGIN:VEVENT
-UID:a851783ce95ad8f62cda@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T083000
-DTEND;TZID=Europe/Moscow:20261118T100500
-SUMMARY:Организация производства и технолог
- ии обслуживания на предприятиях сервиса
-  (по отраслям) (Лекция)
-LOCATION:К-201
-DESCRIPTION:1 пара · Ториков А.В. · группы: О-Ст-24
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:b61f520d984f7378d04f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T101500
-DTEND;TZID=Europe/Moscow:20261119T115000
-SUMMARY:Электрооборудование и электронные с
- истемы автомобиля (Практика)
-LOCATION:К-204
-DESCRIPTION:2 пара · Ториков А.В. · группы: О-Ст-24
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:d5ae12ff8e13c906e923@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T122000
-DTEND;TZID=Europe/Moscow:20261119T135500
-SUMMARY:Техническая диагностика систем и ус
- тройств автомобилей (Практика)
-LOCATION:К-208
-DESCRIPTION:3 пара · Ториков А.В. · группы: О-Ст-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:8dc296adc469420131fa@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T140500
-DTEND;TZID=Europe/Moscow:20261119T154000
-SUMMARY:Организация технического обслужива
- ния и ремонта энергетического оборудова
- ния (Практика)
-LOCATION:К-201
-DESCRIPTION:4 пара · Ториков А.В. · группы: О-МСЭ-
- 251
-END:VEVENT
-BEGIN:VEVENT
-UID:498e2914505a86e09895@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T155000
-DTEND;TZID=Europe/Moscow:20261119T172500
-SUMMARY:Теория и модели организации сервиса 
- энергетического оборудования (Практика)
-LOCATION:К-201
-DESCRIPTION:5 пара · Ториков А.В. · группы: О-МСЭ-
- 251
-END:VEVENT
-BEGIN:VEVENT
-UID:c78e46560b817bbd78f0@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T173500
-DTEND;TZID=Europe/Moscow:20261119T191000
-SUMMARY:Современные технологии повышения ра
- ботоспособности и восстановления детал
- ей автомобилей (Практика)
-LOCATION:К-208
-DESCRIPTION:6 пара · Ториков А.В. · группы: О-МСТ-
- 251
-END:VEVENT
-BEGIN:VEVENT
-UID:bf0a07badd06d2ad67cd@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T101500
-DTEND;TZID=Europe/Moscow:20261120T115000
-SUMMARY:Электрооборудование и электронные с
- истемы автомобиля (Лекция)
-LOCATION:К-204
-DESCRIPTION:2 пара · Ториков А.В. · группы: О-Ст-24
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:f51cc8382588181d7e7f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T122000
-DTEND;TZID=Europe/Moscow:20261120T135500
-SUMMARY:Организация производства и технолог
- ии обслуживания на предприятиях сервиса
-  (по отраслям) (Практика)
-LOCATION:К-204
-DESCRIPTION:3 пара · Ториков А.В. · группы: О-Ст-24
- 1
-END:VEVENT
-BEGIN:VEVENT
 UID:5105cf31c0bb84844659@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261123T083000
@@ -186,6 +50,17 @@ DESCRIPTION:3 пара · Ториков А.В. · группы: О-Ст-24
  1
 END:VEVENT
 BEGIN:VEVENT
+UID:f51e91112bd371d08155@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T140500
+DTEND;TZID=Europe/Moscow:20261123T154000
+SUMMARY:Техническая диагностика систем и ус
+ тройств автомобилей (Лекция)
+LOCATION:К-602
+DESCRIPTION:4 пара · Ториков А.В. · группы: З-Ст-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
 UID:f2b1a37480b65617b453@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261123T155000
@@ -194,6 +69,16 @@ SUMMARY:Инновации в сервисе (Практика)
 LOCATION:К-208
 DESCRIPTION:5 пара · Ториков А.В. · группы: О-Сж-23
  1\, О-Сп-231\, О-Ст-231\, ОЗ-Сп-231
+END:VEVENT
+BEGIN:VEVENT
+UID:4d284644f0a66dd67d6f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T173500
+DTEND;TZID=Europe/Moscow:20261123T191000
+SUMMARY:Туристско-рекреационное проектиров
+ ание (Лекция)
+LOCATION:К-204
+DESCRIPTION:6 пара · Ториков А.В. · группы: З-Т-231
 END:VEVENT
 BEGIN:VEVENT
 UID:8e3849caae4ac664a424@tis-rooms
@@ -227,6 +112,30 @@ DESCRIPTION:3 пара · Ториков А.В. · группы: О-Одл-
  9-261\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 BEGIN:VEVENT
+UID:7879144eebcea7bf1d98@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T140500
+DTEND;TZID=Europe/Moscow:20261124T154000
+SUMMARY:Организация технического обслужива
+ ния и ремонта подстанций электрических 
+ сетей (Лекция)
+LOCATION:К-204
+DESCRIPTION:4 пара · Ториков А.В. · группы: З-Сэ-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:36cbb0563eb066cbe040@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T173500
+DTEND;TZID=Europe/Moscow:20261124T191000
+SUMMARY:Организация технического обслужива
+ ния и ремонта подстанций электрических 
+ сетей (Практика)
+LOCATION:К-205
+DESCRIPTION:6 пара · Ториков А.В. · группы: З-Сэ-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
 UID:0040f832aabafd886c14@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261125T083000
@@ -256,6 +165,17 @@ DTEND;TZID=Europe/Moscow:20261125T135500
 SUMMARY:Введение в профессию (Практика)
 LOCATION:К-201
 DESCRIPTION:3 пара · Ториков А.В. · группы: О-Ст-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:d313a698f44fc4c56957@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T140500
+DTEND;TZID=Europe/Moscow:20261125T154000
+SUMMARY:Техническая диагностика систем и ус
+ тройств автомобилей (Практика)
+LOCATION:К-607
+DESCRIPTION:4 пара · Ториков А.В. · группы: З-Ст-23
  1
 END:VEVENT
 BEGIN:VEVENT
@@ -393,6 +313,16 @@ SUMMARY:Теория и модели организации сервиса
 LOCATION:К-208
 DESCRIPTION:6 пара · Ториков А.В. · группы: О-МСЭ-
  251
+END:VEVENT
+BEGIN:VEVENT
+UID:8a01a70c7233b8a0df56@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T101500
+DTEND;TZID=Europe/Moscow:20261128T115000
+SUMMARY:Туристско-рекреационное проектиров
+ ание (Практика)
+LOCATION:К-204
+DESCRIPTION:2 пара · Ториков А.В. · группы: З-Т-231
 END:VEVENT
 BEGIN:VEVENT
 UID:9a491432ba1b3ca7d325@tis-rooms
@@ -573,69 +503,14 @@ DESCRIPTION:1 пара · Ториков А.В. · группы: З-Ст-23
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:4ab0e8d63bee8d34e05f@tis-rooms
+UID:4f5ac262dea26c00ab97@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261207T140500
 DTEND;TZID=Europe/Moscow:20261207T154000
-SUMMARY:Техническая диагностика систем и ус
- тройств автомобилей (Лекция)
-LOCATION:К-602
-DESCRIPTION:4 пара · Ториков А.В. · группы: З-Ст-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:dbbbdc0aeebb33276457@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T173500
-DTEND;TZID=Europe/Moscow:20261207T191000
-SUMMARY:Туристско-рекреационное проектиров
- ание (Лекция)
+SUMMARY:Экспертиза и диагностика объектов и 
+ систем сервиса (Лекция)
 LOCATION:К-204
-DESCRIPTION:6 пара · Ториков А.В. · группы: З-Т-231
-END:VEVENT
-BEGIN:VEVENT
-UID:858d9592133d147cfdfd@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T140500
-DTEND;TZID=Europe/Moscow:20261208T154000
-SUMMARY:Организация технического обслужива
- ния и ремонта подстанций электрических 
- сетей (Лекция)
-LOCATION:К-204
-DESCRIPTION:4 пара · Ториков А.В. · группы: З-Сэ-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:ec218695ae154f602823@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T173500
-DTEND;TZID=Europe/Moscow:20261208T191000
-SUMMARY:Организация технического обслужива
- ния и ремонта подстанций электрических 
- сетей (Практика)
-LOCATION:К-205
-DESCRIPTION:6 пара · Ториков А.В. · группы: З-Сэ-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:81df167dadc0ef8869c7@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T140500
-DTEND;TZID=Europe/Moscow:20261209T154000
-SUMMARY:Техническая диагностика систем и ус
- тройств автомобилей (Практика)
-LOCATION:К-607
-DESCRIPTION:4 пара · Ториков А.В. · группы: З-Ст-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:cb03e6b5d2b09207d409@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T101500
-DTEND;TZID=Europe/Moscow:20261212T115000
-SUMMARY:Туристско-рекреационное проектиров
- ание (Практика)
-LOCATION:К-204
-DESCRIPTION:2 пара · Ториков А.В. · группы: З-Т-231
+DESCRIPTION:4 пара · Ториков А.В. · группы: З-Сж-23
+ 1\, З-Сп-231\, З-Ст-231\, З-Сэ-231
 END:VEVENT
 END:VCALENDAR

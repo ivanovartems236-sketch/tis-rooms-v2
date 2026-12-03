@@ -17,50 +17,15 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:01707705451b6a634edd@tis-rooms
+UID:e6f396cab42e029288c5@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T101500
-DTEND;TZID=Europe/Moscow:20261118T115000
-SUMMARY:Конструкторско-технологическая под
- готовка производства (Лаб.)
-LOCATION:В-301
-DESCRIPTION:2 пара · Целиковская О.С. / Дрофа Е.А.
-  · группы: О-Ки-231
-END:VEVENT
-BEGIN:VEVENT
-UID:e4592f2875adf988b352@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T122000
-DTEND;TZID=Europe/Moscow:20261118T135500
-SUMMARY:Конструкторско-технологическая под
- готовка производства (Лаб.)
-LOCATION:В-301
-DESCRIPTION:3 пара · Целиковская О.С. / Дрофа Е.А.
-  · группы: О-Ки-231
-END:VEVENT
-BEGIN:VEVENT
-UID:10f8f16f1d2200b28371@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T140500
-DTEND;TZID=Europe/Moscow:20261118T154000
-SUMMARY:Моделирование и оптимизация процесс
- ов проектирования изделий легкой промыш
- ленности (Практика)
+DTSTART;TZID=Europe/Moscow:20261125T140500
+DTEND;TZID=Europe/Moscow:20261125T154000
+SUMMARY:Особенности проектирования одежды п
+ о индивидуальным заказам (Практика)
 LOCATION:К-503
 DESCRIPTION:4 пара · Целиковская О.С. / Приходче
- нко О.В. · группы: О-МКИ-261
-END:VEVENT
-BEGIN:VEVENT
-UID:51ecd1e8ffb07acfce02@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T155000
-DTEND;TZID=Europe/Moscow:20261118T172500
-SUMMARY:Моделирование и оптимизация процесс
- ов проектирования изделий легкой промыш
- ленности (Практика)
-LOCATION:К-503
-DESCRIPTION:5 пара · Целиковская О.С. / Приходче
- нко О.В. · группы: О-МКИ-261
+ нко О.В. · группы: З-Ки-231
 END:VEVENT
 BEGIN:VEVENT
 UID:3c2ace7d335eae73dc10@tis-rooms
@@ -118,16 +83,5 @@ SUMMARY:Конструкторско-технологическая под
 LOCATION:К-503
 DESCRIPTION:3 пара · Целиковская О.С. / Дрофа Е.А.
   · группы: З-Ки-231
-END:VEVENT
-BEGIN:VEVENT
-UID:f3ae4a7e977ea72f504b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T140500
-DTEND;TZID=Europe/Moscow:20261209T154000
-SUMMARY:Особенности проектирования одежды п
- о индивидуальным заказам (Практика)
-LOCATION:К-503
-DESCRIPTION:4 пара · Целиковская О.С. / Приходче
- нко О.В. · группы: З-Ки-231
 END:VEVENT
 END:VCALENDAR

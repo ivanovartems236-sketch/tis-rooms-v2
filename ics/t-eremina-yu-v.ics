@@ -17,27 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dbd1676fada20168f6b2@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T101500
-DTEND;TZID=Europe/Moscow:20261116T115000
-SUMMARY:Композиция костюма (Лаб.)
-LOCATION:В-301
-DESCRIPTION:2 пара · Еремина Ю.В. · группы: О-Ки-24
- 1\, ОЗ-Ки-241
-END:VEVENT
-BEGIN:VEVENT
-UID:1f31061310d2c0dfc14e@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T122000
-DTEND;TZID=Europe/Moscow:20261118T135500
-SUMMARY:Основы инженерного творчества (Прак
- тика)
-LOCATION:К-301
-DESCRIPTION:3 пара · Еремина Ю.В. · группы: О-Тм-26
- 1
-END:VEVENT
-BEGIN:VEVENT
 UID:b5f4a9fcb599603ded2f@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261123T101500
@@ -65,6 +44,27 @@ DTEND;TZID=Europe/Moscow:20261123T154000
 SUMMARY:Композиция костюма (Практика)
 LOCATION:В-301
 DESCRIPTION:4 пара · Еремина Ю.В. · группы: О-Ки-24
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:7607263ee361934b5d77@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T155000
+DTEND;TZID=Europe/Moscow:20261123T172500
+SUMMARY:"САПР одежды ""Грация""" (Лекция)
+LOCATION:В-202
+DESCRIPTION:5 пара · Еремина Ю.В. · группы: З-Ки-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:6d486b18e8a052ece80c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T101500
+DTEND;TZID=Europe/Moscow:20261124T115000
+SUMMARY:Проектирование изделий легкой промы
+ шленности в САПР (Лекция)
+LOCATION:В-202
+DESCRIPTION:2 пара · Еремина Ю.В. · группы: З-Ки-23
  1
 END:VEVENT
 BEGIN:VEVENT
@@ -149,6 +149,16 @@ DESCRIPTION:4 пара · Еремина Ю.В. · группы: О-Тм-26
  1
 END:VEVENT
 BEGIN:VEVENT
+UID:c20a5af8b59a5cf593ca@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T155000
+DTEND;TZID=Europe/Moscow:20261127T172500
+SUMMARY:"САПР одежды ""Грация""" (Практика)
+LOCATION:В-202
+DESCRIPTION:5 пара · Еремина Ю.В. · группы: З-Ки-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
 UID:35ea02e0757d920eb9a3@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261130T101500
@@ -212,32 +222,22 @@ DESCRIPTION:5 пара · Еремина Ю.В. · группы: З-Ки-23
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:b14f413597bc5530a40b@tis-rooms
+UID:e72bae3b6627de71d7cb@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T155000
-DTEND;TZID=Europe/Moscow:20261207T172500
-SUMMARY:"САПР одежды ""Грация""" (Лекция)
-LOCATION:В-202
-DESCRIPTION:5 пара · Еремина Ю.В. · группы: З-Ки-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:483946af38bdf5c4680b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T101500
-DTEND;TZID=Europe/Moscow:20261208T115000
-SUMMARY:Проектирование изделий легкой промы
- шленности в САПР (Лекция)
+DTSTART;TZID=Europe/Moscow:20261210T101500
+DTEND;TZID=Europe/Moscow:20261210T115000
+SUMMARY:экз."САПР одежды ""Грация"""
 LOCATION:В-202
 DESCRIPTION:2 пара · Еремина Ю.В. · группы: З-Ки-23
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:9c4b9452757854dedb2e@tis-rooms
+UID:bda1d01ee9104379375c@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261211T155000
 DTEND;TZID=Europe/Moscow:20261211T172500
-SUMMARY:"САПР одежды ""Грация""" (Практика)
+SUMMARY:зчО.Проектирование изделий легкой п
+ ромышленности в САПР
 LOCATION:В-202
 DESCRIPTION:5 пара · Еремина Ю.В. · группы: З-Ки-23
  1

@@ -17,6 +17,107 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:70b2eedd04788cc1f843@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T155000
+DTEND;TZID=Europe/Moscow:20261123T172500
+SUMMARY:Организация технического обслужива
+ ния и ремонта энергетического оборудова
+ ния (Лекция)
+LOCATION:К-602
+DESCRIPTION:5 пара · Фурсов В.А. · группы: З-Сэ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:9ee03fbdb7f98382c536@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T140500
+DTEND;TZID=Europe/Moscow:20261124T154000
+SUMMARY:Организация технического обслужива
+ ния и ремонта подстанций электрических 
+ сетей (Лекция)
+LOCATION:К-204
+DESCRIPTION:4 пара · Ториков А.В. · группы: З-Сэ-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:2d95416cb314829a2514@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T155000
+DTEND;TZID=Europe/Moscow:20261124T172500
+SUMMARY:Экономический анализ деятельности с
+ ервисного предприятия (Лекция)
+LOCATION:К-208
+DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Сэ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:c5b76b33b5affdca7fb9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T173500
+DTEND;TZID=Europe/Moscow:20261124T191000
+SUMMARY:Организация технического обслужива
+ ния и ремонта подстанций электрических 
+ сетей (Практика)
+LOCATION:К-205
+DESCRIPTION:6 пара · Ториков А.В. · группы: З-Сэ-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:e29bc3c8de2f0c851b47@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T155000
+DTEND;TZID=Europe/Moscow:20261125T172500
+SUMMARY:Проектирование услуг на предприятия
+ х сервиса (Лекция)
+LOCATION:К-607
+DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Сэ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:326cc5d0e6ff2c33c3c9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T173500
+DTEND;TZID=Europe/Moscow:20261125T191000
+SUMMARY:Проектирование услуг на предприятия
+ х сервиса (Практика)
+LOCATION:К-208
+DESCRIPTION:6 пара · Субботин А.Е. / Лазарева Н.В.
+  · группы: З-Сэ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:810b355c910f92fabbb4@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T140500
+DTEND;TZID=Europe/Moscow:20261126T154000
+SUMMARY:Управление качеством услуг сервиса (
+ Лекция)
+LOCATION:К-208
+DESCRIPTION:4 пара · Семенова Л.В. · группы: З-Сэ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:0bd2a9f3adacc12d4198@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T155000
+DTEND;TZID=Europe/Moscow:20261127T172500
+SUMMARY:Экономический анализ деятельности с
+ ервисного предприятия (Практика)
+LOCATION:К-607
+DESCRIPTION:5 пара · Ламанов С.Г. / Лазарева Н.В. 
+ · группы: З-Сэ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:55f71d5826f5758fb49a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T083000
+DTEND;TZID=Europe/Moscow:20261128T100500
+SUMMARY:Энергосбережение и энергоаудит (Лек
+ ция)
+LOCATION:К-205
+DESCRIPTION:1 пара · Лазарева Н.В. · группы: З-Сэ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
 UID:1e6a6213162395502874@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261130T101500
@@ -84,104 +185,87 @@ LOCATION:К-208
 DESCRIPTION:1 пара · Фурсов В.А. · группы: З-Сэ-231
 END:VEVENT
 BEGIN:VEVENT
-UID:eb1813c670f17bfbd278@tis-rooms
+UID:0cd36e2388847b961cf2@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T155000
-DTEND;TZID=Europe/Moscow:20261207T172500
-SUMMARY:Организация технического обслужива
- ния и ремонта энергетического оборудова
- ния (Лекция)
-LOCATION:К-602
-DESCRIPTION:5 пара · Фурсов В.А. · группы: З-Сэ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:41ac20142630c1b80421@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T140500
-DTEND;TZID=Europe/Moscow:20261208T154000
-SUMMARY:Организация технического обслужива
- ния и ремонта подстанций электрических 
- сетей (Лекция)
+DTSTART;TZID=Europe/Moscow:20261207T140500
+DTEND;TZID=Europe/Moscow:20261207T154000
+SUMMARY:Экспертиза и диагностика объектов и 
+ систем сервиса (Лекция)
 LOCATION:К-204
 DESCRIPTION:4 пара · Ториков А.В. · группы: З-Сэ-23
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:d44c912fee968437304d@tis-rooms
+UID:0c35762b5ea5ecdca905@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T155000
-DTEND;TZID=Europe/Moscow:20261208T172500
-SUMMARY:Экономический анализ деятельности с
- ервисного предприятия (Лекция)
-LOCATION:К-208
-DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Сэ-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:096a599de830680510e2@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T173500
-DTEND;TZID=Europe/Moscow:20261208T191000
-SUMMARY:Организация технического обслужива
- ния и ремонта подстанций электрических 
- сетей (Практика)
-LOCATION:К-205
-DESCRIPTION:6 пара · Ториков А.В. · группы: З-Сэ-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:0614b50b4286c43dfd4c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T155000
-DTEND;TZID=Europe/Moscow:20261209T172500
-SUMMARY:Проектирование услуг на предприятия
- х сервиса (Лекция)
+DTSTART;TZID=Europe/Moscow:20261208T140500
+DTEND;TZID=Europe/Moscow:20261208T154000
+SUMMARY:Инфраструктура предприятий сервиса 
+ (Лекция)
 LOCATION:К-607
-DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Сэ-
- 231
+DESCRIPTION:4 пара · Фурсов В.А. · группы: З-Сэ-231
 END:VEVENT
 BEGIN:VEVENT
-UID:9534c7eac28fcf2c5427@tis-rooms
+UID:2ffd4482a85338244882@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T173500
-DTEND;TZID=Europe/Moscow:20261209T191000
-SUMMARY:Проектирование услуг на предприятия
- х сервиса (Практика)
-LOCATION:К-208
-DESCRIPTION:6 пара · Субботин А.Е. / Лазарева Н.В.
-  · группы: З-Сэ-231
+DTSTART;TZID=Europe/Moscow:20261209T140500
+DTEND;TZID=Europe/Moscow:20261209T154000
+SUMMARY:Инновации в сервисе (Лекция)
+LOCATION:К-201
+DESCRIPTION:4 пара · Фурсов В.А. · группы: З-Сэ-231
 END:VEVENT
 BEGIN:VEVENT
-UID:a72815c18e9694e653fd@tis-rooms
+UID:63ff3d312bf7a4d5a591@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261210T140500
 DTEND;TZID=Europe/Moscow:20261210T154000
-SUMMARY:Управление качеством услуг сервиса (
- Лекция)
-LOCATION:К-208
-DESCRIPTION:4 пара · Семенова Л.В. · группы: З-Сэ-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:a3e2478f648ee13aab45@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T155000
-DTEND;TZID=Europe/Moscow:20261211T172500
-SUMMARY:Экономический анализ деятельности с
- ервисного предприятия (Практика)
-LOCATION:К-607
-DESCRIPTION:5 пара · Ламанов С.Г. / Лазарева Н.В. 
- · группы: З-Сэ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:6fa6fc6b0611d8e37630@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T083000
-DTEND;TZID=Europe/Moscow:20261212T100500
-SUMMARY:Энергосбережение и энергоаудит (Лек
- ция)
+SUMMARY:зач.Организация технического обслуж
+ ивания и ремонта энергетического оборуд
+ ования
 LOCATION:К-205
-DESCRIPTION:1 пара · Лазарева Н.В. · группы: З-Сэ-
+DESCRIPTION:4 пара · Фурсов В.А. · группы: З-Сэ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:d698a7f543168c5a9fd0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T101500
+DTEND;TZID=Europe/Moscow:20261211T115000
+SUMMARY:экз.Экономический анализ деятельнос
+ ти сервисного предприятия
+LOCATION:К-607
+DESCRIPTION:2 пара · Лазарева Н.В. · группы: З-Сэ-
  231
+END:VEVENT
+BEGIN:VEVENT
+UID:6b7f414cea5cdd4d3ef8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T122000
+DTEND;TZID=Europe/Moscow:20261211T135500
+SUMMARY:экз.Экономический анализ деятельнос
+ ти сервисного предприятия
+LOCATION:К-607
+DESCRIPTION:3 пара · Лазарева Н.В. · группы: З-Сэ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:74d2c001c061acc60a29@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T140500
+DTEND;TZID=Europe/Moscow:20261211T154000
+SUMMARY:экз.Экономический анализ деятельнос
+ ти сервисного предприятия
+LOCATION:К-607
+DESCRIPTION:4 пара · Лазарева Н.В. · группы: З-Сэ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:e6f7ebf61fccc4f5ab1e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261212T101500
+DTEND;TZID=Europe/Moscow:20261212T115000
+SUMMARY:экз.Организация технического обслуж
+ ивания и ремонта линий электропередач
+LOCATION:К-201
+DESCRIPTION:2 пара · Фурсов В.А. · группы: З-Сэ-231
 END:VEVENT
 END:VCALENDAR

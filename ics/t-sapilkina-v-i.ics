@@ -17,28 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:722bf9090b1365f5fb67@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T140500
-DTEND;TZID=Europe/Moscow:20261118T154000
-SUMMARY:Основы телевидения и видеотехники (Л
- екция)
-LOCATION:К-505
-DESCRIPTION:4 пара · Сапилкина В.И. · группы: О-Р
- т-231
-END:VEVENT
-BEGIN:VEVENT
-UID:ec4d9e12160d7c98fbbf@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T101500
-DTEND;TZID=Europe/Moscow:20261119T115000
-SUMMARY:Основы телевидения и видеотехники (П
- рактика)
-LOCATION:К-505
-DESCRIPTION:2 пара · Сапилкина В.И. · группы: О-Р
- т-231
-END:VEVENT
-BEGIN:VEVENT
 UID:66596030c995990d1e5f@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261123T101500
@@ -58,6 +36,17 @@ SUMMARY:Основы телевидения и видеотехники (П
  рактика)
 LOCATION:К-413
 DESCRIPTION:3 пара · Сапилкина В.И. · группы: О-Р
+ т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:fe6fabe6cd98b9477730@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T140500
+DTEND;TZID=Europe/Moscow:20261123T154000
+SUMMARY:Основы телевидения и видеотехники (Л
+ екция)
+LOCATION:К-505
+DESCRIPTION:4 пара · Сапилкина В.И. · группы: З-Р
  т-231
 END:VEVENT
 BEGIN:VEVENT
@@ -142,17 +131,6 @@ SUMMARY:Основы телевидения и видеотехники (П
  рактика)
 LOCATION:К-505
 DESCRIPTION:2 пара · Сапилкина В.И. · группы: О-Р
- т-231
-END:VEVENT
-BEGIN:VEVENT
-UID:e5c0d10bf388fcee7911@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T140500
-DTEND;TZID=Europe/Moscow:20261207T154000
-SUMMARY:Основы телевидения и видеотехники (Л
- екция)
-LOCATION:К-505
-DESCRIPTION:4 пара · Сапилкина В.И. · группы: З-Р
  т-231
 END:VEVENT
 END:VCALENDAR

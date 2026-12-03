@@ -17,152 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a26b6ce6dd2115134efe@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T083000
-DTEND;TZID=Europe/Moscow:20261116T100500
-SUMMARY:Технологии управления ТБО (Лекция)
-LOCATION:К-205
-DESCRIPTION:1 пара · Макеенко И.П. · группы: О-Сж-
- 241
-END:VEVENT
-BEGIN:VEVENT
-UID:a64cae5c671daf7e114f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T101500
-DTEND;TZID=Europe/Moscow:20261116T115000
-SUMMARY:Конструкции инженерных систем\, внут
- ридомового и внутриквартирного оборудо
- вания (Практика)
-LOCATION:К-205
-DESCRIPTION:2 пара · Макеенко И.П. · группы: О-Сж-
- 241
-END:VEVENT
-BEGIN:VEVENT
-UID:6a6fcee5b87da1948a0c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T140500
-DTEND;TZID=Europe/Moscow:20261116T154000
-SUMMARY:Эксплуатация и обслуживание многокв
- артирных домов (Практика)
-LOCATION:К-201
-DESCRIPTION:4 пара · Макеенко И.П. · группы: О-Сж-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:8e02c211298ef339d2bd@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T155000
-DTEND;TZID=Europe/Moscow:20261116T172500
-SUMMARY:Оценка управления техническим состо
- янием объектов и систем сервиса энергет
- ического оборудования (Лекция)
-LOCATION:К-204
-DESCRIPTION:5 пара · Макеенко И.П. · группы: О-МС
- Э-251
-END:VEVENT
-BEGIN:VEVENT
-UID:ae319ad78bd72c972058@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T083000
-DTEND;TZID=Europe/Moscow:20261118T100500
-SUMMARY:Эксплуатация и обслуживание многокв
- артирных домов (Лекция)
-LOCATION:К-205
-DESCRIPTION:1 пара · Макеенко И.П. · группы: О-Сж-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:899b80692454f2efaa4b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T101500
-DTEND;TZID=Europe/Moscow:20261118T115000
-SUMMARY:Организация технического обслужива
- ния и ремонта автомобилей (Лекция)
-LOCATION:К-204
-DESCRIPTION:2 пара · Макеенко И.П. · группы: О-Ст-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:0156f6caebc94f580a0b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T122000
-DTEND;TZID=Europe/Moscow:20261118T135500
-SUMMARY:Организация технического обслужива
- ния и ремонта автомобилей (Практика)
-LOCATION:К-204
-DESCRIPTION:3 пара · Макеенко И.П. · группы: О-Ст-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:b1e002c8447f8d11c118@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T083000
-DTEND;TZID=Europe/Moscow:20261119T100500
-SUMMARY:Управление многоквартирными домами 
- (Лекция)
-LOCATION:К-208
-DESCRIPTION:1 пара · Макеенко И.П. · группы: О-Сж-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:6d13c7259da7474f4bef@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T101500
-DTEND;TZID=Europe/Moscow:20261119T115000
-SUMMARY:Технологии управления ТБО (Практика)
-LOCATION:К-205
-DESCRIPTION:2 пара · Макеенко И.П. · группы: О-Сж-
- 241
-END:VEVENT
-BEGIN:VEVENT
-UID:279c2675c3ab8b1e098c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T101500
-DTEND;TZID=Europe/Moscow:20261120T115000
-SUMMARY:Организация производства и технолог
- ии обслуживания на предприятиях сервиса
-  (по отраслям) (Лекция)
-LOCATION:К-205
-DESCRIPTION:2 пара · Макеенко И.П. · группы: О-Сж-
- 241
-END:VEVENT
-BEGIN:VEVENT
-UID:b04113365e9135c16b00@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T122000
-DTEND;TZID=Europe/Moscow:20261120T135500
-SUMMARY:Организация производства и технолог
- ии обслуживания на предприятиях сервиса
-  (по отраслям) (Практика)
-LOCATION:К-205
-DESCRIPTION:3 пара · Макеенко И.П. · группы: О-Сж-
- 241
-END:VEVENT
-BEGIN:VEVENT
-UID:74785ccdcf6bbdf47784@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T140500
-DTEND;TZID=Europe/Moscow:20261120T154000
-SUMMARY:Организация технического обслужива
- ния и ремонта автомобилей (Практика)
-LOCATION:К-204
-DESCRIPTION:4 пара · Макеенко И.П. · группы: О-Ст-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:e5be2ee13b0cc310b509@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T155000
-DTEND;TZID=Europe/Moscow:20261120T172500
-SUMMARY:Оценка управления техническим состо
- янием объектов и систем сервиса энергет
- ического оборудования (Практика)
-LOCATION:К-205
-DESCRIPTION:5 пара · Макеенко И.П. · группы: О-МС
- Э-251
-END:VEVENT
-BEGIN:VEVENT
 UID:1dbd8f228ae226def0e6@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261123T101500
@@ -208,6 +62,17 @@ DESCRIPTION:5 пара · Макеенко И.П. · группы: О-Сж-
  241
 END:VEVENT
 BEGIN:VEVENT
+UID:0bf4a5cd71a6eb2d8405@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T173500
+DTEND;TZID=Europe/Moscow:20261123T191000
+SUMMARY:Энерго- и ресурсосбережение в систем
+ е ЖКХ (Лекция)
+LOCATION:К-201
+DESCRIPTION:6 пара · Макеенко И.П. · группы: З-Сж-
+ 231
+END:VEVENT
+BEGIN:VEVENT
 UID:eafbe3c1bdae74cb4add@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261124T101500
@@ -237,6 +102,17 @@ SUMMARY:Эксплуатация и обслуживание многокв
  артирных домов (Практика)
 LOCATION:К-208
 DESCRIPTION:4 пара · Макеенко И.П. · группы: О-Сж-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:e91b55fe2d3ee5b88465@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T173500
+DTEND;TZID=Europe/Moscow:20261124T191000
+SUMMARY:Организация технического обслужива
+ ния и ремонта автомобилей (Лекция)
+LOCATION:К-204
+DESCRIPTION:6 пара · Макеенко И.П. · группы: З-Ст-
  231
 END:VEVENT
 BEGIN:VEVENT
@@ -318,6 +194,17 @@ DESCRIPTION:1 пара · Макеенко И.П. · группы: О-Сж-
  241
 END:VEVENT
 BEGIN:VEVENT
+UID:76f4ef8473d7095c541e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T155000
+DTEND;TZID=Europe/Moscow:20261126T172500
+SUMMARY:Защита от химических и биологически-
+ опасных факторов (Лекция)
+LOCATION:К-607
+DESCRIPTION:5 пара · Макеенко И.П. · группы: З-Тб-
+ 231
+END:VEVENT
+BEGIN:VEVENT
 UID:2610213e601dc7da202d@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261127T083000
@@ -361,6 +248,50 @@ SUMMARY:Оценка управления техническим состо
 LOCATION:К-201
 DESCRIPTION:4 пара · Макеенко И.П. · группы: О-МС
  Э-251
+END:VEVENT
+BEGIN:VEVENT
+UID:48e478e1012d3569ea0b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T155000
+DTEND;TZID=Europe/Moscow:20261127T172500
+SUMMARY:Защита от химических и биологически-
+ опасных факторов (Лаб.)
+LOCATION:К-205
+DESCRIPTION:5 пара · Макеенко И.П. · группы: З-Тб-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:5cb2f839845c6953a117@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T173500
+DTEND;TZID=Europe/Moscow:20261127T191000
+SUMMARY:Эксплуатация и обслуживание многокв
+ артирных домов (Лекция)
+LOCATION:К-205
+DESCRIPTION:6 пара · Макеенко И.П. · группы: З-Сж-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:7b75197270ae44684a7b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T083000
+DTEND;TZID=Europe/Moscow:20261128T100500
+SUMMARY:Безопасность транспортных средств (
+ Лекция)
+LOCATION:К-204
+DESCRIPTION:1 пара · Макеенко И.П. · группы: З-Ст-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:2a4477841cd9b0745483@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T101500
+DTEND;TZID=Europe/Moscow:20261128T115000
+SUMMARY:Управление многоквартирными домами 
+ (Лекция)
+LOCATION:К-201
+DESCRIPTION:2 пара · Макеенко И.П. · группы: З-Сж-
+ 231
 END:VEVENT
 BEGIN:VEVENT
 UID:744b3a4d0df4dcff9039@tis-rooms
@@ -596,80 +527,47 @@ DESCRIPTION:2 пара · Макеенко И.П. · группы: З-Тб-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:9141a1e360adab632033@tis-rooms
+UID:084fa8fa3613918b627e@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T173500
-DTEND;TZID=Europe/Moscow:20261207T191000
-SUMMARY:Энерго- и ресурсосбережение в систем
- е ЖКХ (Лекция)
-LOCATION:К-201
-DESCRIPTION:6 пара · Макеенко И.П. · группы: З-Сж-
+DTSTART;TZID=Europe/Moscow:20261210T101500
+DTEND;TZID=Europe/Moscow:20261210T115000
+SUMMARY:зач.Безопасность транспортных средс
+ тв
+LOCATION:К-210
+DESCRIPTION:2 пара · Макеенко И.П. · группы: З-Ст-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:fee33e612785c1eaa06e@tis-rooms
+UID:959f41a8f80c8a42f205@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T173500
-DTEND;TZID=Europe/Moscow:20261208T191000
-SUMMARY:Организация технического обслужива
- ния и ремонта автомобилей (Лекция)
-LOCATION:К-204
-DESCRIPTION:6 пара · Макеенко И.П. · группы: З-Ст-
+DTSTART;TZID=Europe/Moscow:20261210T122000
+DTEND;TZID=Europe/Moscow:20261210T135500
+SUMMARY:экз.Управление многоквартирными дом
+ ами
+LOCATION:К-602
+DESCRIPTION:3 пара · Макеенко И.П. · группы: З-Сж-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:72c1b340229aac011a6b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T155000
-DTEND;TZID=Europe/Moscow:20261210T172500
-SUMMARY:Защита от химических и биологически-
- опасных факторов (Лекция)
-LOCATION:К-607
-DESCRIPTION:5 пара · Макеенко И.П. · группы: З-Тб-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:934b3a58c9af2b32cd10@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T155000
-DTEND;TZID=Europe/Moscow:20261211T172500
-SUMMARY:Защита от химических и биологически-
- опасных факторов (Лаб.)
-LOCATION:К-205
-DESCRIPTION:5 пара · Макеенко И.П. · группы: З-Тб-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:15de96eea3170bac4919@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T173500
-DTEND;TZID=Europe/Moscow:20261211T191000
-SUMMARY:Эксплуатация и обслуживание многокв
- артирных домов (Лекция)
-LOCATION:К-205
-DESCRIPTION:6 пара · Макеенко И.П. · группы: З-Сж-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:64a76e46db87ae52da6d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T083000
-DTEND;TZID=Europe/Moscow:20261212T100500
-SUMMARY:Безопасность транспортных средств (
- Лекция)
-LOCATION:К-204
-DESCRIPTION:1 пара · Макеенко И.П. · группы: З-Ст-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:a60ac195112278e253df@tis-rooms
+UID:de4feec0c6c246eeb740@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261212T101500
 DTEND;TZID=Europe/Moscow:20261212T115000
-SUMMARY:Управление многоквартирными домами 
- (Лекция)
-LOCATION:К-201
+SUMMARY:зач.Энерго- и ресурсосбережение в си
+ стеме ЖКХ
+LOCATION:К-205
 DESCRIPTION:2 пара · Макеенко И.П. · группы: З-Сж-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:08069405e063dc81bb1b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261212T122000
+DTEND;TZID=Europe/Moscow:20261212T135500
+SUMMARY:экз.Организация технического обслуж
+ ивания и ремонта автомобилей
+LOCATION:К-205
+DESCRIPTION:3 пара · Макеенко И.П. · группы: З-Ст-
  231
 END:VEVENT
 END:VCALENDAR

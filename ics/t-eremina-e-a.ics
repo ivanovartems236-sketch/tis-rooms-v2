@@ -17,72 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c2992432e9bb81663346@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T083000
-DTEND;TZID=Europe/Moscow:20261116T100500
-SUMMARY:Проектирование одежды с объемным ут
- еплителем (Практика)
-LOCATION:К-313
-DESCRIPTION:1 пара · Еремина Е.А. · группы: О-Ки-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:5a5c476b49c79ad09165@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T101500
-DTEND;TZID=Europe/Moscow:20261116T115000
-SUMMARY:Основы экономической деятельности п
- редприятий лёгкой промышленности (Практ
- ика)
-LOCATION:К-313
-DESCRIPTION:2 пара · Еремина Е.А. · группы: О-Ки-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:9a270e24cc793c6a8597@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T122000
-DTEND;TZID=Europe/Moscow:20261116T135500
-SUMMARY:Проектирование детской одежды (Лаб.)
-LOCATION:К-313
-DESCRIPTION:3 пара · Еремина Е.А. · группы: О-Ки-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:d5be5b9ed3dcbc50be31@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T083000
-DTEND;TZID=Europe/Moscow:20261117T100500
-SUMMARY:Оборудование швейного производства 
- (Лаб.)
-LOCATION:К-503
-DESCRIPTION:1 пара · Еремина Е.А. · группы: О-Ки-25
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:d0d039ca47b972fa73e9@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T101500
-DTEND;TZID=Europe/Moscow:20261117T115000
-SUMMARY:Оборудование швейного производства 
- (Лаб.)
-LOCATION:К-503
-DESCRIPTION:2 пара · Еремина Е.А. · группы: О-Ки-25
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:1a4df4f67d12a9d5c758@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T083000
-DTEND;TZID=Europe/Moscow:20261119T100500
-SUMMARY:Проектирование одежды с объемным ут
- еплителем (Лекция)
-LOCATION:К-313
-DESCRIPTION:1 пара · Еремина Е.А. · группы: О-Ки-23
- 1
-END:VEVENT
-BEGIN:VEVENT
 UID:09c963ab1e71043b7af7@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261123T083000
@@ -103,6 +37,16 @@ SUMMARY:Сертификация изделий легкой промышл
 LOCATION:К-503
 DESCRIPTION:2 пара · Еремина Е.А. · группы: О-Ки-24
  1
+END:VEVENT
+BEGIN:VEVENT
+UID:3433d4fe0506e7afbe7c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T140500
+DTEND;TZID=Europe/Moscow:20261123T154000
+SUMMARY:Экономическая теория (Лекция)
+LOCATION:К-306
+DESCRIPTION:4 пара · Еремина Е.А. · группы: З-Тб-23
+ 1\, З-Тм-231
 END:VEVENT
 BEGIN:VEVENT
 UID:32d282b3a0a5616f84d8@tis-rooms
@@ -170,6 +114,16 @@ SUMMARY:Сертификация изделий легкой промышл
 LOCATION:К-313
 DESCRIPTION:3 пара · Еремина Е.А. · группы: О-Ки-24
  1
+END:VEVENT
+BEGIN:VEVENT
+UID:12a8412bf75af51efec9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T140500
+DTEND;TZID=Europe/Moscow:20261125T154000
+SUMMARY:Экономическая теория (Практика)
+LOCATION:К-313
+DESCRIPTION:4 пара · Еремина Е.А. · группы: З-Тб-23
+ 1\, З-Тм-231
 END:VEVENT
 BEGIN:VEVENT
 UID:17831772b649befdee86@tis-rooms
@@ -315,23 +269,36 @@ DESCRIPTION:3 пара · Еремина Е.А. · группы: З-Ки-23
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:b2546e0b98428d8e49c9@tis-rooms
+UID:275c23e6b1250b4d0385@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T140500
-DTEND;TZID=Europe/Moscow:20261207T154000
-SUMMARY:Экономическая теория (Лекция)
-LOCATION:К-306
-DESCRIPTION:4 пара · Еремина Е.А. · группы: З-Тб-23
- 1\, З-Тм-231
+DTSTART;TZID=Europe/Moscow:20261207T122000
+DTEND;TZID=Europe/Moscow:20261207T135500
+SUMMARY:Защита интеллектуальной собственно
+ сти (Лекция)
+LOCATION:К-313
+DESCRIPTION:3 пара · Еремина Е.А. · группы: З-Тм-23
+ 1
 END:VEVENT
 BEGIN:VEVENT
-UID:5968635db76130ed4194@tis-rooms
+UID:f416e7706f0c35e9d163@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T140500
-DTEND;TZID=Europe/Moscow:20261209T154000
-SUMMARY:Экономическая теория (Практика)
+DTSTART;TZID=Europe/Moscow:20261210T140500
+DTEND;TZID=Europe/Moscow:20261210T154000
+SUMMARY:Вентиляция производственных помеще
+ ний (Лекция)
 LOCATION:К-313
 DESCRIPTION:4 пара · Еремина Е.А. · группы: З-Тб-23
- 1\, З-Тм-231
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:391df4e73128bad8fee7@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T140500
+DTEND;TZID=Europe/Moscow:20261211T154000
+SUMMARY:Проектирование одежды с объемным ут
+ еплителем (Лекция)
+LOCATION:К-503
+DESCRIPTION:4 пара · Еремина Е.А. · группы: З-Ки-23
+ 1
 END:VEVENT
 END:VCALENDAR

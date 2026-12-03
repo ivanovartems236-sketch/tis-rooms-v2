@@ -17,6 +17,153 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:cf12394d162035566a99@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T140500
+DTEND;TZID=Europe/Moscow:20261123T154000
+SUMMARY:Инфокоммуникационные технологии в с
+ фере энергосбережения (Лекция)
+LOCATION:К-502
+DESCRIPTION:4 пара · Черепов П.В. · группы: З-Икс
+ Э-231
+END:VEVENT
+BEGIN:VEVENT
+UID:a9b986a5e2da2e5aee10@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T155000
+DTEND;TZID=Europe/Moscow:20261123T172500
+SUMMARY:Радиопередающие устройства систем м
+ обильной связи (Лекция)
+LOCATION:К-505
+DESCRIPTION:5 пара · Сагдеев К.М. · группы: З-Икс
+ Э-231
+END:VEVENT
+BEGIN:VEVENT
+UID:2f39c2d551bfeb5dea4c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T173500
+DTEND;TZID=Europe/Moscow:20261123T191000
+SUMMARY:Безопасность и защита информации дл
+ я автоматизированных систем управления 
+ технологическими процессами (Лекция)
+LOCATION:К-506
+DESCRIPTION:6 пара · Шепеть И.П. · группы: З-ИксЭ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:83886e302c976fd8a401@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T140500
+DTEND;TZID=Europe/Moscow:20261124T154000
+SUMMARY:Системы диспетчерского управления и
+  сбора данных на объектах энергетики (Ле
+ кция)
+LOCATION:К-506
+DESCRIPTION:4 пара · Горяинов М.Ф. · группы: З-Ик
+ сЭ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:18e9679a518298d2f33f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T155000
+DTEND;TZID=Europe/Moscow:20261124T172500
+SUMMARY:Системы диспетчерского управления и
+  сбора данных на объектах энергетики (Пр
+ актика)
+LOCATION:К-506
+DESCRIPTION:5 пара · Горяинов М.Ф. · группы: З-Ик
+ сЭ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:4de54f24abc58a691adc@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T140500
+DTEND;TZID=Europe/Moscow:20261125T154000
+SUMMARY:Радиоприёмные устройства систем моб
+ ильной связи (Лекция)
+LOCATION:К-413
+DESCRIPTION:4 пара · Сагдеев К.М. · группы: З-Икс
+ Э-231
+END:VEVENT
+BEGIN:VEVENT
+UID:4c6d71a0c59a3bed30b5@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T155000
+DTEND;TZID=Europe/Moscow:20261125T172500
+SUMMARY:Стандарты и технологии систем мобил
+ ьной связи (Практика)
+LOCATION:К-413
+DESCRIPTION:5 пара · Солчатов М.Э. · группы: З-Ик
+ сЭ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:bb3c655d74a38090690f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T173500
+DTEND;TZID=Europe/Moscow:20261125T191000
+SUMMARY:Информационно-коммуникационные тех
+ нологии в энергетике (Лекция)
+LOCATION:В-202
+DESCRIPTION:6 пара · Черепов П.В. · группы: З-Икс
+ Э-231
+END:VEVENT
+BEGIN:VEVENT
+UID:ee3da8420c6848a9af20@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T140500
+DTEND;TZID=Europe/Moscow:20261126T154000
+SUMMARY:Стандарты и технологии систем мобил
+ ьной связи (Лекция)
+LOCATION:К-413
+DESCRIPTION:4 пара · Солчатов М.Э. · группы: З-Ик
+ сЭ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:432050514b20449e74d3@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T155000
+DTEND;TZID=Europe/Moscow:20261126T172500
+SUMMARY:Проектирование и эксплуатация сетей
+  связи (Лекция)
+LOCATION:К-413
+DESCRIPTION:5 пара · Солчатов М.Э. · группы: З-Ик
+ сЭ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:fb2b65ca00d9117f2f9b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T140500
+DTEND;TZID=Europe/Moscow:20261127T154000
+SUMMARY:Устройства сверхвысоких частот и ан
+ тенны (Лекция)
+LOCATION:К-506
+DESCRIPTION:4 пара · Шаяхметов О.Х. · группы: З-И
+ ксЭ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:c1df4550efc501f1dfed@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T155000
+DTEND;TZID=Europe/Moscow:20261127T172500
+SUMMARY:Безопасность и защита информации дл
+ я автоматизированных систем управления 
+ технологическими процессами (Практика)
+LOCATION:К-505
+DESCRIPTION:5 пара · Шепеть И.П. · группы: З-ИксЭ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:83c64a6f0017f7c3a89d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T083000
+DTEND;TZID=Europe/Moscow:20261128T100500
+SUMMARY:Системы искусственного интеллекта (
+ Лекция)
+LOCATION:К-401
+DESCRIPTION:1 пара · Черепов П.В. · группы: З-Икс
+ Э-231
+END:VEVENT
+BEGIN:VEVENT
 UID:7568b62e8216f5d9701f@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261130T101500
@@ -172,150 +319,125 @@ DESCRIPTION:1 пара · Сагдеев К.М. · группы: З-Икс
  Э-231
 END:VEVENT
 BEGIN:VEVENT
-UID:6659da0af2ca9c972f63@tis-rooms
+UID:d337971940b09b4a97da@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261207T140500
 DTEND;TZID=Europe/Moscow:20261207T154000
-SUMMARY:Инфокоммуникационные технологии в с
- фере энергосбережения (Лекция)
-LOCATION:К-502
-DESCRIPTION:4 пара · Черепов П.В. · группы: З-Икс
- Э-231
+SUMMARY:Технико-экономические аспекты профе
+ ссиональной деятельности (Лекция)
+LOCATION:К-505
+DESCRIPTION:4 пара · Братченко Н.Ю. · группы: З-И
+ ксЭ-231
 END:VEVENT
 BEGIN:VEVENT
-UID:b6841dee63c6a15331be@tis-rooms
+UID:30a1e8bfdd28225bf661@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261207T155000
 DTEND;TZID=Europe/Moscow:20261207T172500
-SUMMARY:Радиопередающие устройства систем м
- обильной связи (Лекция)
-LOCATION:К-505
-DESCRIPTION:5 пара · Сагдеев К.М. · группы: З-Икс
- Э-231
-END:VEVENT
-BEGIN:VEVENT
-UID:573ec2f54f26681cd8b7@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T173500
-DTEND;TZID=Europe/Moscow:20261207T191000
-SUMMARY:Безопасность и защита информации дл
- я автоматизированных систем управления 
- технологическими процессами (Лекция)
-LOCATION:К-506
-DESCRIPTION:6 пара · Шепеть И.П. · группы: З-ИксЭ-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:885303b47c52ed35cb96@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T140500
-DTEND;TZID=Europe/Moscow:20261208T154000
-SUMMARY:Системы диспетчерского управления и
-  сбора данных на объектах энергетики (Ле
- кция)
-LOCATION:К-506
-DESCRIPTION:4 пара · Горяинов М.Ф. · группы: З-Ик
- сЭ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:dedfdf7051457b327727@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T155000
-DTEND;TZID=Europe/Moscow:20261208T172500
-SUMMARY:Системы диспетчерского управления и
-  сбора данных на объектах энергетики (Пр
- актика)
-LOCATION:К-506
-DESCRIPTION:5 пара · Горяинов М.Ф. · группы: З-Ик
- сЭ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:81f9ff547fd018b26670@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T140500
-DTEND;TZID=Europe/Moscow:20261209T154000
-SUMMARY:Радиоприёмные устройства систем моб
- ильной связи (Лекция)
-LOCATION:К-413
-DESCRIPTION:4 пара · Сагдеев К.М. · группы: З-Икс
- Э-231
-END:VEVENT
-BEGIN:VEVENT
-UID:77f006bd1612aa0b4d4d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T155000
-DTEND;TZID=Europe/Moscow:20261209T172500
-SUMMARY:Стандарты и технологии систем мобил
- ьной связи (Практика)
+SUMMARY:зчО.Проектирование и эксплуатация с
+ етей связи
 LOCATION:К-413
 DESCRIPTION:5 пара · Солчатов М.Э. · группы: З-Ик
  сЭ-231
 END:VEVENT
 BEGIN:VEVENT
-UID:693f7c080e3f5c59e1fe@tis-rooms
+UID:e8baf1c6cbf0e6936112@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T173500
-DTEND;TZID=Europe/Moscow:20261209T191000
-SUMMARY:Информационно-коммуникационные тех
- нологии в энергетике (Лекция)
-LOCATION:В-202
-DESCRIPTION:6 пара · Черепов П.В. · группы: З-Икс
+DTSTART;TZID=Europe/Moscow:20261208T101500
+DTEND;TZID=Europe/Moscow:20261208T115000
+SUMMARY:зач.Радиопередающие устройства сист
+ ем мобильной связи
+LOCATION:К-201
+DESCRIPTION:2 пара · Сагдеев К.М. · группы: З-Икс
  Э-231
 END:VEVENT
 BEGIN:VEVENT
-UID:21dc6954e1c691fcc161@tis-rooms
+UID:286ed628bf452f9bb919@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T140500
-DTEND;TZID=Europe/Moscow:20261210T154000
-SUMMARY:Стандарты и технологии систем мобил
- ьной связи (Лекция)
+DTSTART;TZID=Europe/Moscow:20261209T140500
+DTEND;TZID=Europe/Moscow:20261209T154000
+SUMMARY:Эксплуатация и сервис сооружений\, с
+ редств и оборудования мобильной радиосв
+ язи (Лекция)
 LOCATION:К-413
 DESCRIPTION:4 пара · Солчатов М.Э. · группы: З-Ик
  сЭ-231
 END:VEVENT
 BEGIN:VEVENT
-UID:c6dad303ac212518c806@tis-rooms
+UID:ab3a9a771c1f0fdc1c08@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T155000
-DTEND;TZID=Europe/Moscow:20261210T172500
-SUMMARY:Проектирование и эксплуатация сетей
-  связи (Лекция)
-LOCATION:К-413
-DESCRIPTION:5 пара · Солчатов М.Э. · группы: З-Ик
- сЭ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:61a88ae1689bebf89516@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T140500
-DTEND;TZID=Europe/Moscow:20261211T154000
-SUMMARY:Устройства сверхвысоких частот и ан
- тенны (Лекция)
-LOCATION:К-506
-DESCRIPTION:4 пара · Шаяхметов О.Х. · группы: З-И
- ксЭ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:b49a0408f491a2b3daa3@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T155000
-DTEND;TZID=Europe/Moscow:20261211T172500
-SUMMARY:Безопасность и защита информации дл
- я автоматизированных систем управления 
- технологическими процессами (Практика)
+DTSTART;TZID=Europe/Moscow:20261209T155000
+DTEND;TZID=Europe/Moscow:20261209T172500
+SUMMARY:Моделирование систем и объектов свя
+ зи (Лекция)
 LOCATION:К-505
 DESCRIPTION:5 пара · Шепеть И.П. · группы: З-ИксЭ-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:5a9c5e17b48098520fa6@tis-rooms
+UID:c30c1bd05f948817e7cd@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T083000
-DTEND;TZID=Europe/Moscow:20261212T100500
-SUMMARY:Системы искусственного интеллекта (
- Лекция)
-LOCATION:К-401
-DESCRIPTION:1 пара · Черепов П.В. · группы: З-Икс
+DTSTART;TZID=Europe/Moscow:20261210T101500
+DTEND;TZID=Europe/Moscow:20261210T115000
+SUMMARY:экз.Устройства сверхвысоких частот 
+ и антенны
+LOCATION:К-413
+DESCRIPTION:2 пара · Шаяхметов О.Х. · группы: З-И
+ ксЭ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:343800d0e52b0490a3d4@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261210T122000
+DTEND;TZID=Europe/Moscow:20261210T135500
+SUMMARY:экз.Устройства сверхвысоких частот 
+ и антенны
+LOCATION:К-413
+DESCRIPTION:3 пара · Шаяхметов О.Х. · группы: З-И
+ ксЭ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:4f050a2085fa3999c5ae@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261210T140500
+DTEND;TZID=Europe/Moscow:20261210T154000
+SUMMARY:экз.Устройства сверхвысоких частот 
+ и антенны
+LOCATION:К-413
+DESCRIPTION:4 пара · Шаяхметов О.Х. · группы: З-И
+ ксЭ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:71a35da3482d3166ff6f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T155000
+DTEND;TZID=Europe/Moscow:20261211T172500
+SUMMARY:зач.Системы искусственного интеллек
+ та
+LOCATION:К-501
+DESCRIPTION:5 пара · Черепов П.В. · группы: З-Икс
+ Э-231
+END:VEVENT
+BEGIN:VEVENT
+UID:7d8ad65eaef1d424e737@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T173500
+DTEND;TZID=Europe/Moscow:20261211T191000
+SUMMARY:зач.Радиоприёмные устройства систем
+  мобильной связи
+LOCATION:К-413
+DESCRIPTION:6 пара · Сагдеев К.М. · группы: З-Икс
+ Э-231
+END:VEVENT
+BEGIN:VEVENT
+UID:870bc94f6e0868754aa3@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261212T101500
+DTEND;TZID=Europe/Moscow:20261212T115000
+SUMMARY:экз.Информационно-коммуникационные 
+ технологии в энергетике
+LOCATION:К-501
+DESCRIPTION:2 пара · Черепов П.В. · группы: З-Икс
  Э-231
 END:VEVENT
 END:VCALENDAR

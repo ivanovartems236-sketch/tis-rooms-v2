@@ -17,6 +17,17 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:eb4ec24bb10194fd31d9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T155000
+DTEND;TZID=Europe/Moscow:20261124T172500
+SUMMARY:Проектирование предприятий по ремон
+ ту бытовых машин и приборов (Лекция)
+LOCATION:К-612
+DESCRIPTION:5 пара · Меронюк С.А. / Приходченко О
+ .В. · группы: З-Тм-231
+END:VEVENT
+BEGIN:VEVENT
 UID:4e18c03a3542f61f8c1e@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261202T122000
@@ -28,14 +39,25 @@ DESCRIPTION:3 пара · Меронюк С.А. / Приходченко О
  .В. · группы: З-Тм-231
 END:VEVENT
 BEGIN:VEVENT
-UID:731ae6d18016f46ce1c3@tis-rooms
+UID:d217e59b34391b6b4cf5@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T155000
-DTEND;TZID=Europe/Moscow:20261208T172500
-SUMMARY:Проектирование предприятий по ремон
- ту бытовых машин и приборов (Лекция)
+DTSTART;TZID=Europe/Moscow:20261209T192000
+DTEND;TZID=Europe/Moscow:20261209T205500
+SUMMARY:Методы и средства диагностирования 
+ бытовых машин и приборов (Лекция)
 LOCATION:К-612
-DESCRIPTION:5 пара · Меронюк С.А. / Приходченко О
+DESCRIPTION:7 пара · Меронюк С.А. / Малсугенов А.
+ В. · группы: З-Тм-231
+END:VEVENT
+BEGIN:VEVENT
+UID:23aaf20ba0581da31061@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T140500
+DTEND;TZID=Europe/Moscow:20261211T154000
+SUMMARY:зач.Проектирование предприятий по р
+ емонту бытовых машин и приборов
+LOCATION:В-301
+DESCRIPTION:4 пара · Меронюк С.А. / Приходченко О
  .В. · группы: З-Тм-231
 END:VEVENT
 END:VCALENDAR

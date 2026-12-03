@@ -17,94 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:77f89907cc76c4d73200@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T083000
-DTEND;TZID=Europe/Moscow:20261118T100500
-SUMMARY:Оборудование систем мобильной связи
-  (Лекция)
-LOCATION:К-413
-DESCRIPTION:1 пара · Солчатов М.Э. · группы: О-Ик
- сМ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:67ff8657e0cbfb1f3e7c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T101500
-DTEND;TZID=Europe/Moscow:20261118T115000
-SUMMARY:Оборудование систем мобильной связи
-  (Практика)
-LOCATION:К-506
-DESCRIPTION:2 пара · Солчатов М.Э. · группы: О-Ик
- сМ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:e41da38cf6dcc15fad3b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T122000
-DTEND;TZID=Europe/Moscow:20261118T135500
-SUMMARY:Основы программирования в инфокомму
- никационных системах (Практика)
-LOCATION:К-413
-DESCRIPTION:3 пара · Солчатов М.Э. · группы: О-Ик
- сМ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:fa3e6b815bbcf965dd6b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T101500
-DTEND;TZID=Europe/Moscow:20261119T115000
-SUMMARY:Стандарты и технологии систем мобил
- ьной связи (Лекция)
-LOCATION:К-413
-DESCRIPTION:2 пара · Солчатов М.Э. · группы: О-Ик
- сМ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:5fe99ec0a4c0cf1d9c73@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T122000
-DTEND;TZID=Europe/Moscow:20261119T135500
-SUMMARY:Проектирование и эксплуатация сетей
-  связи (Практика)
-LOCATION:К-413
-DESCRIPTION:3 пара · Солчатов М.Э. · группы: О-Ик
- сМ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:012124f355ee44307418@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T101500
-DTEND;TZID=Europe/Moscow:20261120T115000
-SUMMARY:Сети и системы мобильной связи (Лекц
- ия)
-LOCATION:К-413
-DESCRIPTION:2 пара · Солчатов М.Э. · группы: О-Ик
- сМ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:6c30ba9ed5ac9ec4691a@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T122000
-DTEND;TZID=Europe/Moscow:20261120T135500
-SUMMARY:Сети и системы мобильной связи (Прак
- тика)
-LOCATION:К-413
-DESCRIPTION:3 пара · Солчатов М.Э. · группы: О-Ик
- сМ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:8638efc5f749317393e7@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T140500
-DTEND;TZID=Europe/Moscow:20261120T154000
-SUMMARY:Стандарты и технологии систем мобил
- ьной связи (Практика)
-LOCATION:К-413
-DESCRIPTION:4 пара · Солчатов М.Э. · группы: О-Ик
- сМ-231
-END:VEVENT
-BEGIN:VEVENT
 UID:ac0f2c2b7eb625c3aa1a@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261123T122000
@@ -124,6 +36,17 @@ SUMMARY:Проектирование и эксплуатация сетей
   связи (Практика)
 LOCATION:К-413
 DESCRIPTION:4 пара · Солчатов М.Э. · группы: О-Ик
+ сМ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:a1535150ad099bc5aca4@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T173500
+DTEND;TZID=Europe/Moscow:20261123T191000
+SUMMARY:Сети и системы мобильной связи (Лекц
+ ия)
+LOCATION:К-505
+DESCRIPTION:6 пара · Солчатов М.Э. · группы: З-Ик
  сМ-231
 END:VEVENT
 BEGIN:VEVENT
@@ -169,6 +92,72 @@ SUMMARY:Сети и системы мобильной связи (Прак
 LOCATION:К-413
 DESCRIPTION:5 пара · Солчатов М.Э. · группы: О-Ик
  сМ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:16efa4822ea900bb0069@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T173500
+DTEND;TZID=Europe/Moscow:20261124T191000
+SUMMARY:Микропроцессоры в системах мобильно
+ й связи (Лекция)
+LOCATION:К-413
+DESCRIPTION:6 пара · Солчатов М.Э. · группы: З-Ик
+ сМ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:0de9ed5cc275aae8685a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T122000
+DTEND;TZID=Europe/Moscow:20261125T135500
+SUMMARY:Оборудование систем мобильной связи
+  (Лекция)
+LOCATION:К-501
+DESCRIPTION:3 пара · Солчатов М.Э. · группы: З-Ик
+ сМ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:2bb222e03243959f7463@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T155000
+DTEND;TZID=Europe/Moscow:20261125T172500
+SUMMARY:Стандарты и технологии систем мобил
+ ьной связи (Практика)
+LOCATION:К-413
+DESCRIPTION:5 пара · Солчатов М.Э. · группы: З-Ик
+ сМ-231\, З-ИксЭ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:8e8fc3b587c6014c94c1@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T122000
+DTEND;TZID=Europe/Moscow:20261126T135500
+SUMMARY:Оборудование систем мобильной связи
+  (Практика)
+LOCATION:К-413
+DESCRIPTION:3 пара · Солчатов М.Э. · группы: З-Ик
+ сМ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:4b56024724193455c475@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T140500
+DTEND;TZID=Europe/Moscow:20261126T154000
+SUMMARY:Стандарты и технологии систем мобил
+ ьной связи (Лекция)
+LOCATION:К-413
+DESCRIPTION:4 пара · Солчатов М.Э. · группы: З-Ик
+ сМ-231\, З-ИксЭ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:205b256e03c90aabfc83@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T155000
+DTEND;TZID=Europe/Moscow:20261126T172500
+SUMMARY:Проектирование и эксплуатация сетей
+  связи (Лекция)
+LOCATION:К-413
+DESCRIPTION:5 пара · Солчатов М.Э. · группы: З-Ик
+ сМ-231\, З-ИксЭ-231
 END:VEVENT
 BEGIN:VEVENT
 UID:64a2529b05b1701e2693@tis-rooms
@@ -336,80 +325,36 @@ DESCRIPTION:4 пара · Солчатов М.Э. · группы: О-Ик
  сМ-231
 END:VEVENT
 BEGIN:VEVENT
-UID:f6d29b81293c2dc187a7@tis-rooms
+UID:df4c9f946651b3b1a853@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T173500
-DTEND;TZID=Europe/Moscow:20261207T191000
-SUMMARY:Сети и системы мобильной связи (Лекц
- ия)
-LOCATION:К-505
-DESCRIPTION:6 пара · Солчатов М.Э. · группы: З-Ик
- сМ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:da3494e2f04993bac38b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T173500
-DTEND;TZID=Europe/Moscow:20261208T191000
-SUMMARY:Микропроцессоры в системах мобильно
- й связи (Лекция)
-LOCATION:К-413
-DESCRIPTION:6 пара · Солчатов М.Э. · группы: З-Ик
- сМ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:345e2cd54f9da3b24475@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T122000
-DTEND;TZID=Europe/Moscow:20261209T135500
-SUMMARY:Оборудование систем мобильной связи
-  (Лекция)
-LOCATION:К-501
-DESCRIPTION:3 пара · Солчатов М.Э. · группы: З-Ик
- сМ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:1e113cbcef329bab1712@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T155000
-DTEND;TZID=Europe/Moscow:20261209T172500
-SUMMARY:Стандарты и технологии систем мобил
- ьной связи (Практика)
+DTSTART;TZID=Europe/Moscow:20261207T155000
+DTEND;TZID=Europe/Moscow:20261207T172500
+SUMMARY:зчО.Проектирование и эксплуатация с
+ етей связи
 LOCATION:К-413
 DESCRIPTION:5 пара · Солчатов М.Э. · группы: З-Ик
  сМ-231\, З-ИксЭ-231
 END:VEVENT
 BEGIN:VEVENT
-UID:4a79edb559f2de84be87@tis-rooms
+UID:dc02f2727857ba4c35e1@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T122000
-DTEND;TZID=Europe/Moscow:20261210T135500
-SUMMARY:Оборудование систем мобильной связи
-  (Практика)
-LOCATION:К-413
-DESCRIPTION:3 пара · Солчатов М.Э. · группы: З-Ик
- сМ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:e1f377020da9e5063345@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T140500
-DTEND;TZID=Europe/Moscow:20261210T154000
-SUMMARY:Стандарты и технологии систем мобил
- ьной связи (Лекция)
+DTSTART;TZID=Europe/Moscow:20261209T140500
+DTEND;TZID=Europe/Moscow:20261209T154000
+SUMMARY:Эксплуатация и сервис сооружений\, с
+ редств и оборудования мобильной радиосв
+ язи (Лекция)
 LOCATION:К-413
 DESCRIPTION:4 пара · Солчатов М.Э. · группы: З-Ик
  сМ-231\, З-ИксЭ-231
 END:VEVENT
 BEGIN:VEVENT
-UID:bc1f2ec0ddd454ab20e6@tis-rooms
+UID:30a5789f0fefecae47aa@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T155000
-DTEND;TZID=Europe/Moscow:20261210T172500
-SUMMARY:Проектирование и эксплуатация сетей
-  связи (Лекция)
-LOCATION:К-413
-DESCRIPTION:5 пара · Солчатов М.Э. · группы: З-Ик
- сМ-231\, З-ИксЭ-231
+DTSTART;TZID=Europe/Moscow:20261212T101500
+DTEND;TZID=Europe/Moscow:20261212T115000
+SUMMARY:экз.Сети и системы мобильной связи
+LOCATION:К-506
+DESCRIPTION:2 пара · Солчатов М.Э. · группы: З-Ик
+ сМ-231
 END:VEVENT
 END:VCALENDAR

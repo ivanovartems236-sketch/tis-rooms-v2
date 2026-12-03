@@ -17,214 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:089ae4cd5b132e24119c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T101500
-DTEND;TZID=Europe/Moscow:20261116T115000
-SUMMARY:Автоэксплуатационные материалы (Пра
- ктика)
-LOCATION:К-204
-DESCRIPTION:2 пара · Субботин А.Е. / Ториков А.В. 
- · группы: О-Ст-241
-END:VEVENT
-BEGIN:VEVENT
-UID:2898c08b87aa3355307b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T122000
-DTEND;TZID=Europe/Moscow:20261116T135500
-SUMMARY:Менеджмент и маркетинг на предприят
- иях легкой промышленности (Практика)
-LOCATION:К-204
-DESCRIPTION:3 пара · Семенова Л.В. · группы: ОЗ-К
- и-241
-END:VEVENT
-BEGIN:VEVENT
-UID:6f4cc596c6e3e157a71f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T140500
-DTEND;TZID=Europe/Moscow:20261116T154000
-SUMMARY:Теория и модели организации сервиса 
- энергетического оборудования (Лекция)
-LOCATION:К-204
-DESCRIPTION:4 пара · Фурсов В.А. · группы: О-МСЭ-25
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:348c9d3ea2a95a620b22@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T155000
-DTEND;TZID=Europe/Moscow:20261116T172500
-SUMMARY:Оценка управления техническим состо
- янием объектов и систем сервиса энергет
- ического оборудования (Лекция)
-LOCATION:К-204
-DESCRIPTION:5 пара · Макеенко И.П. · группы: О-МС
- Э-251
-END:VEVENT
-BEGIN:VEVENT
-UID:19db12d14c7acab96e8b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T083000
-DTEND;TZID=Europe/Moscow:20261117T100500
-SUMMARY:Сервисология (Практика)
-LOCATION:К-204
-DESCRIPTION:1 пара · Лазарева Н.В. · группы: О-Ст-
- 261
-END:VEVENT
-BEGIN:VEVENT
-UID:db8a85be29278c9fd24a@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T122000
-DTEND;TZID=Europe/Moscow:20261117T135500
-SUMMARY:Биология (Лекция)
-LOCATION:К-204
-DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Од
- л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:b94c7c2a233ce29fde5b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T140500
-DTEND;TZID=Europe/Moscow:20261117T154000
-SUMMARY:География (Лекция)
-LOCATION:К-204
-DESCRIPTION:4 пара · Ториков А.В. · группы: О-Одл-
- 9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:14c2de51dd3e1d3f390d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T155000
-DTEND;TZID=Europe/Moscow:20261117T172500
-SUMMARY:Технологии профессиональных коммун
- икаций в сервисе (Лекция)
-LOCATION:К-204
-DESCRIPTION:5 пара · Чимонина И.В. · группы: О-МС
- Т-261\, О-МСЭ-261
-END:VEVENT
-BEGIN:VEVENT
-UID:d62c8f9bd4206893e4f6@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T083000
-DTEND;TZID=Europe/Moscow:20261118T100500
-SUMMARY:Сервисология (Лекция)
-LOCATION:К-204
-DESCRIPTION:1 пара · Лазарева Н.В. · группы: О-Ст-
- 261
-END:VEVENT
-BEGIN:VEVENT
-UID:c59a29df243b5cb053dc@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T101500
-DTEND;TZID=Europe/Moscow:20261118T115000
-SUMMARY:Организация технического обслужива
- ния и ремонта автомобилей (Лекция)
-LOCATION:К-204
-DESCRIPTION:2 пара · Макеенко И.П. · группы: О-Ст-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:c941bc66acf193e67513@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T122000
-DTEND;TZID=Europe/Moscow:20261118T135500
-SUMMARY:Организация технического обслужива
- ния и ремонта автомобилей (Практика)
-LOCATION:К-204
-DESCRIPTION:3 пара · Макеенко И.П. · группы: О-Ст-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:f2cc942f7776e5d44a0d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T101500
-DTEND;TZID=Europe/Moscow:20261119T115000
-SUMMARY:Электрооборудование и электронные с
- истемы автомобиля (Практика)
-LOCATION:К-204
-DESCRIPTION:2 пара · Ториков А.В. · группы: О-Ст-24
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:0dbbd398acbc1700fe2c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T122000
-DTEND;TZID=Europe/Moscow:20261119T135500
-SUMMARY:Биология (Лекция)
-LOCATION:К-204
-DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Од
- л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:8a215d00939cfb9bf0bd@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T155000
-DTEND;TZID=Europe/Moscow:20261119T172500
-SUMMARY:Теория решения изобретательских зад
- ач (Практика)
-LOCATION:К-204
-DESCRIPTION:5 пара · Фурсов В.А. · группы: О-МСТ-26
- 1\, О-МСЭ-261
-END:VEVENT
-BEGIN:VEVENT
-UID:d113141d9988862e08cb@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T173500
-DTEND;TZID=Europe/Moscow:20261119T191000
-SUMMARY:Современные проблемы и направления 
- развития технической эксплуатации авто
- мобилей (Лекция)
-LOCATION:К-204
-DESCRIPTION:6 пара · Фурсов В.А. · группы: О-МСТ-26
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:24f5e2c4d0b1355d40c4@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T101500
-DTEND;TZID=Europe/Moscow:20261120T115000
-SUMMARY:Электрооборудование и электронные с
- истемы автомобиля (Лекция)
-LOCATION:К-204
-DESCRIPTION:2 пара · Ториков А.В. · группы: О-Ст-24
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:8e983d9cc24ebe2346b3@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T122000
-DTEND;TZID=Europe/Moscow:20261120T135500
-SUMMARY:Организация производства и технолог
- ии обслуживания на предприятиях сервиса
-  (по отраслям) (Практика)
-LOCATION:К-204
-DESCRIPTION:3 пара · Ториков А.В. · группы: О-Ст-24
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:6d018e77cf30f83af656@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T140500
-DTEND;TZID=Europe/Moscow:20261120T154000
-SUMMARY:Организация технического обслужива
- ния и ремонта автомобилей (Практика)
-LOCATION:К-204
-DESCRIPTION:4 пара · Макеенко И.П. · группы: О-Ст-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:7e19e135adbcbb84a564@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T155000
-DTEND;TZID=Europe/Moscow:20261120T172500
-SUMMARY:Расчет и проектирование инфраструкт
- уры предприятий автомобильного сервиса 
- (Лекция)
-LOCATION:К-204
-DESCRIPTION:5 пара · Фурсов В.А. · группы: О-МСТ-26
- 1
-END:VEVENT
-BEGIN:VEVENT
 UID:d7d79f37cb24947443b1@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261123T083000
@@ -255,6 +47,27 @@ SUMMARY:Биология (Лекция)
 LOCATION:К-204
 DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Од
  л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:46d71f86150d525dfe7a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T155000
+DTEND;TZID=Europe/Moscow:20261123T172500
+SUMMARY:Экономический анализ деятельности т
+ уристского предприятия (Лекция)
+LOCATION:К-204
+DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Т-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:299074f14c842e7e9273@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T173500
+DTEND;TZID=Europe/Moscow:20261123T191000
+SUMMARY:Туристско-рекреационное проектиров
+ ание (Лекция)
+LOCATION:К-204
+DESCRIPTION:6 пара · Ториков А.В. · группы: З-Т-231
 END:VEVENT
 BEGIN:VEVENT
 UID:de7c1f468a37bc8b7119@tis-rooms
@@ -288,6 +101,29 @@ SUMMARY:Организация производства и технолог
 LOCATION:К-204
 DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Сп-
  241
+END:VEVENT
+BEGIN:VEVENT
+UID:59a132d7b3a6f18b94bc@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T140500
+DTEND;TZID=Europe/Moscow:20261124T154000
+SUMMARY:Организация технического обслужива
+ ния и ремонта подстанций электрических 
+ сетей (Лекция)
+LOCATION:К-204
+DESCRIPTION:4 пара · Ториков А.В. · группы: З-Сэ-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:ccbc0dd62890d5b86cbd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T173500
+DTEND;TZID=Europe/Moscow:20261124T191000
+SUMMARY:Организация технического обслужива
+ ния и ремонта автомобилей (Лекция)
+LOCATION:К-204
+DESCRIPTION:6 пара · Макеенко И.П. · группы: З-Ст-
+ 231
 END:VEVENT
 BEGIN:VEVENT
 UID:ee457f70d8c56dd7d42f@tis-rooms
@@ -476,6 +312,27 @@ SUMMARY:Управление системами энергообеспеч
 LOCATION:К-204
 DESCRIPTION:7 пара · Фурсов В.А. · группы: О-МСЭ-26
  1
+END:VEVENT
+BEGIN:VEVENT
+UID:9307558130d8696c900d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T083000
+DTEND;TZID=Europe/Moscow:20261128T100500
+SUMMARY:Безопасность транспортных средств (
+ Лекция)
+LOCATION:К-204
+DESCRIPTION:1 пара · Макеенко И.П. · группы: З-Ст-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:e6170a97408c59149d45@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T101500
+DTEND;TZID=Europe/Moscow:20261128T115000
+SUMMARY:Туристско-рекреационное проектиров
+ ание (Практика)
+LOCATION:К-204
+DESCRIPTION:2 пара · Ториков А.В. · группы: З-Т-231
 END:VEVENT
 BEGIN:VEVENT
 UID:f55ba2ea0bf7154f7978@tis-rooms
@@ -738,68 +595,46 @@ DESCRIPTION:1 пара · Чимонина И.В. · группы: З-Сп-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:9692be5a3ad643ef706a@tis-rooms
+UID:f98ce0c43a264923fbef@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T155000
-DTEND;TZID=Europe/Moscow:20261207T172500
-SUMMARY:Экономический анализ деятельности т
- уристского предприятия (Лекция)
+DTSTART;TZID=Europe/Moscow:20261207T140500
+DTEND;TZID=Europe/Moscow:20261207T154000
+SUMMARY:Экспертиза и диагностика объектов и 
+ систем сервиса (Лекция)
 LOCATION:К-204
-DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Т-23
- 1
+DESCRIPTION:4 пара · Ториков А.В. · группы: З-Сж-23
+ 1\, З-Сп-231\, З-Ст-231\, З-Сэ-231
 END:VEVENT
 BEGIN:VEVENT
-UID:951350d7e31a84b92004@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T173500
-DTEND;TZID=Europe/Moscow:20261207T191000
-SUMMARY:Туристско-рекреационное проектиров
- ание (Лекция)
-LOCATION:К-204
-DESCRIPTION:6 пара · Ториков А.В. · группы: З-Т-231
-END:VEVENT
-BEGIN:VEVENT
-UID:3a5aa76b147543b0d449@tis-rooms
+UID:9479534e2ef107cd3d51@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261208T140500
 DTEND;TZID=Europe/Moscow:20261208T154000
-SUMMARY:Организация технического обслужива
- ния и ремонта подстанций электрических 
- сетей (Лекция)
+SUMMARY:Технология организации международн
+ ого туризма (Лекция)
 LOCATION:К-204
-DESCRIPTION:4 пара · Ториков А.В. · группы: З-Сэ-23
+DESCRIPTION:4 пара · Торикова Е.Ф. · группы: З-Т-23
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:ea2585dfae11f7e941cd@tis-rooms
+UID:b422ddae02a2c07de0c5@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T173500
-DTEND;TZID=Europe/Moscow:20261208T191000
-SUMMARY:Организация технического обслужива
- ния и ремонта автомобилей (Лекция)
+DTSTART;TZID=Europe/Moscow:20261209T122000
+DTEND;TZID=Europe/Moscow:20261209T135500
+SUMMARY:экз.Программно-аппаратные средства 
+ мультимедиа и компьютерной графики
 LOCATION:К-204
-DESCRIPTION:6 пара · Макеенко И.П. · группы: З-Ст-
- 231
+DESCRIPTION:3 пара · Братченко Н.Ю. · группы: З-Р
+ т-231
 END:VEVENT
 BEGIN:VEVENT
-UID:48ec235d8ba9410c7a96@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T083000
-DTEND;TZID=Europe/Moscow:20261212T100500
-SUMMARY:Безопасность транспортных средств (
- Лекция)
-LOCATION:К-204
-DESCRIPTION:1 пара · Макеенко И.П. · группы: З-Ст-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:d8d4b5d9a8da4ec5edcf@tis-rooms
+UID:591c3efc4badea915143@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261212T101500
 DTEND;TZID=Europe/Moscow:20261212T115000
-SUMMARY:Туристско-рекреационное проектиров
- ание (Практика)
+SUMMARY:зач.Барное дело
 LOCATION:К-204
-DESCRIPTION:2 пара · Ториков А.В. · группы: З-Т-231
+DESCRIPTION:2 пара · Чимонина И.В. · группы: З-Сп-
+ 231
 END:VEVENT
 END:VCALENDAR

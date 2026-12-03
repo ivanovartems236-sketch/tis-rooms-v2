@@ -17,146 +17,33 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e977ca67a9bd7adfe5fb@tis-rooms
+UID:e2d1dfd4fe58749a5b00@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T140500
-DTEND;TZID=Europe/Moscow:20261116T154000
-SUMMARY:Основы подготовки диссертации (Прак
- тика)
-LOCATION:К-609
-DESCRIPTION:4 пара · Гончаров В.Н. / Дрофа Е.А. · г
- руппы: О-МКИ-261
-END:VEVENT
-BEGIN:VEVENT
-UID:06610683b470464bd1b6@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T155000
-DTEND;TZID=Europe/Moscow:20261116T172500
-SUMMARY:Основы подготовки диссертации (Прак
- тика)
-LOCATION:К-609
-DESCRIPTION:5 пара · Гончаров В.Н. / Дрофа Е.А. · г
- руппы: О-МКИ-261
-END:VEVENT
-BEGIN:VEVENT
-UID:efb51cac76df083a9445@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T140500
-DTEND;TZID=Europe/Moscow:20261117T154000
-SUMMARY:Основы подготовки научной и учебной 
- литературы (Практика)
-LOCATION:К-313
-DESCRIPTION:4 пара · Колосова О.Ю. / Дрофа Е.А. · г
- руппы: О-МКИ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:5ff19d3a008ef3072a6a@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T155000
-DTEND;TZID=Europe/Moscow:20261117T172500
-SUMMARY:Основы подготовки научной и учебной 
- литературы (Практика)
-LOCATION:К-313
-DESCRIPTION:5 пара · Колосова О.Ю. / Дрофа Е.А. · г
- руппы: О-МКИ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:5a8568ea85f92f0cf550@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T101500
-DTEND;TZID=Europe/Moscow:20261118T115000
+DTSTART;TZID=Europe/Moscow:20261123T140500
+DTEND;TZID=Europe/Moscow:20261123T154000
 SUMMARY:Конструкторско-технологическая под
- готовка производства (Лаб.)
-LOCATION:В-301
-DESCRIPTION:2 пара · Целиковская О.С. / Дрофа Е.А.
-  · группы: О-Ки-231
+ готовка производства (Лекция)
+LOCATION:К-313
+DESCRIPTION:4 пара · Дрофа Е.А. · группы: З-Ки-231
 END:VEVENT
 BEGIN:VEVENT
-UID:14de837d9b5feb8d7ed2@tis-rooms
+UID:f33ee95ce93b29ff1c09@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T122000
-DTEND;TZID=Europe/Moscow:20261118T135500
-SUMMARY:Конструкторско-технологическая под
- готовка производства (Лаб.)
-LOCATION:В-301
-DESCRIPTION:3 пара · Целиковская О.С. / Дрофа Е.А.
-  · группы: О-Ки-231
+DTSTART;TZID=Europe/Moscow:20261123T155000
+DTEND;TZID=Europe/Moscow:20261123T172500
+SUMMARY:Управление производственной безопа
+ сностью (Лекция)
+LOCATION:К-609
+DESCRIPTION:5 пара · Дрофа Е.А. · группы: З-Тб-231
 END:VEVENT
 BEGIN:VEVENT
-UID:8cbb4f5941f6b18ffe74@tis-rooms
+UID:028140e04cc9710375ab@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T140500
-DTEND;TZID=Europe/Moscow:20261118T154000
-SUMMARY:Современные методы и средства иссле
- дований в легкой промышленности (Практи
- ка)
-LOCATION:К-301
-DESCRIPTION:4 пара · Дрофа Е.А. · группы: О-МКИ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:d4a30af6d38e3a7e0074@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T155000
-DTEND;TZID=Europe/Moscow:20261118T172500
-SUMMARY:Современные методы и средства иссле
- дований в легкой промышленности (Практи
- ка)
-LOCATION:К-301
-DESCRIPTION:5 пара · Дрофа Е.А. · группы: О-МКИ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:48bce51eaac07944fecd@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T173500
-DTEND;TZID=Europe/Moscow:20261118T191000
-SUMMARY:Проектирование одежды на основе объ
- емных композиционных материалов (Практи
- ка)
-LOCATION:К-301
-DESCRIPTION:6 пара · Дрофа Е.А. · группы: О-МКИ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:2a5f08cb2fbcd2fd1533@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T140500
-DTEND;TZID=Europe/Moscow:20261120T154000
-SUMMARY:Теория решения изобретательских зад
- ач (Лаб.)
-LOCATION:К-503
-DESCRIPTION:4 пара · Дрофа Е.А. · группы: О-МКИ-261
-END:VEVENT
-BEGIN:VEVENT
-UID:882ba151168e874318d6@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T155000
-DTEND;TZID=Europe/Moscow:20261120T172500
-SUMMARY:Современные проблемы науки и произв
- одства изделий легкой промышленности (Л
- екция)
-LOCATION:К-503
-DESCRIPTION:5 пара · Дрофа Е.А. · группы: О-МКИ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:152cc1e2ac8a859c1f6e@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T173500
-DTEND;TZID=Europe/Moscow:20261120T191000
-SUMMARY:Современные проблемы науки и произв
- одства изделий легкой промышленности (П
- рактика)
-LOCATION:К-301
-DESCRIPTION:6 пара · Дрофа Е.А. · группы: О-МКИ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:79c667f68a3d7bac0b2f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T192000
-DTEND;TZID=Europe/Moscow:20261120T205500
-SUMMARY:Современные проблемы науки и произв
- одства изделий легкой промышленности (П
- рактика)
-LOCATION:К-301
-DESCRIPTION:7 пара · Дрофа Е.А. · группы: О-МКИ-251
+DTSTART;TZID=Europe/Moscow:20261123T173500
+DTEND;TZID=Europe/Moscow:20261123T191000
+SUMMARY:Основы управления качеством (Лекция)
+LOCATION:К-609
+DESCRIPTION:6 пара · Дрофа Е.А. · группы: З-Тб-231
 END:VEVENT
 BEGIN:VEVENT
 UID:d42995393421d69af928@tis-rooms
@@ -167,6 +54,16 @@ SUMMARY:Современные методы и средства иссле
  дований в легкой промышленности (Лекция)
 LOCATION:К-301
 DESCRIPTION:4 пара · Дрофа Е.А. · группы: О-МКИ-251
+END:VEVENT
+BEGIN:VEVENT
+UID:7b7ba13ef6404c7f7d23@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T155000
+DTEND;TZID=Europe/Moscow:20261124T172500
+SUMMARY:Надзор и контроль в сфере безопаснос
+ ти (Лекция)
+LOCATION:К-609
+DESCRIPTION:5 пара · Дрофа Е.А. · группы: З-Тб-231
 END:VEVENT
 BEGIN:VEVENT
 UID:f9b90b5f4a3973581dce@tis-rooms
@@ -333,6 +230,15 @@ SUMMARY:Современные проблемы науки и произв
  екция)
 LOCATION:К-503
 DESCRIPTION:7 пара · Дрофа Е.А. · группы: О-МКИ-251
+END:VEVENT
+BEGIN:VEVENT
+UID:f7e69f7d8b679ef22027@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T101500
+DTEND;TZID=Europe/Moscow:20261128T115000
+SUMMARY:Основы управления качеством (Лаб.)
+LOCATION:К-609
+DESCRIPTION:2 пара · Дрофа Е.А. · группы: З-Тб-231
 END:VEVENT
 BEGIN:VEVENT
 UID:a7245d42cbdea5b5d915@tis-rooms
@@ -537,51 +443,62 @@ LOCATION:К-301
 DESCRIPTION:7 пара · Дрофа Е.А. · группы: О-МКИ-251
 END:VEVENT
 BEGIN:VEVENT
-UID:c6e3f54ee2adb2adddde@tis-rooms
+UID:35b48d5b66e4ef3d15bb@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T140500
-DTEND;TZID=Europe/Moscow:20261207T154000
-SUMMARY:Конструкторско-технологическая под
- готовка производства (Лекция)
-LOCATION:К-313
-DESCRIPTION:4 пара · Дрофа Е.А. · группы: З-Ки-231
-END:VEVENT
-BEGIN:VEVENT
-UID:582a52982aa4fbab4c69@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T155000
-DTEND;TZID=Europe/Moscow:20261207T172500
-SUMMARY:Управление производственной безопа
- сностью (Лекция)
+DTSTART;TZID=Europe/Moscow:20261207T101500
+DTEND;TZID=Europe/Moscow:20261207T115000
+SUMMARY:экз.Надзор и контроль в сфере безопа
+ сности
 LOCATION:К-609
-DESCRIPTION:5 пара · Дрофа Е.А. · группы: З-Тб-231
+DESCRIPTION:2 пара · Дрофа Е.А. · группы: З-Тб-231
 END:VEVENT
 BEGIN:VEVENT
-UID:8746a2f5e8629456b7f3@tis-rooms
+UID:4cdeeaf9d91fa6a1ed91@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T173500
-DTEND;TZID=Europe/Moscow:20261207T191000
-SUMMARY:Основы управления качеством (Лекция)
+DTSTART;TZID=Europe/Moscow:20261208T083000
+DTEND;TZID=Europe/Moscow:20261208T100500
+SUMMARY:Промышленная акустика (Лекция)
 LOCATION:К-609
-DESCRIPTION:6 пара · Дрофа Е.А. · группы: З-Тб-231
+DESCRIPTION:1 пара · Дрофа Е.А. · группы: З-Тб-231
 END:VEVENT
 BEGIN:VEVENT
-UID:aea384fec5b18ffd5e9b@tis-rooms
+UID:a2e286d4f94cf2663eec@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T155000
-DTEND;TZID=Europe/Moscow:20261208T172500
-SUMMARY:Надзор и контроль в сфере безопаснос
- ти (Лекция)
-LOCATION:К-609
-DESCRIPTION:5 пара · Дрофа Е.А. · группы: З-Тб-231
+DTSTART;TZID=Europe/Moscow:20261208T101500
+DTEND;TZID=Europe/Moscow:20261208T115000
+SUMMARY:Надежность технических систем и тех
+ ногенный риск (Лекция)
+LOCATION:К-602
+DESCRIPTION:2 пара · Дрофа Е.А. · группы: З-Тб-231
 END:VEVENT
 BEGIN:VEVENT
-UID:21af7915705ea4f21456@tis-rooms
+UID:0073324d7fa3a37322ef@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261208T122000
+DTEND;TZID=Europe/Moscow:20261208T135500
+SUMMARY:зач.Конструкторско-технологическая 
+ подготовка производства
+LOCATION:К-609
+DESCRIPTION:3 пара · Дрофа Е.А. · группы: З-Ки-231
+END:VEVENT
+BEGIN:VEVENT
+UID:ce66b059c5cb84d308cd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261209T101500
+DTEND;TZID=Europe/Moscow:20261209T115000
+SUMMARY:зач.Управление производственной без
+ опасностью
+LOCATION:К-612
+DESCRIPTION:2 пара · Дрофа Е.А. · группы: З-Тб-231
+END:VEVENT
+BEGIN:VEVENT
+UID:797498de96b60bdd00b6@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261212T101500
 DTEND;TZID=Europe/Moscow:20261212T115000
-SUMMARY:Основы управления качеством (Лаб.)
-LOCATION:К-609
-DESCRIPTION:2 пара · Дрофа Е.А. · группы: З-Тб-231
+SUMMARY:Конструирование одежды на индивидуа
+ льного потребителя (Лекция)
+LOCATION:К-503
+DESCRIPTION:2 пара · Дрофа Е.А. · группы: З-Ки-231
 END:VEVENT
 END:VCALENDAR

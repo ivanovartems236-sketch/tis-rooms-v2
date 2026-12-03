@@ -17,36 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f94ce7cb1c2a5850a609@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T122000
-DTEND;TZID=Europe/Moscow:20261117T135500
-SUMMARY:Механика (Лаб.)
-LOCATION:К-612
-DESCRIPTION:3 пара · Калинина А.С. · группы: О-Ки-
- 251
-END:VEVENT
-BEGIN:VEVENT
-UID:cb4dead687bf9b2f67f0@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261121T083000
-DTEND;TZID=Europe/Moscow:20261121T100500
-SUMMARY:История отрасли и введение в специал
- ьность (Лекция)
-LOCATION:К-612
-DESCRIPTION:1 пара · Кутин А.О. · группы: О-Тб-261
-END:VEVENT
-BEGIN:VEVENT
-UID:01b33df7324d569667cd@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261121T101500
-DTEND;TZID=Europe/Moscow:20261121T115000
-SUMMARY:История отрасли и введение в специал
- ьность (Практика)
-LOCATION:К-612
-DESCRIPTION:2 пара · Кутин А.О. · группы: О-Тб-261
-END:VEVENT
-BEGIN:VEVENT
 UID:ca55b1fc15e8e6c580dd@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261124T101500
@@ -57,6 +27,51 @@ DESCRIPTION:2 пара · Калинина А.С. · группы: О-Ки-
  251
 END:VEVENT
 BEGIN:VEVENT
+UID:739f801a1b8da240924b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T140500
+DTEND;TZID=Europe/Moscow:20261124T154000
+SUMMARY:Проектирование оснастки для ремонта
+  технологического оборудования (Лекция)
+LOCATION:К-612
+DESCRIPTION:4 пара · Калинина А.С. · группы: З-Тм-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:ff86ad81d5591eb3e973@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T155000
+DTEND;TZID=Europe/Moscow:20261124T172500
+SUMMARY:Проектирование предприятий по ремон
+ ту бытовых машин и приборов (Лекция)
+LOCATION:К-612
+DESCRIPTION:5 пара · Меронюк С.А. / Приходченко О
+ .В. · группы: З-Тм-231
+END:VEVENT
+BEGIN:VEVENT
+UID:cc6dbbf4714357ca39cb@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T101500
+DTEND;TZID=Europe/Moscow:20261125T115000
+SUMMARY:Монтаж\, эксплуатация и ремонт техно
+ логического оборудования (Лекция)
+LOCATION:К-612
+DESCRIPTION:2 пара · Калинина А.С. · группы: З-Тм-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:fec6efffd8da0839f59a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T122000
+DTEND;TZID=Europe/Moscow:20261125T135500
+SUMMARY:Проектирование оснастки для ремонта
+  технологического оборудования (Практик
+ а)
+LOCATION:К-612
+DESCRIPTION:3 пара · Калинина А.С. · группы: З-Тм-
+ 231
+END:VEVENT
+BEGIN:VEVENT
 UID:7c06f5759fdd274ffd95@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261126T122000
@@ -65,6 +80,17 @@ SUMMARY:Механика (Практика)
 LOCATION:К-612
 DESCRIPTION:3 пара · Калинина А.С. · группы: О-Ки-
  251
+END:VEVENT
+BEGIN:VEVENT
+UID:7ac76395912ef650f4d7@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T140500
+DTEND;TZID=Europe/Moscow:20261126T154000
+SUMMARY:Монтаж\, эксплуатация и ремонт техно
+ логического оборудования (Практика)
+LOCATION:К-612
+DESCRIPTION:4 пара · Калинина А.С. · группы: З-Тм-
+ 231
 END:VEVENT
 BEGIN:VEVENT
 UID:bd9f44f80b16925c3e07@tis-rooms
@@ -87,6 +113,41 @@ LOCATION:К-612
 DESCRIPTION:4 пара · Дрофа Е.А. · группы: О-МКИ-261
 END:VEVENT
 BEGIN:VEVENT
+UID:937c453b24afa30fd9be@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T155000
+DTEND;TZID=Europe/Moscow:20261127T172500
+SUMMARY:Проектирование бытовой техники (Лек
+ ция)
+LOCATION:К-612
+DESCRIPTION:5 пара · Малсугенов А.В. · группы: З-
+ Тм-231
+END:VEVENT
+BEGIN:VEVENT
+UID:b110119bc05d129432cb@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T173500
+DTEND;TZID=Europe/Moscow:20261127T191000
+SUMMARY:Проектирование технологии восстано
+ вления работоспособности бытовых машин 
+ и приборов (Лекция)
+LOCATION:К-612
+DESCRIPTION:6 пара · Малсугенов А.В. · группы: З-
+ Тм-231
+END:VEVENT
+BEGIN:VEVENT
+UID:3df3129ea0d4bfa2f0a0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T192000
+DTEND;TZID=Europe/Moscow:20261127T205500
+SUMMARY:Проектирование технологии восстано
+ вления работоспособности бытовых машин 
+ и приборов (Практика)
+LOCATION:К-612
+DESCRIPTION:7 пара · Малсугенов А.В. · группы: З-
+ Тм-231
+END:VEVENT
+BEGIN:VEVENT
 UID:19823219788084f0f74c@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261128T083000
@@ -107,6 +168,48 @@ SUMMARY:Введение в профессиональную деятель
 LOCATION:К-612
 DESCRIPTION:2 пара · Малсугенов А.В. · группы: О-
  Тм-261
+END:VEVENT
+BEGIN:VEVENT
+UID:3395ffa3407669c4a3b9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T122000
+DTEND;TZID=Europe/Moscow:20261128T135500
+SUMMARY:Технология отраслевого машинострое
+ ния (Лекция)
+LOCATION:К-612
+DESCRIPTION:3 пара · Малсугенов А.В. · группы: З-
+ Тм-231
+END:VEVENT
+BEGIN:VEVENT
+UID:a90ba0c57afc91bbfb69@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T140500
+DTEND;TZID=Europe/Moscow:20261128T154000
+SUMMARY:Бытовые машины и приборы (Лекция)
+LOCATION:К-612
+DESCRIPTION:4 пара · Малсугенов А.В. · группы: З-
+ Тм-231
+END:VEVENT
+BEGIN:VEVENT
+UID:a878e2b164f99977e0ce@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T155000
+DTEND;TZID=Europe/Moscow:20261128T172500
+SUMMARY:Бытовые машины и приборы (Практика)
+LOCATION:К-612
+DESCRIPTION:5 пара · Малсугенов А.В. · группы: З-
+ Тм-231
+END:VEVENT
+BEGIN:VEVENT
+UID:648f154fb3da9c13cb1c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T173500
+DTEND;TZID=Europe/Moscow:20261128T191000
+SUMMARY:Проектирование бытовой техники (Пра
+ ктика)
+LOCATION:К-612
+DESCRIPTION:6 пара · Погребной М.Н. / Малсугенов 
+ А.В. · группы: З-Тм-231
 END:VEVENT
 BEGIN:VEVENT
 UID:38044d3255c41484094e@tis-rooms
@@ -216,136 +319,78 @@ DESCRIPTION:3 пара · Малсугенов А.В. · группы: З-
  Тм-231
 END:VEVENT
 BEGIN:VEVENT
-UID:0d34c377e1aa14262b09@tis-rooms
+UID:2deb8950abea3608e71f@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T140500
-DTEND;TZID=Europe/Moscow:20261208T154000
-SUMMARY:Проектирование оснастки для ремонта
-  технологического оборудования (Лекция)
-LOCATION:К-612
-DESCRIPTION:4 пара · Калинина А.С. · группы: З-Тм-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:3638e1ade7ec82093240@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T155000
-DTEND;TZID=Europe/Moscow:20261208T172500
-SUMMARY:Проектирование предприятий по ремон
- ту бытовых машин и приборов (Лекция)
-LOCATION:К-612
-DESCRIPTION:5 пара · Меронюк С.А. / Приходченко О
- .В. · группы: З-Тм-231
-END:VEVENT
-BEGIN:VEVENT
-UID:1a0f67b8076808b2e619@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T101500
-DTEND;TZID=Europe/Moscow:20261209T115000
-SUMMARY:Монтаж\, эксплуатация и ремонт техно
- логического оборудования (Лекция)
-LOCATION:К-612
-DESCRIPTION:2 пара · Калинина А.С. · группы: З-Тм-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:9f0a48f28a8c06b6801f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T122000
-DTEND;TZID=Europe/Moscow:20261209T135500
-SUMMARY:Проектирование оснастки для ремонта
-  технологического оборудования (Практик
- а)
+DTSTART;TZID=Europe/Moscow:20261208T122000
+DTEND;TZID=Europe/Moscow:20261208T135500
+SUMMARY:Мембранное разделение полидисперсн
+ ых систем (Лекция)
 LOCATION:К-612
 DESCRIPTION:3 пара · Калинина А.С. · группы: З-Тм-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:9fa0888cb379ebed2f8e@tis-rooms
+UID:61d07e09339c3bf84b2f@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T140500
-DTEND;TZID=Europe/Moscow:20261210T154000
-SUMMARY:Монтаж\, эксплуатация и ремонт техно
- логического оборудования (Практика)
+DTSTART;TZID=Europe/Moscow:20261209T101500
+DTEND;TZID=Europe/Moscow:20261209T115000
+SUMMARY:зач.Управление производственной без
+ опасностью
 LOCATION:К-612
-DESCRIPTION:4 пара · Калинина А.С. · группы: З-Тм-
- 231
+DESCRIPTION:2 пара · Дрофа Е.А. · группы: З-Тб-231
 END:VEVENT
 BEGIN:VEVENT
-UID:9deffaaf486ba978a98a@tis-rooms
+UID:a1a2522c94dbea1bb065@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T155000
-DTEND;TZID=Europe/Moscow:20261211T172500
-SUMMARY:Проектирование бытовой техники (Лек
- ция)
+DTSTART;TZID=Europe/Moscow:20261209T155000
+DTEND;TZID=Europe/Moscow:20261209T172500
+SUMMARY:Организация эксплуатации и ремонта 
+ технологического оборудования (Лекция)
 LOCATION:К-612
 DESCRIPTION:5 пара · Малсугенов А.В. · группы: З-
  Тм-231
 END:VEVENT
 BEGIN:VEVENT
-UID:bac21ab7ac0d4b8f013f@tis-rooms
+UID:dd6ccd214d433668b044@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T173500
-DTEND;TZID=Europe/Moscow:20261211T191000
-SUMMARY:Проектирование технологии восстано
- вления работоспособности бытовых машин 
- и приборов (Лекция)
+DTSTART;TZID=Europe/Moscow:20261209T173500
+DTEND;TZID=Europe/Moscow:20261209T191000
+SUMMARY:Основы динамических расчетов (Лекци
+ я)
 LOCATION:К-612
 DESCRIPTION:6 пара · Малсугенов А.В. · группы: З-
  Тм-231
 END:VEVENT
 BEGIN:VEVENT
-UID:8775d624715cf497b2a2@tis-rooms
+UID:6fa2b9d7ba760b3c97e2@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T192000
-DTEND;TZID=Europe/Moscow:20261211T205500
-SUMMARY:Проектирование технологии восстано
- вления работоспособности бытовых машин 
- и приборов (Практика)
+DTSTART;TZID=Europe/Moscow:20261209T192000
+DTEND;TZID=Europe/Moscow:20261209T205500
+SUMMARY:Методы и средства диагностирования 
+ бытовых машин и приборов (Лекция)
 LOCATION:К-612
-DESCRIPTION:7 пара · Малсугенов А.В. · группы: З-
- Тм-231
+DESCRIPTION:7 пара · Меронюк С.А. / Малсугенов А.
+ В. · группы: З-Тм-231
 END:VEVENT
 BEGIN:VEVENT
-UID:a049055de38c59a9c241@tis-rooms
+UID:54771358e9518d4ef83a@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T122000
-DTEND;TZID=Europe/Moscow:20261212T135500
-SUMMARY:Технология отраслевого машинострое
- ния (Лекция)
-LOCATION:К-612
-DESCRIPTION:3 пара · Малсугенов А.В. · группы: З-
- Тм-231
-END:VEVENT
-BEGIN:VEVENT
-UID:8f3f8239b37eda487cf2@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T140500
-DTEND;TZID=Europe/Moscow:20261212T154000
-SUMMARY:Бытовые машины и приборы (Лекция)
-LOCATION:К-612
-DESCRIPTION:4 пара · Малсугенов А.В. · группы: З-
- Тм-231
-END:VEVENT
-BEGIN:VEVENT
-UID:7cfc92673dce93e0362d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T155000
-DTEND;TZID=Europe/Moscow:20261212T172500
-SUMMARY:Бытовые машины и приборы (Практика)
+DTSTART;TZID=Europe/Moscow:20261210T155000
+DTEND;TZID=Europe/Moscow:20261210T172500
+SUMMARY:экз.Технология отраслевого машиност
+ роения
 LOCATION:К-612
 DESCRIPTION:5 пара · Малсугенов А.В. · группы: З-
  Тм-231
 END:VEVENT
 BEGIN:VEVENT
-UID:c95bb27302ea28588421@tis-rooms
+UID:9e87cf247936a46d3ff1@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T173500
-DTEND;TZID=Europe/Moscow:20261212T191000
-SUMMARY:Проектирование бытовой техники (Пра
- ктика)
+DTSTART;TZID=Europe/Moscow:20261212T122000
+DTEND;TZID=Europe/Moscow:20261212T135500
+SUMMARY:экз.Проектирование бытовой техники
 LOCATION:К-612
-DESCRIPTION:6 пара · Погребной М.Н. / Малсугенов 
- А.В. · группы: З-Тм-231
+DESCRIPTION:3 пара · Малсугенов А.В. · группы: З-
+ Тм-231
 END:VEVENT
 END:VCALENDAR

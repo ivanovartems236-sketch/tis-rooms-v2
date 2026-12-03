@@ -17,6 +17,105 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:69f5d4398be83f5b1b1f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T140500
+DTEND;TZID=Europe/Moscow:20261123T154000
+SUMMARY:Техническая диагностика систем и ус
+ тройств автомобилей (Лекция)
+LOCATION:К-602
+DESCRIPTION:4 пара · Ториков А.В. · группы: З-Ст-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:2aca10a89f868f20b8b7@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T155000
+DTEND;TZID=Europe/Moscow:20261124T172500
+SUMMARY:Экономический анализ деятельности с
+ ервисного предприятия (Лекция)
+LOCATION:К-208
+DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Ст-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:3f5ca76f171a5e3aead9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T173500
+DTEND;TZID=Europe/Moscow:20261124T191000
+SUMMARY:Организация технического обслужива
+ ния и ремонта автомобилей (Лекция)
+LOCATION:К-204
+DESCRIPTION:6 пара · Макеенко И.П. · группы: З-Ст-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:10e25c2efe19658bfd45@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T140500
+DTEND;TZID=Europe/Moscow:20261125T154000
+SUMMARY:Техническая диагностика систем и ус
+ тройств автомобилей (Практика)
+LOCATION:К-607
+DESCRIPTION:4 пара · Ториков А.В. · группы: З-Ст-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f7a18f5ce40494015bf7@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T155000
+DTEND;TZID=Europe/Moscow:20261125T172500
+SUMMARY:Проектирование услуг на предприятия
+ х сервиса (Лекция)
+LOCATION:К-607
+DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Ст-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:d561edcb254a95b16c96@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T173500
+DTEND;TZID=Europe/Moscow:20261125T191000
+SUMMARY:Проектирование услуг на предприятия
+ х сервиса (Практика)
+LOCATION:К-208
+DESCRIPTION:6 пара · Субботин А.Е. / Лазарева Н.В.
+  · группы: З-Ст-231
+END:VEVENT
+BEGIN:VEVENT
+UID:897ca99f750fb321faba@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T140500
+DTEND;TZID=Europe/Moscow:20261126T154000
+SUMMARY:Управление качеством услуг сервиса (
+ Лекция)
+LOCATION:К-208
+DESCRIPTION:4 пара · Семенова Л.В. · группы: З-Ст-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:0554398442e0d90ad97a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T155000
+DTEND;TZID=Europe/Moscow:20261127T172500
+SUMMARY:Экономический анализ деятельности с
+ ервисного предприятия (Практика)
+LOCATION:К-607
+DESCRIPTION:5 пара · Ламанов С.Г. / Лазарева Н.В. 
+ · группы: З-Ст-231
+END:VEVENT
+BEGIN:VEVENT
+UID:53f03f6dad3c987224f8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T083000
+DTEND;TZID=Europe/Moscow:20261128T100500
+SUMMARY:Безопасность транспортных средств (
+ Лекция)
+LOCATION:К-204
+DESCRIPTION:1 пара · Макеенко И.П. · группы: З-Ст-
+ 231
+END:VEVENT
+BEGIN:VEVENT
 UID:7d4b961054e850c913d7@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261130T140500
@@ -83,102 +182,88 @@ DESCRIPTION:1 пара · Ториков А.В. · группы: З-Ст-23
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:92d5d78e899778bf62c7@tis-rooms
+UID:cbae3a372b9efc474266@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261207T140500
 DTEND;TZID=Europe/Moscow:20261207T154000
-SUMMARY:Техническая диагностика систем и ус
- тройств автомобилей (Лекция)
-LOCATION:К-602
+SUMMARY:Экспертиза и диагностика объектов и 
+ систем сервиса (Лекция)
+LOCATION:К-204
 DESCRIPTION:4 пара · Ториков А.В. · группы: З-Ст-23
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:2840383b38eaa5f27f1a@tis-rooms
+UID:28da8f80398ade880252@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T155000
-DTEND;TZID=Europe/Moscow:20261208T172500
-SUMMARY:Экономический анализ деятельности с
- ервисного предприятия (Лекция)
-LOCATION:К-208
-DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Ст-
- 231
+DTSTART;TZID=Europe/Moscow:20261208T140500
+DTEND;TZID=Europe/Moscow:20261208T154000
+SUMMARY:Инфраструктура предприятий сервиса 
+ (Лекция)
+LOCATION:К-607
+DESCRIPTION:4 пара · Фурсов В.А. · группы: З-Ст-231
 END:VEVENT
 BEGIN:VEVENT
-UID:6b94d603ef1709b049a7@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T173500
-DTEND;TZID=Europe/Moscow:20261208T191000
-SUMMARY:Организация технического обслужива
- ния и ремонта автомобилей (Лекция)
-LOCATION:К-204
-DESCRIPTION:6 пара · Макеенко И.П. · группы: З-Ст-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:c8fb315ea850247fefbf@tis-rooms
+UID:3699eb1e78ccca8c3796@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261209T140500
 DTEND;TZID=Europe/Moscow:20261209T154000
-SUMMARY:Техническая диагностика систем и ус
- тройств автомобилей (Практика)
-LOCATION:К-607
-DESCRIPTION:4 пара · Ториков А.В. · группы: З-Ст-23
- 1
+SUMMARY:Инновации в сервисе (Лекция)
+LOCATION:К-201
+DESCRIPTION:4 пара · Фурсов В.А. · группы: З-Ст-231
 END:VEVENT
 BEGIN:VEVENT
-UID:9ceb8652830c1bf016f7@tis-rooms
+UID:f67ce7809d6609b385c4@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T155000
-DTEND;TZID=Europe/Moscow:20261209T172500
-SUMMARY:Проектирование услуг на предприятия
- х сервиса (Лекция)
-LOCATION:К-607
-DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Ст-
+DTSTART;TZID=Europe/Moscow:20261210T101500
+DTEND;TZID=Europe/Moscow:20261210T115000
+SUMMARY:зач.Безопасность транспортных средс
+ тв
+LOCATION:К-210
+DESCRIPTION:2 пара · Макеенко И.П. · группы: З-Ст-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:2608c34ccac5bc9ec9c3@tis-rooms
+UID:d8a05dbe41373ff828b4@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T173500
-DTEND;TZID=Europe/Moscow:20261209T191000
-SUMMARY:Проектирование услуг на предприятия
- х сервиса (Практика)
-LOCATION:К-208
-DESCRIPTION:6 пара · Субботин А.Е. / Лазарева Н.В.
-  · группы: З-Ст-231
-END:VEVENT
-BEGIN:VEVENT
-UID:78fb80864ddc6867997d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T140500
-DTEND;TZID=Europe/Moscow:20261210T154000
-SUMMARY:Управление качеством услуг сервиса (
- Лекция)
-LOCATION:К-208
-DESCRIPTION:4 пара · Семенова Л.В. · группы: З-Ст-
+DTSTART;TZID=Europe/Moscow:20261211T101500
+DTEND;TZID=Europe/Moscow:20261211T115000
+SUMMARY:экз.Экономический анализ деятельнос
+ ти сервисного предприятия
+LOCATION:К-607
+DESCRIPTION:2 пара · Лазарева Н.В. · группы: З-Ст-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:799417021cc180a600fc@tis-rooms
+UID:64e760c9612a40ef7619@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T155000
-DTEND;TZID=Europe/Moscow:20261211T172500
-SUMMARY:Экономический анализ деятельности с
- ервисного предприятия (Практика)
+DTSTART;TZID=Europe/Moscow:20261211T122000
+DTEND;TZID=Europe/Moscow:20261211T135500
+SUMMARY:экз.Экономический анализ деятельнос
+ ти сервисного предприятия
 LOCATION:К-607
-DESCRIPTION:5 пара · Ламанов С.Г. / Лазарева Н.В. 
- · группы: З-Ст-231
+DESCRIPTION:3 пара · Лазарева Н.В. · группы: З-Ст-
+ 231
 END:VEVENT
 BEGIN:VEVENT
-UID:954f0d51d699eb042b1d@tis-rooms
+UID:5c5edf304fe56f16fbab@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T083000
-DTEND;TZID=Europe/Moscow:20261212T100500
-SUMMARY:Безопасность транспортных средств (
- Лекция)
-LOCATION:К-204
-DESCRIPTION:1 пара · Макеенко И.П. · группы: З-Ст-
+DTSTART;TZID=Europe/Moscow:20261211T140500
+DTEND;TZID=Europe/Moscow:20261211T154000
+SUMMARY:экз.Экономический анализ деятельнос
+ ти сервисного предприятия
+LOCATION:К-607
+DESCRIPTION:4 пара · Лазарева Н.В. · группы: З-Ст-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:910db0a78dae0f1538b1@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261212T122000
+DTEND;TZID=Europe/Moscow:20261212T135500
+SUMMARY:экз.Организация технического обслуж
+ ивания и ремонта автомобилей
+LOCATION:К-205
+DESCRIPTION:3 пара · Макеенко И.П. · группы: З-Ст-
  231
 END:VEVENT
 END:VCALENDAR

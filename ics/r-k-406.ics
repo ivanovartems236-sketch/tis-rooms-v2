@@ -17,209 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:040677e36471e79ecc23@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T083000
-DTEND;TZID=Europe/Moscow:20261116T100500
-SUMMARY:Внедрение и поддержка компьютерных 
- систем (Лекция)
-LOCATION:К-406
-DESCRIPTION:1 пара · Следский А.А. · группы: О-Ис
- п-11-251\, О-Исп-9-241
-END:VEVENT
-BEGIN:VEVENT
-UID:4e69ee91887fc53dc6d1@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T101500
-DTEND;TZID=Europe/Moscow:20261116T115000
-SUMMARY:Моделирование систем (Лекция)
-LOCATION:К-406
-DESCRIPTION:2 пара · Саиег Т.Х. · группы: О-ИстТ-24
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:f036e38464e9a8a3b76e@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T122000
-DTEND;TZID=Europe/Moscow:20261116T135500
-SUMMARY:Инфокоммуникационные системы и сети
-  (Лекция)
-LOCATION:К-406
-DESCRIPTION:3 пара · Шепеть И.П. · группы: О-ИстТ-
- 241
-END:VEVENT
-BEGIN:VEVENT
-UID:54b73553772da36625dc@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T083000
-DTEND;TZID=Europe/Moscow:20261117T100500
-SUMMARY:Разработка программных модулей (Лек
- ция)
-LOCATION:К-406
-DESCRIPTION:1 пара · Баранова Т.М. · группы: О-Ис
- п-11-251\, О-Исп-9-241
-END:VEVENT
-BEGIN:VEVENT
-UID:cb7ec2899c71bfc917e6@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T101500
-DTEND;TZID=Europe/Moscow:20261117T115000
-SUMMARY:Стандартизация\, сертификация и конт
- роль качества информационных систем (Ле
- кция)
-LOCATION:К-406
-DESCRIPTION:2 пара · Следский А.А. · группы: О-Ис
- тТ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:e0ebdf051792f34b8dab@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T155000
-DTEND;TZID=Europe/Moscow:20261117T172500
-SUMMARY:Методы исследования и моделирования
-  информационных процессов и технологий (
- Практика)
-LOCATION:К-406
-DESCRIPTION:5 пара · Орлова А.Ю. · группы: О-МИСТ-
- 251
-END:VEVENT
-BEGIN:VEVENT
-UID:9250fc93f1ec07f44aa5@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T173500
-DTEND;TZID=Europe/Moscow:20261117T191000
-SUMMARY:Анализ и синтез информационных сист
- ем (Лаб.)
-LOCATION:К-406
-DESCRIPTION:6 пара · Шепеть И.П. · группы: О-МИСТ-
- 251
-END:VEVENT
-BEGIN:VEVENT
-UID:839c6777e6c0fdfd0ed0@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T083000
-DTEND;TZID=Europe/Moscow:20261118T100500
-SUMMARY:ПП САПР (Лекция)
-LOCATION:К-406
-DESCRIPTION:1 пара · Шепеть И.П. · группы: О-ИстТ-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:9e4a89a7bf8890ceab52@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T101500
-DTEND;TZID=Europe/Moscow:20261118T115000
-SUMMARY:Информатика (Лекция)
-LOCATION:К-406
-DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-О
- дл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:c8d2a06f28bc523cd8df@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T122000
-DTEND;TZID=Europe/Moscow:20261118T135500
-SUMMARY:Специальные разделы информатики (Ла
- б.)
-LOCATION:К-406
-DESCRIPTION:3 пара · Саиег Т.Х. · группы: О-Рт-251
-END:VEVENT
-BEGIN:VEVENT
-UID:ee3dc0a2bc624fc8cecf@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T140500
-DTEND;TZID=Europe/Moscow:20261118T154000
-SUMMARY:Технология мультимедиа (Практика)
-LOCATION:К-406
-DESCRIPTION:4 пара · Саиег Т.Х. · группы: О-Исп-9-25
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:3288492624de95f194e9@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T155000
-DTEND;TZID=Europe/Moscow:20261118T172500
-SUMMARY:Системная инженерия (Практика)
-LOCATION:К-406
-DESCRIPTION:5 пара · Шепеть И.П. · группы: О-МИСТ-
- 251
-END:VEVENT
-BEGIN:VEVENT
-UID:7520435e57dec45827e3@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T173500
-DTEND;TZID=Europe/Moscow:20261118T191000
-SUMMARY:Инструментальные платформы информа
- ционных и коммуникационных технологий (
- Практика)
-LOCATION:К-406
-DESCRIPTION:6 пара · Саиег Т.Х. · группы: О-МИСТ-25
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:9a9dcf4f82c10fe4408f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T083000
-DTEND;TZID=Europe/Moscow:20261119T100500
-SUMMARY:Информатика (Лекция)
-LOCATION:К-406
-DESCRIPTION:1 пара · Анкудинов К.А. · группы: О-О
- дл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:712a95e0e4a02a2cbe1a@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T101500
-DTEND;TZID=Europe/Moscow:20261119T115000
-SUMMARY:Администрирование информационных с
- истем (Лаб.)
-LOCATION:К-406
-DESCRIPTION:2 пара · Саиег Т.Х. · группы: О-ИстТ-24
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:5625492eb191cdd935e3@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T140500
-DTEND;TZID=Europe/Moscow:20261119T154000
-SUMMARY:Технология мультимедиа (Лекция)
-LOCATION:К-406
-DESCRIPTION:4 пара · Саиег Т.Х. · группы: О-Исп-9-25
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:b87d72e2787aafd498a3@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T155000
-DTEND;TZID=Europe/Moscow:20261120T172500
-SUMMARY:Системная инженерия (Лекция)
-LOCATION:К-406
-DESCRIPTION:5 пара · Шепеть И.П. · группы: О-МИСТ-
- 251
-END:VEVENT
-BEGIN:VEVENT
-UID:352a9c1232fed1092499@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T173500
-DTEND;TZID=Europe/Moscow:20261120T191000
-SUMMARY:Информационное обеспечение стратег
- ического планирования (Практика)
-LOCATION:К-406
-DESCRIPTION:6 пара · Черепов П.В. · группы: О-МИС
- Т-251
-END:VEVENT
-BEGIN:VEVENT
-UID:be5444acf8accf6564f1@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T192000
-DTEND;TZID=Europe/Moscow:20261120T205500
-SUMMARY:Информационное обеспечение стратег
- ического планирования (Практика)
-LOCATION:К-406
-DESCRIPTION:7 пара · Черепов П.В. · группы: О-МИС
- Т-251
-END:VEVENT
-BEGIN:VEVENT
 UID:a48d81950b1aca99e2f8@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261123T083000
@@ -250,6 +47,28 @@ SUMMARY:Технология мультимедиа (Практика)
 LOCATION:К-406
 DESCRIPTION:3 пара · Саиег Т.Х. · группы: О-Исп-9-25
  1
+END:VEVENT
+BEGIN:VEVENT
+UID:0d21844dd3120bad9dfa@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T140500
+DTEND;TZID=Europe/Moscow:20261123T154000
+SUMMARY:Администрирование информационных с
+ истем (Лекция)
+LOCATION:К-406
+DESCRIPTION:4 пара · Саиег Т.Х. · группы: З-ИстТ-23
+ 1\, З-ИстУ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:4846f4dec9b687247cea@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T155000
+DTEND;TZID=Europe/Moscow:20261123T172500
+SUMMARY:Периферийное оборудование вычислит
+ ельных систем (Лекция)
+LOCATION:К-406
+DESCRIPTION:5 пара · Следский А.А. · группы: З-Ис
+ тТ-231
 END:VEVENT
 BEGIN:VEVENT
 UID:c700b0e42015566af11d@tis-rooms
@@ -380,6 +199,28 @@ LOCATION:К-406
 DESCRIPTION:4 пара · Саиег Т.Х. · группы: О-Рт-251
 END:VEVENT
 BEGIN:VEVENT
+UID:0288df45612f5f8905b9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T155000
+DTEND;TZID=Europe/Moscow:20261126T172500
+SUMMARY:Проектирование информационных сист
+ ем управления (Лекция)
+LOCATION:К-406
+DESCRIPTION:5 пара · Саиег Т.Х. · группы: З-ИстТ-23
+ 1\, З-ИстУ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:e6beeec211aea384e746@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T173500
+DTEND;TZID=Europe/Moscow:20261126T191000
+SUMMARY:Микроконтроллерная техника систем у
+ правления (Лаб.)
+LOCATION:К-406
+DESCRIPTION:6 пара · Шепеть И.П. · группы: З-ИстУ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
 UID:5bae815cd9566fe62be6@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261126T192000
@@ -421,6 +262,17 @@ SUMMARY:Математическая логика и теория алго
 LOCATION:К-406
 DESCRIPTION:3 пара · Саиег Т.Х. · группы: О-ИстТ-25
  1
+END:VEVENT
+BEGIN:VEVENT
+UID:270ad097d5ba9cd75b32@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T140500
+DTEND;TZID=Europe/Moscow:20261127T154000
+SUMMARY:Системы поддержки принятия решений (
+ Лаб.)
+LOCATION:К-406
+DESCRIPTION:4 пара · Следский А.А. · группы: З-Ис
+ тТ-231
 END:VEVENT
 BEGIN:VEVENT
 UID:f444781312a02f189958@tis-rooms
@@ -671,58 +523,26 @@ DESCRIPTION:5 пара · Саиег Т.Х. · группы: З-ИстТ-23
  1\, З-ИстУ-231
 END:VEVENT
 BEGIN:VEVENT
-UID:06fbfdeaa3f724537907@tis-rooms
+UID:92df25ac104737e6900d@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T140500
-DTEND;TZID=Europe/Moscow:20261207T154000
-SUMMARY:Администрирование информационных с
- истем (Лекция)
+DTSTART;TZID=Europe/Moscow:20261208T140500
+DTEND;TZID=Europe/Moscow:20261208T154000
+SUMMARY:Методы и средства проектирования ин
+ формационных систем и технологий (Лекци
+ я)
 LOCATION:К-406
-DESCRIPTION:4 пара · Саиег Т.Х. · группы: З-ИстТ-23
+DESCRIPTION:4 пара · Орлова А.Ю. · группы: З-ИстТ-
+ 231\, З-ИстУ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:7532f6560156d3d5f593@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261212T101500
+DTEND;TZID=Europe/Moscow:20261212T115000
+SUMMARY:экз.Администрирование информационн
+ ых систем
+LOCATION:К-406
+DESCRIPTION:2 пара · Саиег Т.Х. · группы: З-ИстТ-23
  1\, З-ИстУ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:22ef06dee7a80a540d0f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T155000
-DTEND;TZID=Europe/Moscow:20261207T172500
-SUMMARY:Периферийное оборудование вычислит
- ельных систем (Лекция)
-LOCATION:К-406
-DESCRIPTION:5 пара · Следский А.А. · группы: З-Ис
- тТ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:f31e6ea432b00029177f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T155000
-DTEND;TZID=Europe/Moscow:20261210T172500
-SUMMARY:Проектирование информационных сист
- ем управления (Лекция)
-LOCATION:К-406
-DESCRIPTION:5 пара · Саиег Т.Х. · группы: З-ИстТ-23
- 1\, З-ИстУ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:851dd27eb0a751a8e7e7@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T173500
-DTEND;TZID=Europe/Moscow:20261210T191000
-SUMMARY:Микроконтроллерная техника систем у
- правления (Лаб.)
-LOCATION:К-406
-DESCRIPTION:6 пара · Шепеть И.П. · группы: З-ИстУ-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:e0583ef8bbd2d558a768@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T140500
-DTEND;TZID=Europe/Moscow:20261211T154000
-SUMMARY:Системы поддержки принятия решений (
- Лаб.)
-LOCATION:К-406
-DESCRIPTION:4 пара · Следский А.А. · группы: З-Ис
- тТ-231
 END:VEVENT
 END:VCALENDAR

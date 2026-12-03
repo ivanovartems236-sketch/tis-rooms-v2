@@ -17,26 +17,26 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c9dbd5be8186192dbdbd@tis-rooms
+UID:f8ae77971888fa8362ff@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T101500
-DTEND;TZID=Europe/Moscow:20261120T115000
-SUMMARY:Основы брендинга и мерчандайзинга (П
- рактика)
+DTSTART;TZID=Europe/Moscow:20261123T140500
+DTEND;TZID=Europe/Moscow:20261123T154000
+SUMMARY:Техническая диагностика систем и ус
+ тройств автомобилей (Лекция)
 LOCATION:К-602
-DESCRIPTION:2 пара · Лазарева Н.В. · группы: О-Ки-
- 231
+DESCRIPTION:4 пара · Ториков А.В. · группы: З-Ст-23
+ 1
 END:VEVENT
 BEGIN:VEVENT
-UID:3361c2d288559e22407c@tis-rooms
+UID:4797acb343dcb6b24483@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T122000
-DTEND;TZID=Europe/Moscow:20261120T135500
-SUMMARY:Основы брендинга и мерчандайзинга (П
- рактика)
+DTSTART;TZID=Europe/Moscow:20261123T155000
+DTEND;TZID=Europe/Moscow:20261123T172500
+SUMMARY:Организация технического обслужива
+ ния и ремонта энергетического оборудова
+ ния (Лекция)
 LOCATION:К-602
-DESCRIPTION:3 пара · Лазарева Н.В. · группы: О-Ки-
- 231
+DESCRIPTION:5 пара · Фурсов В.А. · группы: З-Сэ-231
 END:VEVENT
 BEGIN:VEVENT
 UID:ba1015dda16c8582746b@tis-rooms
@@ -48,6 +48,39 @@ SUMMARY:Менеджмент автотранспортных и серви
 LOCATION:К-602
 DESCRIPTION:4 пара · Субботин А.Е. / Семенова Л.В.
   · группы: О-МСТ-251
+END:VEVENT
+BEGIN:VEVENT
+UID:ef33ae788657e543bafe@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T140500
+DTEND;TZID=Europe/Moscow:20261125T154000
+SUMMARY:Технология и организация экскурсион
+ ных услуг (Лекция)
+LOCATION:К-602
+DESCRIPTION:4 пара · Торикова Е.Ф. · группы: З-Т-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:00660294fdc386b111fc@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T155000
+DTEND;TZID=Europe/Moscow:20261125T172500
+SUMMARY:Экономический анализ деятельности т
+ уристского предприятия (Практика)
+LOCATION:К-602
+DESCRIPTION:5 пара · Надеина А.Е. / Лазарева Н.В. 
+ · группы: З-Т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:e068f0030fce41192f32@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T140500
+DTEND;TZID=Europe/Moscow:20261127T154000
+SUMMARY:Основы брендинга и мерчандайзинга (Л
+ екция)
+LOCATION:К-602
+DESCRIPTION:4 пара · Лазарева Н.В. · группы: З-Ки-
+ 231
 END:VEVENT
 BEGIN:VEVENT
 UID:96bbce152ef62761bb21@tis-rooms
@@ -128,58 +161,35 @@ DESCRIPTION:1 пара · Надеина А.Е. / Торикова Е.Ф.
  · группы: З-Т-231
 END:VEVENT
 BEGIN:VEVENT
-UID:5a9b108fcde73fce6e19@tis-rooms
+UID:09b344b4d8cde2528920@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T140500
-DTEND;TZID=Europe/Moscow:20261207T154000
-SUMMARY:Техническая диагностика систем и ус
- тройств автомобилей (Лекция)
+DTSTART;TZID=Europe/Moscow:20261208T101500
+DTEND;TZID=Europe/Moscow:20261208T115000
+SUMMARY:Надежность технических систем и тех
+ ногенный риск (Лекция)
 LOCATION:К-602
-DESCRIPTION:4 пара · Ториков А.В. · группы: З-Ст-23
- 1
+DESCRIPTION:2 пара · Дрофа Е.А. · группы: З-Тб-231
 END:VEVENT
 BEGIN:VEVENT
-UID:7d27490dab2927163e80@tis-rooms
+UID:49206dbe811972ed41f0@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T155000
-DTEND;TZID=Europe/Moscow:20261207T172500
-SUMMARY:Организация технического обслужива
- ния и ремонта энергетического оборудова
- ния (Лекция)
+DTSTART;TZID=Europe/Moscow:20261210T122000
+DTEND;TZID=Europe/Moscow:20261210T135500
+SUMMARY:экз.Управление многоквартирными дом
+ ами
 LOCATION:К-602
-DESCRIPTION:5 пара · Фурсов В.А. · группы: З-Сэ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:d865aa8fa02ab0911151@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T140500
-DTEND;TZID=Europe/Moscow:20261209T154000
-SUMMARY:Технология и организация экскурсион
- ных услуг (Лекция)
-LOCATION:К-602
-DESCRIPTION:4 пара · Торикова Е.Ф. · группы: З-Т-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:b7a7b3c520a375f2ede4@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T155000
-DTEND;TZID=Europe/Moscow:20261209T172500
-SUMMARY:Экономический анализ деятельности т
- уристского предприятия (Практика)
-LOCATION:К-602
-DESCRIPTION:5 пара · Надеина А.Е. / Лазарева Н.В. 
- · группы: З-Т-231
-END:VEVENT
-BEGIN:VEVENT
-UID:dd2217116d7e1a537272@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T140500
-DTEND;TZID=Europe/Moscow:20261211T154000
-SUMMARY:Основы брендинга и мерчандайзинга (Л
- екция)
-LOCATION:К-602
-DESCRIPTION:4 пара · Лазарева Н.В. · группы: З-Ки-
+DESCRIPTION:3 пара · Макеенко И.П. · группы: З-Сж-
  231
+END:VEVENT
+BEGIN:VEVENT
+UID:4f5fedbe1fd0da6ae34f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T101500
+DTEND;TZID=Europe/Moscow:20261211T115000
+SUMMARY:экз.Технология разработки туристско
+ го маршрута
+LOCATION:К-602
+DESCRIPTION:2 пара · Торикова Е.Ф. · группы: З-Т-23
+ 1
 END:VEVENT
 END:VCALENDAR

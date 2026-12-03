@@ -17,6 +17,106 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:7479e9f46708115143a7@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T155000
+DTEND;TZID=Europe/Moscow:20261123T172500
+SUMMARY:Организация и технология специальны
+ х видов питания (Лекция)
+LOCATION:К-201
+DESCRIPTION:5 пара · Чимонина И.В. · группы: З-Сп-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:853286f484002391f6e6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T155000
+DTEND;TZID=Europe/Moscow:20261124T172500
+SUMMARY:Экономический анализ деятельности с
+ ервисного предприятия (Лекция)
+LOCATION:К-208
+DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Сп-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:083a20eb10a036de3d5b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T173500
+DTEND;TZID=Europe/Moscow:20261124T191000
+SUMMARY:Безопасность\, санитария и гигиена п
+ редприятий общественного питания (Лекци
+ я)
+LOCATION:К-208
+DESCRIPTION:6 пара · Чимонина И.В. · группы: З-Сп-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:81e5eb8df26f6cf4ebe3@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T155000
+DTEND;TZID=Europe/Moscow:20261125T172500
+SUMMARY:Проектирование услуг на предприятия
+ х сервиса (Лекция)
+LOCATION:К-607
+DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Сп-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:58db617d741e4a7c3bb6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T173500
+DTEND;TZID=Europe/Moscow:20261125T191000
+SUMMARY:Проектирование услуг на предприятия
+ х сервиса (Практика)
+LOCATION:К-208
+DESCRIPTION:6 пара · Субботин А.Е. / Лазарева Н.В.
+  · группы: З-Сп-231
+END:VEVENT
+BEGIN:VEVENT
+UID:9860153913fe9cf152b3@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T192000
+DTEND;TZID=Europe/Moscow:20261125T205500
+SUMMARY:Безопасность\, санитария и гигиена п
+ редприятий общественного питания (Практ
+ ика)
+LOCATION:К-208
+DESCRIPTION:7 пара · Чимонина И.В. · группы: З-Сп-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:09278f3e0c9545b89743@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T140500
+DTEND;TZID=Europe/Moscow:20261126T154000
+SUMMARY:Управление качеством услуг сервиса (
+ Лекция)
+LOCATION:К-208
+DESCRIPTION:4 пара · Семенова Л.В. · группы: З-Сп-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:93c6485592bc098cff04@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T155000
+DTEND;TZID=Europe/Moscow:20261127T172500
+SUMMARY:Экономический анализ деятельности с
+ ервисного предприятия (Практика)
+LOCATION:К-607
+DESCRIPTION:5 пара · Ламанов С.Г. / Лазарева Н.В. 
+ · группы: З-Сп-231
+END:VEVENT
+BEGIN:VEVENT
+UID:f273bc1d798b18bf9ef1@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T101500
+DTEND;TZID=Europe/Moscow:20261128T115000
+SUMMARY:Барное дело (Лекция)
+LOCATION:К-205
+DESCRIPTION:2 пара · Чимонина И.В. · группы: З-Сп-
+ 231
+END:VEVENT
+BEGIN:VEVENT
 UID:1d9c4cb3011d0138820f@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261130T155000
@@ -82,102 +182,86 @@ DESCRIPTION:1 пара · Чимонина И.В. · группы: З-Сп-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:549300dabb1cb1ec7c27@tis-rooms
+UID:4c49bcaef4c2fe36e6c3@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T155000
-DTEND;TZID=Europe/Moscow:20261207T172500
-SUMMARY:Организация и технология специальны
- х видов питания (Лекция)
+DTSTART;TZID=Europe/Moscow:20261207T140500
+DTEND;TZID=Europe/Moscow:20261207T154000
+SUMMARY:Экспертиза и диагностика объектов и 
+ систем сервиса (Лекция)
+LOCATION:К-204
+DESCRIPTION:4 пара · Ториков А.В. · группы: З-Сп-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:e6f33580cdaffecc8cf9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261208T140500
+DTEND;TZID=Europe/Moscow:20261208T154000
+SUMMARY:Инфраструктура предприятий сервиса 
+ (Лекция)
+LOCATION:К-607
+DESCRIPTION:4 пара · Фурсов В.А. · группы: З-Сп-231
+END:VEVENT
+BEGIN:VEVENT
+UID:a3d2c63b6fcb57d8c04c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261209T140500
+DTEND;TZID=Europe/Moscow:20261209T154000
+SUMMARY:Инновации в сервисе (Лекция)
 LOCATION:К-201
-DESCRIPTION:5 пара · Чимонина И.В. · группы: З-Сп-
- 231
+DESCRIPTION:4 пара · Фурсов В.А. · группы: З-Сп-231
 END:VEVENT
 BEGIN:VEVENT
-UID:65e389b1343c39b20313@tis-rooms
+UID:3e2533f2c0f784b136e2@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T155000
-DTEND;TZID=Europe/Moscow:20261208T172500
-SUMMARY:Экономический анализ деятельности с
- ервисного предприятия (Лекция)
+DTSTART;TZID=Europe/Moscow:20261210T101500
+DTEND;TZID=Europe/Moscow:20261210T115000
+SUMMARY:экз.Организация и технология специа
+ льных видов питания
 LOCATION:К-208
-DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Сп-
+DESCRIPTION:2 пара · Чимонина И.В. · группы: З-Сп-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:ce7b54bf987307d0d16c@tis-rooms
+UID:91672b5afe73cf8607fe@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T173500
-DTEND;TZID=Europe/Moscow:20261208T191000
-SUMMARY:Безопасность\, санитария и гигиена п
- редприятий общественного питания (Лекци
- я)
-LOCATION:К-208
-DESCRIPTION:6 пара · Чимонина И.В. · группы: З-Сп-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:ba528a7db44ff98ae930@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T155000
-DTEND;TZID=Europe/Moscow:20261209T172500
-SUMMARY:Проектирование услуг на предприятия
- х сервиса (Лекция)
+DTSTART;TZID=Europe/Moscow:20261211T101500
+DTEND;TZID=Europe/Moscow:20261211T115000
+SUMMARY:экз.Экономический анализ деятельнос
+ ти сервисного предприятия
 LOCATION:К-607
-DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Сп-
+DESCRIPTION:2 пара · Лазарева Н.В. · группы: З-Сп-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:90133bbf91769295a124@tis-rooms
+UID:d2d145acddd3c080bdd1@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T173500
-DTEND;TZID=Europe/Moscow:20261209T191000
-SUMMARY:Проектирование услуг на предприятия
- х сервиса (Практика)
-LOCATION:К-208
-DESCRIPTION:6 пара · Субботин А.Е. / Лазарева Н.В.
-  · группы: З-Сп-231
-END:VEVENT
-BEGIN:VEVENT
-UID:4da960726ea0fef9122d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T192000
-DTEND;TZID=Europe/Moscow:20261209T205500
-SUMMARY:Безопасность\, санитария и гигиена п
- редприятий общественного питания (Практ
- ика)
-LOCATION:К-208
-DESCRIPTION:7 пара · Чимонина И.В. · группы: З-Сп-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:28463fe7ff25751140ba@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T140500
-DTEND;TZID=Europe/Moscow:20261210T154000
-SUMMARY:Управление качеством услуг сервиса (
- Лекция)
-LOCATION:К-208
-DESCRIPTION:4 пара · Семенова Л.В. · группы: З-Сп-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:d2de8ea89c598ebe4c1d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T155000
-DTEND;TZID=Europe/Moscow:20261211T172500
-SUMMARY:Экономический анализ деятельности с
- ервисного предприятия (Практика)
+DTSTART;TZID=Europe/Moscow:20261211T122000
+DTEND;TZID=Europe/Moscow:20261211T135500
+SUMMARY:экз.Экономический анализ деятельнос
+ ти сервисного предприятия
 LOCATION:К-607
-DESCRIPTION:5 пара · Ламанов С.Г. / Лазарева Н.В. 
- · группы: З-Сп-231
+DESCRIPTION:3 пара · Лазарева Н.В. · группы: З-Сп-
+ 231
 END:VEVENT
 BEGIN:VEVENT
-UID:9185cdcde8bc9442af1a@tis-rooms
+UID:4e04333c5bad2c946626@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T140500
+DTEND;TZID=Europe/Moscow:20261211T154000
+SUMMARY:экз.Экономический анализ деятельнос
+ ти сервисного предприятия
+LOCATION:К-607
+DESCRIPTION:4 пара · Лазарева Н.В. · группы: З-Сп-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:20edd1fc46f4e19351c2@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261212T101500
 DTEND;TZID=Europe/Moscow:20261212T115000
-SUMMARY:Барное дело (Лекция)
-LOCATION:К-205
+SUMMARY:зач.Барное дело
+LOCATION:К-204
 DESCRIPTION:2 пара · Чимонина И.В. · группы: З-Сп-
  231
 END:VEVENT

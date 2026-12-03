@@ -17,92 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c93f6ccd3f3629824352@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T083000
-DTEND;TZID=Europe/Moscow:20261116T100500
-SUMMARY:Общая теория связи (Лекция)
-LOCATION:К-506
-DESCRIPTION:1 пара · Сагдеев К.М. · группы: ОЗ-Ик
- сМ-241
-END:VEVENT
-BEGIN:VEVENT
-UID:899a7c9a171575cc45b8@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T101500
-DTEND;TZID=Europe/Moscow:20261116T115000
-SUMMARY:Цифровая схемотехника телекоммуник
- ационных устройств (Лекция)
-LOCATION:К-506
-DESCRIPTION:2 пара · Сагдеев К.М. · группы: ОЗ-Ик
- сМ-241
-END:VEVENT
-BEGIN:VEVENT
-UID:671729e0df30f2c91825@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T101500
-DTEND;TZID=Europe/Moscow:20261118T115000
-SUMMARY:Оборудование систем мобильной связи
-  (Практика)
-LOCATION:К-506
-DESCRIPTION:2 пара · Солчатов М.Э. · группы: О-Ик
- сМ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:d2cc61f58bfb879cb874@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T083000
-DTEND;TZID=Europe/Moscow:20261119T100500
-SUMMARY:Радиопередающие устройства (Лекция)
-LOCATION:К-506
-DESCRIPTION:1 пара · Сагдеев К.М. · группы: О-Икс
- М-241
-END:VEVENT
-BEGIN:VEVENT
-UID:e85248762503f6602829@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T101500
-DTEND;TZID=Europe/Moscow:20261119T115000
-SUMMARY:Радиопередающие устройства (Лаб.)
-LOCATION:К-506
-DESCRIPTION:2 пара · Кутепов А.Л. / Сагдеев К.М. · 
- группы: О-ИксМ-241
-END:VEVENT
-BEGIN:VEVENT
-UID:d7d02c9f9ac089b13b50@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T122000
-DTEND;TZID=Europe/Moscow:20261119T135500
-SUMMARY:Общая теория связи (Лаб.)
-LOCATION:К-506
-DESCRIPTION:3 пара · Кутепов А.Л. / Сагдеев К.М. · 
- группы: О-ИксМ-241
-END:VEVENT
-BEGIN:VEVENT
-UID:b58e13fd90ace695c111@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T101500
-DTEND;TZID=Europe/Moscow:20261120T115000
-SUMMARY:Стандартизация\, сертификация и упра
- вление качеством радиотехнических сист
- ем (Лекция)
-LOCATION:К-506
-DESCRIPTION:2 пара · Братченко Н.Ю. · группы: О-Р
- т-231
-END:VEVENT
-BEGIN:VEVENT
-UID:f7172a50060fde7e789c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T122000
-DTEND;TZID=Europe/Moscow:20261120T135500
-SUMMARY:Стандартизация\, сертификация и упра
- вление качеством радиотехнических сист
- ем (Практика)
-LOCATION:К-506
-DESCRIPTION:3 пара · Братченко Н.Ю. · группы: О-Р
- т-231
-END:VEVENT
-BEGIN:VEVENT
 UID:99dc51f66e8031518e79@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261123T083000
@@ -134,6 +48,18 @@ DESCRIPTION:3 пара · Солчатов М.Э. · группы: О-Ик
  сМ-231
 END:VEVENT
 BEGIN:VEVENT
+UID:0ee6cc5fd851b0bb6b08@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T173500
+DTEND;TZID=Europe/Moscow:20261123T191000
+SUMMARY:Безопасность и защита информации дл
+ я автоматизированных систем управления 
+ технологическими процессами (Лекция)
+LOCATION:К-506
+DESCRIPTION:6 пара · Шепеть И.П. · группы: З-ИксЭ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
 UID:d248eab7c01fe9dba3d9@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261124T101500
@@ -154,6 +80,30 @@ SUMMARY:Диагностика и обслуживание радиоэле
 LOCATION:К-506
 DESCRIPTION:3 пара · Гривенная Н.В. · группы: О-Р
  т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:1d2f1b21286859f0b66f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T140500
+DTEND;TZID=Europe/Moscow:20261124T154000
+SUMMARY:Системы диспетчерского управления и
+  сбора данных на объектах энергетики (Ле
+ кция)
+LOCATION:К-506
+DESCRIPTION:4 пара · Горяинов М.Ф. · группы: З-Ик
+ сЭ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:78c34d8262d347dde8ea@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T155000
+DTEND;TZID=Europe/Moscow:20261124T172500
+SUMMARY:Системы диспетчерского управления и
+  сбора данных на объектах энергетики (Пр
+ актика)
+LOCATION:К-506
+DESCRIPTION:5 пара · Горяинов М.Ф. · группы: З-Ик
+ сЭ-231
 END:VEVENT
 BEGIN:VEVENT
 UID:6b4d1bf3d42c9776e5f8@tis-rooms
@@ -211,6 +161,30 @@ DESCRIPTION:2 пара · Гривенная Н.В. · группы: О-Р
  т-231
 END:VEVENT
 BEGIN:VEVENT
+UID:e43c64141eb47445c41a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T140500
+DTEND;TZID=Europe/Moscow:20261126T154000
+SUMMARY:Диагностика и обслуживание радиоэле
+ ктронных средств бытового назначения (Л
+ екция)
+LOCATION:К-506
+DESCRIPTION:4 пара · Горяинов М.Ф. · группы: З-Рт-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:fe215a98109324582820@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T155000
+DTEND;TZID=Europe/Moscow:20261126T172500
+SUMMARY:Диагностика и обслуживание радиоэле
+ ктронных средств бытового назначения (П
+ рактика)
+LOCATION:К-506
+DESCRIPTION:5 пара · Горяинов М.Ф. · группы: З-Рт-
+ 231
+END:VEVENT
+BEGIN:VEVENT
 UID:d298b6546c4ec3c698c5@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261127T083000
@@ -243,6 +217,28 @@ SUMMARY:Основы компьютерного проектировани
  тика)
 LOCATION:К-506
 DESCRIPTION:3 пара · Братченко Н.Ю. · группы: О-И
+ ксМ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:735475a95f304b170c3c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T140500
+DTEND;TZID=Europe/Moscow:20261127T154000
+SUMMARY:Устройства сверхвысоких частот и ан
+ тенны (Лекция)
+LOCATION:К-506
+DESCRIPTION:4 пара · Шаяхметов О.Х. · группы: З-И
+ ксМ-231\, З-ИксЭ-231\, З-Рт-231
+END:VEVENT
+BEGIN:VEVENT
+UID:846d26c07030cf06c7e8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T155000
+DTEND;TZID=Europe/Moscow:20261127T172500
+SUMMARY:Теория информационной безопасности 
+ и защита инфокоммуникаций (Практика)
+LOCATION:К-506
+DESCRIPTION:5 пара · Шаяхметов О.Х. · группы: З-И
  ксМ-231
 END:VEVENT
 BEGIN:VEVENT
@@ -366,85 +362,56 @@ DESCRIPTION:3 пара · Братченко Н.Ю. · группы: О-Р
  т-231
 END:VEVENT
 BEGIN:VEVENT
-UID:f9f9c7806dfdb5273803@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T173500
-DTEND;TZID=Europe/Moscow:20261207T191000
-SUMMARY:Безопасность и защита информации дл
- я автоматизированных систем управления 
- технологическими процессами (Лекция)
-LOCATION:К-506
-DESCRIPTION:6 пара · Шепеть И.П. · группы: З-ИксЭ-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:e0eaeb60e3368b7ca31b@tis-rooms
+UID:b2a0db38416ddc10da8a@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261208T140500
 DTEND;TZID=Europe/Moscow:20261208T154000
-SUMMARY:Системы диспетчерского управления и
-  сбора данных на объектах энергетики (Ле
- кция)
+SUMMARY:экз.Устройства генерирования и форм
+ ирования сигналов
 LOCATION:К-506
-DESCRIPTION:4 пара · Горяинов М.Ф. · группы: З-Ик
- сЭ-231
+DESCRIPTION:4 пара · Сагдеев К.М. · группы: З-Рт-23
+ 1
 END:VEVENT
 BEGIN:VEVENT
-UID:6128b93c4891b74db142@tis-rooms
+UID:34e73de829bad77dc56a@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261208T155000
 DTEND;TZID=Europe/Moscow:20261208T172500
-SUMMARY:Системы диспетчерского управления и
-  сбора данных на объектах энергетики (Пр
- актика)
+SUMMARY:экз.Устройства генерирования и форм
+ ирования сигналов
 LOCATION:К-506
-DESCRIPTION:5 пара · Горяинов М.Ф. · группы: З-Ик
- сЭ-231
+DESCRIPTION:5 пара · Сагдеев К.М. · группы: З-Рт-23
+ 1
 END:VEVENT
 BEGIN:VEVENT
-UID:3373b296e258b430cc7f@tis-rooms
+UID:db86a3614eb6c78f21f1@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T140500
-DTEND;TZID=Europe/Moscow:20261210T154000
-SUMMARY:Диагностика и обслуживание радиоэле
- ктронных средств бытового назначения (Л
- екция)
+DTSTART;TZID=Europe/Moscow:20261208T173500
+DTEND;TZID=Europe/Moscow:20261208T191000
+SUMMARY:экз.Устройства генерирования и форм
+ ирования сигналов
 LOCATION:К-506
-DESCRIPTION:4 пара · Горяинов М.Ф. · группы: З-Рт-
- 231
+DESCRIPTION:6 пара · Сагдеев К.М. · группы: З-Рт-23
+ 1
 END:VEVENT
 BEGIN:VEVENT
-UID:783718ed0ecd669c3f97@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T155000
-DTEND;TZID=Europe/Moscow:20261210T172500
-SUMMARY:Диагностика и обслуживание радиоэле
- ктронных средств бытового назначения (П
- рактика)
-LOCATION:К-506
-DESCRIPTION:5 пара · Горяинов М.Ф. · группы: З-Рт-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:cb3d4b848009d7f2b3c6@tis-rooms
+UID:e9a7a99d78d9c61fd552@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261211T140500
 DTEND;TZID=Europe/Moscow:20261211T154000
-SUMMARY:Устройства сверхвысоких частот и ан
- тенны (Лекция)
+SUMMARY:Радиотехнические системы (Лекция)
 LOCATION:К-506
-DESCRIPTION:4 пара · Шаяхметов О.Х. · группы: З-И
- ксМ-231\, З-ИксЭ-231\, З-Рт-231
+DESCRIPTION:4 пара · Сагдеев К.М. · группы: З-Рт-23
+ 1
 END:VEVENT
 BEGIN:VEVENT
-UID:5120e4bf4bb94b60166d@tis-rooms
+UID:121890dd243902ec5941@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T155000
-DTEND;TZID=Europe/Moscow:20261211T172500
-SUMMARY:Теория информационной безопасности 
- и защита инфокоммуникаций (Практика)
+DTSTART;TZID=Europe/Moscow:20261212T101500
+DTEND;TZID=Europe/Moscow:20261212T115000
+SUMMARY:экз.Сети и системы мобильной связи
 LOCATION:К-506
-DESCRIPTION:5 пара · Шаяхметов О.Х. · группы: З-И
- ксМ-231
+DESCRIPTION:2 пара · Солчатов М.Э. · группы: З-Ик
+ сМ-231
 END:VEVENT
 END:VCALENDAR

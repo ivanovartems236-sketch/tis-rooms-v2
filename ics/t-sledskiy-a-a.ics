@@ -17,116 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cdf8ea0fe1d55aaeb13a@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T083000
-DTEND;TZID=Europe/Moscow:20261116T100500
-SUMMARY:Внедрение и поддержка компьютерных 
- систем (Лекция)
-LOCATION:К-406
-DESCRIPTION:1 пара · Следский А.А. · группы: О-Ис
- п-11-251\, О-Исп-9-241
-END:VEVENT
-BEGIN:VEVENT
-UID:d96b3549af448109080f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T101500
-DTEND;TZID=Europe/Moscow:20261116T115000
-SUMMARY:Технология программирования (Лаб.)
-LOCATION:В-202
-DESCRIPTION:2 пара · Следский А.А. · группы: О-Ис
- тТ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:a3d7cb736acbafd7535b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T122000
-DTEND;TZID=Europe/Moscow:20261116T135500
-SUMMARY:Разработка мобильных приложений (Ле
- кция)
-LOCATION:К-401
-DESCRIPTION:3 пара · Следский А.А. · группы: О-Ис
- п-11-251\, О-Исп-9-241
-END:VEVENT
-BEGIN:VEVENT
-UID:f0f5cf5539e9d482e782@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T083000
-DTEND;TZID=Europe/Moscow:20261117T100500
-SUMMARY:Стандартизация\, сертификация и конт
- роль качества информационных систем (Пр
- актика)
-LOCATION:К-502
-DESCRIPTION:1 пара · Следский А.А. · группы: О-Ис
- тТ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:030aee3e673e9cce66ba@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T101500
-DTEND;TZID=Europe/Moscow:20261117T115000
-SUMMARY:Стандартизация\, сертификация и конт
- роль качества информационных систем (Ле
- кция)
-LOCATION:К-406
-DESCRIPTION:2 пара · Следский А.А. · группы: О-Ис
- тТ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:ff040ecc0aa17791a7fd@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T122000
-DTEND;TZID=Europe/Moscow:20261117T135500
-SUMMARY:зчО.Разработка мобильных приложений
-LOCATION:К-502
-DESCRIPTION:3 пара · Следский А.А. · группы: О-Ис
- п-11-251\, О-Исп-9-241
-END:VEVENT
-BEGIN:VEVENT
-UID:6c5286cc990a47572be7@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T140500
-DTEND;TZID=Europe/Moscow:20261117T154000
-SUMMARY:Системы поддержки принятия решений (
- Лекция)
-LOCATION:К-401
-DESCRIPTION:4 пара · Следский А.А. · группы: О-Ис
- тТ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:5da1cda5340db0132f4c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T155000
-DTEND;TZID=Europe/Moscow:20261117T172500
-SUMMARY:Периферийное оборудование вычислит
- ельных систем (Лаб.)
-LOCATION:В-201
-DESCRIPTION:5 пара · Следский А.А. · группы: О-Ис
- тТ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:218d66797b61ee56e05f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T083000
-DTEND;TZID=Europe/Moscow:20261118T100500
-SUMMARY:Технология программирования (Лекция
- )
-LOCATION:К-401
-DESCRIPTION:1 пара · Следский А.А. · группы: О-Ис
- тТ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:1537908c50ab808211f3@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T101500
-DTEND;TZID=Europe/Moscow:20261118T115000
-SUMMARY:Системы поддержки принятия решений (
- Лаб.)
-LOCATION:К-502
-DESCRIPTION:2 пара · Следский А.А. · группы: О-Ис
- тТ-231
-END:VEVENT
-BEGIN:VEVENT
 UID:0c067fa3a000ba66474b@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261123T083000
@@ -172,6 +62,17 @@ DESCRIPTION:4 пара · Следский А.А. · группы: ОЗ-И
  стТ-251
 END:VEVENT
 BEGIN:VEVENT
+UID:c7ee1bf45aa24fae13cc@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T155000
+DTEND;TZID=Europe/Moscow:20261123T172500
+SUMMARY:Периферийное оборудование вычислит
+ ельных систем (Лекция)
+LOCATION:К-406
+DESCRIPTION:5 пара · Следский А.А. · группы: З-Ис
+ тТ-231
+END:VEVENT
+BEGIN:VEVENT
 UID:14bc5d6c4fe1b192ee6e@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261125T083000
@@ -204,6 +105,28 @@ DESCRIPTION:3 пара · Следский А.А. · группы: О-Ис
  тТ-251
 END:VEVENT
 BEGIN:VEVENT
+UID:7495316e8fb1eb3fc6d0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T140500
+DTEND;TZID=Europe/Moscow:20261125T154000
+SUMMARY:Периферийное оборудование вычислит
+ ельных систем (Лаб.)
+LOCATION:К-401
+DESCRIPTION:4 пара · Следский А.А. · группы: З-Ис
+ тТ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:fdbdc0489035bccfeaba@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T155000
+DTEND;TZID=Europe/Moscow:20261125T172500
+SUMMARY:Системы поддержки принятия решений (
+ Лекция)
+LOCATION:К-501
+DESCRIPTION:5 пара · Следский А.А. · группы: З-Ис
+ тТ-231
+END:VEVENT
+BEGIN:VEVENT
 UID:36618f0e755bd355d01b@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261126T140500
@@ -213,6 +136,28 @@ SUMMARY:Системы поддержки принятия решений (
 LOCATION:К-408
 DESCRIPTION:4 пара · Следский А.А. · группы: О-Ис
  тТ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:a371658c31dc120c83b6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T140500
+DTEND;TZID=Europe/Moscow:20261127T154000
+SUMMARY:Системы поддержки принятия решений (
+ Лаб.)
+LOCATION:К-406
+DESCRIPTION:4 пара · Следский А.А. · группы: З-Ис
+ тТ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:eecfa55f8fc5a7287058@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T155000
+DTEND;TZID=Europe/Moscow:20261127T172500
+SUMMARY:Надежность информационных систем (Л
+ екция)
+LOCATION:К-408
+DESCRIPTION:5 пара · Следский А.А. · группы: З-Ис
+ тТ-231\, З-ИстУ-231
 END:VEVENT
 BEGIN:VEVENT
 UID:f8ab70f85b36c696e90a@tis-rooms
@@ -313,60 +258,5 @@ SUMMARY:зач.Системы поддержки принятия реше
 LOCATION:К-502
 DESCRIPTION:6 пара · Следский А.А. · группы: З-Ис
  тТ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:d37fbe862a53229ef46f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T155000
-DTEND;TZID=Europe/Moscow:20261207T172500
-SUMMARY:Периферийное оборудование вычислит
- ельных систем (Лекция)
-LOCATION:К-406
-DESCRIPTION:5 пара · Следский А.А. · группы: З-Ис
- тТ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:9e72bb38b32082236fb9@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T140500
-DTEND;TZID=Europe/Moscow:20261209T154000
-SUMMARY:Периферийное оборудование вычислит
- ельных систем (Лаб.)
-LOCATION:К-401
-DESCRIPTION:4 пара · Следский А.А. · группы: З-Ис
- тТ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:4b45d2c712d8a072c503@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T155000
-DTEND;TZID=Europe/Moscow:20261209T172500
-SUMMARY:Системы поддержки принятия решений (
- Лекция)
-LOCATION:К-501
-DESCRIPTION:5 пара · Следский А.А. · группы: З-Ис
- тТ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:367c75d72655e2c5fce6@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T140500
-DTEND;TZID=Europe/Moscow:20261211T154000
-SUMMARY:Системы поддержки принятия решений (
- Лаб.)
-LOCATION:К-406
-DESCRIPTION:4 пара · Следский А.А. · группы: З-Ис
- тТ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:1cd310c168403ada13f4@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T155000
-DTEND;TZID=Europe/Moscow:20261211T172500
-SUMMARY:Надежность информационных систем (Л
- екция)
-LOCATION:К-408
-DESCRIPTION:5 пара · Следский А.А. · группы: З-Ис
- тТ-231\, З-ИстУ-231
 END:VEVENT
 END:VCALENDAR

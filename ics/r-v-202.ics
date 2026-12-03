@@ -17,172 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c09fcff51413b9b0e245@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T083000
-DTEND;TZID=Europe/Moscow:20261116T100500
-SUMMARY:Технологии обработки информации (Ла
- б.)
-LOCATION:В-202
-DESCRIPTION:1 пара · Янковец Ю.Г. / Черепов П.В. · 
- группы: О-ИстТ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:e0718b3070d1b3267b34@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T101500
-DTEND;TZID=Europe/Moscow:20261116T115000
-SUMMARY:Технология программирования (Лаб.)
-LOCATION:В-202
-DESCRIPTION:2 пара · Следский А.А. · группы: О-Ис
- тТ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:974a1d71368492c6a317@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T155000
-DTEND;TZID=Europe/Moscow:20261116T172500
-SUMMARY:Современные проблемы науки и произв
- одства (информационные системы) (Лаб.)
-LOCATION:В-202
-DESCRIPTION:5 пара · Черепов П.В. · группы: О-МИС
- Т-261
-END:VEVENT
-BEGIN:VEVENT
-UID:677cb8f0f0cfdf6f13b9@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T173500
-DTEND;TZID=Europe/Moscow:20261116T191000
-SUMMARY:Теория решения изобретательских зад
- ач (Практика)
-LOCATION:В-202
-DESCRIPTION:6 пара · Шепеть И.П. · группы: О-МИСТ-
- 261
-END:VEVENT
-BEGIN:VEVENT
-UID:dc0a2917f6e47e557f85@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T192000
-DTEND;TZID=Europe/Moscow:20261117T205500
-SUMMARY:Цифровые технологии в профессиональ
- ной деятельности (Лаб.)
-LOCATION:В-202
-DESCRIPTION:7 пара · Черепов П.В. · группы: О-МЭ-26
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:30b2fb3acaaea87b1810@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T083000
-DTEND;TZID=Europe/Moscow:20261118T100500
-SUMMARY:Разработка программных модулей (Лек
- ция)
-LOCATION:В-202
-DESCRIPTION:1 пара · Баранова Т.М. · группы: О-Ис
- п-11-251\, О-Исп-9-241
-END:VEVENT
-BEGIN:VEVENT
-UID:387cc4f884755b819bfe@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T101500
-DTEND;TZID=Europe/Moscow:20261118T115000
-SUMMARY:Разработка программных модулей (Лек
- ция)
-LOCATION:В-202
-DESCRIPTION:2 пара · Баранова Т.М. · группы: О-Ис
- п-11-251\, О-Исп-9-241
-END:VEVENT
-BEGIN:VEVENT
-UID:c86cbe3a3327e5cc036b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T122000
-DTEND;TZID=Europe/Moscow:20261118T135500
-SUMMARY:Разработка программных модулей (Пра
- ктика)
-LOCATION:В-202
-DESCRIPTION:3 пара · Баранова Т.М. · группы: О-Ис
- п-11-251\, О-Исп-9-241
-END:VEVENT
-BEGIN:VEVENT
-UID:cb7d4248539d5590957b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T140500
-DTEND;TZID=Europe/Moscow:20261118T154000
-SUMMARY:Разработка программных модулей (Пра
- ктика)
-LOCATION:В-202
-DESCRIPTION:4 пара · Баранова Т.М. · группы: О-Ис
- п-11-251\, О-Исп-9-241
-END:VEVENT
-BEGIN:VEVENT
-UID:487337c78c6a5ec57827@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T101500
-DTEND;TZID=Europe/Moscow:20261119T115000
-SUMMARY:Конструирование одежды на индивидуа
- льного потребителя (Лаб.)
-LOCATION:В-202
-DESCRIPTION:2 пара · Озерова Д.Б. · группы: О-Ки-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:e4ddea87caccca617331@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T122000
-DTEND;TZID=Europe/Moscow:20261119T135500
-SUMMARY:Конструирование одежды на индивидуа
- льного потребителя (Лаб.)
-LOCATION:В-202
-DESCRIPTION:3 пара · Озерова Д.Б. · группы: О-Ки-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:b2f887ceb7e65e1cd408@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T140500
-DTEND;TZID=Europe/Moscow:20261119T154000
-SUMMARY:Методы исследования и моделирования
-  информационных процессов и технологий (
- Практика)
-LOCATION:В-202
-DESCRIPTION:4 пара · Орлова А.Ю. · группы: ОЗ-МИС
- Т-251
-END:VEVENT
-BEGIN:VEVENT
-UID:dca699df638c4d44bc25@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T173500
-DTEND;TZID=Europe/Moscow:20261119T191000
-SUMMARY:Теория решения изобретательских зад
- ач (Лекция)
-LOCATION:В-202
-DESCRIPTION:6 пара · Шепеть И.П. · группы: О-МИСТ-
- 261
-END:VEVENT
-BEGIN:VEVENT
-UID:040d431baec196ff0045@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T192000
-DTEND;TZID=Europe/Moscow:20261119T205500
-SUMMARY:Модели и методы проектирования инфо
- рмационных систем (Лаб.)
-LOCATION:В-202
-DESCRIPTION:7 пара · Черепов П.В. · группы: О-МИС
- Т-261
-END:VEVENT
-BEGIN:VEVENT
-UID:b30f8dccc8ffeb599278@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T140500
-DTEND;TZID=Europe/Moscow:20261120T154000
-SUMMARY:Методы исследования и моделирования
-  информационных процессов и технологий (
- Лекция)
-LOCATION:В-202
-DESCRIPTION:4 пара · Орлова А.Ю. · группы: О-МИСТ-
- 251
-END:VEVENT
-BEGIN:VEVENT
 UID:9cbd091fdf00b7595e16@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261123T101500
@@ -191,6 +25,16 @@ SUMMARY:Информатика (Лекция)
 LOCATION:В-202
 DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-О
  дл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:642e9607d190228eb4a2@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T155000
+DTEND;TZID=Europe/Moscow:20261123T172500
+SUMMARY:"САПР одежды ""Грация""" (Лекция)
+LOCATION:В-202
+DESCRIPTION:5 пара · Еремина Ю.В. · группы: З-Ки-23
+ 1
 END:VEVENT
 BEGIN:VEVENT
 UID:689e14e7e9ef70d4d7af@tis-rooms
@@ -223,6 +67,17 @@ SUMMARY:Веб - программирование (Лекция)
 LOCATION:В-202
 DESCRIPTION:1 пара · Архипов В.В. · группы: О-Исп-
  11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:74197d51929785e35a05@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T101500
+DTEND;TZID=Europe/Moscow:20261124T115000
+SUMMARY:Проектирование изделий легкой промы
+ шленности в САПР (Лекция)
+LOCATION:В-202
+DESCRIPTION:2 пара · Еремина Ю.В. · группы: З-Ки-23
+ 1
 END:VEVENT
 BEGIN:VEVENT
 UID:e62d84045dabe673637e@tis-rooms
@@ -339,6 +194,17 @@ LOCATION:В-202
 DESCRIPTION:5 пара · Дрофа Е.А. · группы: О-Ки-231
 END:VEVENT
 BEGIN:VEVENT
+UID:2729d5249df6eb7cf980@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T173500
+DTEND;TZID=Europe/Moscow:20261125T191000
+SUMMARY:Информационно-коммуникационные тех
+ нологии в энергетике (Лекция)
+LOCATION:В-202
+DESCRIPTION:6 пара · Черепов П.В. · группы: З-Икс
+ Э-231
+END:VEVENT
+BEGIN:VEVENT
 UID:85a1a40d1d051fb6d2a7@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261126T083000
@@ -432,6 +298,16 @@ SUMMARY:Технология разработки программного
 LOCATION:В-202
 DESCRIPTION:4 пара · Архипов В.В. · группы: О-Исп-
  11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:e91f0fbd029e18b8d63c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T155000
+DTEND;TZID=Europe/Moscow:20261127T172500
+SUMMARY:"САПР одежды ""Грация""" (Практика)
+LOCATION:В-202
+DESCRIPTION:5 пара · Еремина Ю.В. · группы: З-Ки-23
+ 1
 END:VEVENT
 BEGIN:VEVENT
 UID:7cb7c9e35ec9670a97a9@tis-rooms
@@ -683,43 +559,22 @@ DESCRIPTION:4 пара · Орлова А.Ю. · группы: ОЗ-МИС
  Т-251
 END:VEVENT
 BEGIN:VEVENT
-UID:1e2f53795b714753c969@tis-rooms
+UID:690b7fa826c16ddf6cb8@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T155000
-DTEND;TZID=Europe/Moscow:20261207T172500
-SUMMARY:"САПР одежды ""Грация""" (Лекция)
-LOCATION:В-202
-DESCRIPTION:5 пара · Еремина Ю.В. · группы: З-Ки-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:2a143f205f2abf272177@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T101500
-DTEND;TZID=Europe/Moscow:20261208T115000
-SUMMARY:Проектирование изделий легкой промы
- шленности в САПР (Лекция)
+DTSTART;TZID=Europe/Moscow:20261210T101500
+DTEND;TZID=Europe/Moscow:20261210T115000
+SUMMARY:экз."САПР одежды ""Грация"""
 LOCATION:В-202
 DESCRIPTION:2 пара · Еремина Ю.В. · группы: З-Ки-23
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:5baf806fed86b6f9cf76@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T173500
-DTEND;TZID=Europe/Moscow:20261209T191000
-SUMMARY:Информационно-коммуникационные тех
- нологии в энергетике (Лекция)
-LOCATION:В-202
-DESCRIPTION:6 пара · Черепов П.В. · группы: З-Икс
- Э-231
-END:VEVENT
-BEGIN:VEVENT
-UID:4ea0b785267c79c60803@tis-rooms
+UID:c843f742230d181df54d@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261211T155000
 DTEND;TZID=Europe/Moscow:20261211T172500
-SUMMARY:"САПР одежды ""Грация""" (Практика)
+SUMMARY:зчО.Проектирование изделий легкой п
+ ромышленности в САПР
 LOCATION:В-202
 DESCRIPTION:5 пара · Еремина Ю.В. · группы: З-Ки-23
  1

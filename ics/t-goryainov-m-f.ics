@@ -17,46 +17,63 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3f1bd76ec7689d35f07c@tis-rooms
+UID:87a523f4e3315572d947@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261121T083000
-DTEND;TZID=Europe/Moscow:20261121T100500
-SUMMARY:Метрология и радиоизмерения (Лекция)
-LOCATION:К-413
-DESCRIPTION:1 пара · Горяинов М.Ф. · группы: О-Рт-
- 251
+DTSTART;TZID=Europe/Moscow:20261124T140500
+DTEND;TZID=Europe/Moscow:20261124T154000
+SUMMARY:Системы диспетчерского управления и
+  сбора данных на объектах энергетики (Ле
+ кция)
+LOCATION:К-506
+DESCRIPTION:4 пара · Горяинов М.Ф. · группы: З-Ик
+ сЭ-231
 END:VEVENT
 BEGIN:VEVENT
-UID:82ac00967c5a6b5d8a6d@tis-rooms
+UID:e3afb49309e4e4c2e66c@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261121T101500
-DTEND;TZID=Europe/Moscow:20261121T115000
-SUMMARY:Метрология и радиоизмерения (Практи
- ка)
-LOCATION:К-413
-DESCRIPTION:2 пара · Горяинов М.Ф. · группы: О-Рт-
- 251
+DTSTART;TZID=Europe/Moscow:20261124T155000
+DTEND;TZID=Europe/Moscow:20261124T172500
+SUMMARY:Системы диспетчерского управления и
+  сбора данных на объектах энергетики (Пр
+ актика)
+LOCATION:К-506
+DESCRIPTION:5 пара · Горяинов М.Ф. · группы: З-Ик
+ сЭ-231
 END:VEVENT
 BEGIN:VEVENT
-UID:760af8ebf6da73f50dc1@tis-rooms
+UID:9afd32351d4a4cc4f702@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261121T122000
-DTEND;TZID=Europe/Moscow:20261121T135500
-SUMMARY:Метрология и радиоизмерения (Лаб.)
-LOCATION:К-413
-DESCRIPTION:3 пара · Горяинов М.Ф. · группы: О-Рт-
- 251
+DTSTART;TZID=Europe/Moscow:20261124T173500
+DTEND;TZID=Europe/Moscow:20261124T191000
+SUMMARY:Основы автомобильной электроники (Л
+ екция)
+LOCATION:К-505
+DESCRIPTION:6 пара · Горяинов М.Ф. · группы: З-Рт-
+ 231
 END:VEVENT
 BEGIN:VEVENT
-UID:3600886914d55a098d30@tis-rooms
+UID:05c76407d92df7da9c2d@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261121T140500
-DTEND;TZID=Europe/Moscow:20261121T154000
-SUMMARY:Метрология\, стандартизация и сертиф
- икация в телекоммуникациях (Лекция)
-LOCATION:К-413
-DESCRIPTION:4 пара · Горяинов М.Ф. · группы: ОЗ-И
- ксМ-241
+DTSTART;TZID=Europe/Moscow:20261126T140500
+DTEND;TZID=Europe/Moscow:20261126T154000
+SUMMARY:Диагностика и обслуживание радиоэле
+ ктронных средств бытового назначения (Л
+ екция)
+LOCATION:К-506
+DESCRIPTION:4 пара · Горяинов М.Ф. · группы: З-Рт-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:0e67c38087a3578d7a1c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T155000
+DTEND;TZID=Europe/Moscow:20261126T172500
+SUMMARY:Диагностика и обслуживание радиоэле
+ ктронных средств бытового назначения (П
+ рактика)
+LOCATION:К-506
+DESCRIPTION:5 пара · Горяинов М.Ф. · группы: З-Рт-
+ 231
 END:VEVENT
 BEGIN:VEVENT
 UID:6ae2eae928c12f14b467@tis-rooms
@@ -203,62 +220,14 @@ DESCRIPTION:4 пара · Горяинов М.Ф. · группы: ОЗ-И
  ксМ-241
 END:VEVENT
 BEGIN:VEVENT
-UID:399556f7079d3cb66824@tis-rooms
+UID:3d6f3edbcd0dad8920dd@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T140500
-DTEND;TZID=Europe/Moscow:20261208T154000
-SUMMARY:Системы диспетчерского управления и
-  сбора данных на объектах энергетики (Ле
- кция)
-LOCATION:К-506
-DESCRIPTION:4 пара · Горяинов М.Ф. · группы: З-Ик
- сЭ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:0acc42f6cc2f3c164c06@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T155000
-DTEND;TZID=Europe/Moscow:20261208T172500
-SUMMARY:Системы диспетчерского управления и
-  сбора данных на объектах энергетики (Пр
- актика)
-LOCATION:К-506
-DESCRIPTION:5 пара · Горяинов М.Ф. · группы: З-Ик
- сЭ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:72f97ad3594cec4c1647@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T173500
-DTEND;TZID=Europe/Moscow:20261208T191000
-SUMMARY:Основы автомобильной электроники (Л
- екция)
-LOCATION:К-505
-DESCRIPTION:6 пара · Горяинов М.Ф. · группы: З-Рт-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:11e2a7423d1eed45f317@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T140500
-DTEND;TZID=Europe/Moscow:20261210T154000
-SUMMARY:Диагностика и обслуживание радиоэле
- ктронных средств бытового назначения (Л
- екция)
-LOCATION:К-506
-DESCRIPTION:4 пара · Горяинов М.Ф. · группы: З-Рт-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:41c023a5f3416323d792@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T155000
-DTEND;TZID=Europe/Moscow:20261210T172500
-SUMMARY:Диагностика и обслуживание радиоэле
- ктронных средств бытового назначения (П
- рактика)
-LOCATION:К-506
-DESCRIPTION:5 пара · Горяинов М.Ф. · группы: З-Рт-
+DTSTART;TZID=Europe/Moscow:20261211T122000
+DTEND;TZID=Europe/Moscow:20261211T135500
+SUMMARY:зач.Основы автомобильной электроник
+ и
+LOCATION:К-301
+DESCRIPTION:3 пара · Горяинов М.Ф. · группы: З-Рт-
  231
 END:VEVENT
 END:VCALENDAR

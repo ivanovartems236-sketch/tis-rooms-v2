@@ -17,16 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8357f93b81cadde0270d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T122000
-DTEND;TZID=Europe/Moscow:20261117T135500
-SUMMARY:Механика (Лаб.)
-LOCATION:К-612
-DESCRIPTION:3 пара · Калинина А.С. · группы: О-Ки-
- 251
-END:VEVENT
-BEGIN:VEVENT
 UID:0d60934c7b1ba2cf4586@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261124T101500
@@ -37,6 +27,40 @@ DESCRIPTION:2 пара · Калинина А.С. · группы: О-Ки-
  251
 END:VEVENT
 BEGIN:VEVENT
+UID:2f20c840237fd81015d6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T140500
+DTEND;TZID=Europe/Moscow:20261124T154000
+SUMMARY:Проектирование оснастки для ремонта
+  технологического оборудования (Лекция)
+LOCATION:К-612
+DESCRIPTION:4 пара · Калинина А.С. · группы: З-Тм-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:9d33eb97e00ae771d056@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T101500
+DTEND;TZID=Europe/Moscow:20261125T115000
+SUMMARY:Монтаж\, эксплуатация и ремонт техно
+ логического оборудования (Лекция)
+LOCATION:К-612
+DESCRIPTION:2 пара · Калинина А.С. · группы: З-Тм-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:a68517b3f7d88ea0f36c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T122000
+DTEND;TZID=Europe/Moscow:20261125T135500
+SUMMARY:Проектирование оснастки для ремонта
+  технологического оборудования (Практик
+ а)
+LOCATION:К-612
+DESCRIPTION:3 пара · Калинина А.С. · группы: З-Тм-
+ 231
+END:VEVENT
+BEGIN:VEVENT
 UID:f67f66cbe527ecadcc3c@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261126T122000
@@ -45,6 +69,17 @@ SUMMARY:Механика (Практика)
 LOCATION:К-612
 DESCRIPTION:3 пара · Калинина А.С. · группы: О-Ки-
  251
+END:VEVENT
+BEGIN:VEVENT
+UID:492da90b640cf55cc99d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T140500
+DTEND;TZID=Europe/Moscow:20261126T154000
+SUMMARY:Монтаж\, эксплуатация и ремонт техно
+ логического оборудования (Практика)
+LOCATION:К-612
+DESCRIPTION:4 пара · Калинина А.С. · группы: З-Тм-
+ 231
 END:VEVENT
 BEGIN:VEVENT
 UID:3dec69ffbe2aadc39021@tis-rooms
@@ -90,48 +125,14 @@ DESCRIPTION:2 пара · Калинина А.С. · группы: З-Тм-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:b7ad81df24094438f711@tis-rooms
+UID:e384afea75d8bc646e22@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T140500
-DTEND;TZID=Europe/Moscow:20261208T154000
-SUMMARY:Проектирование оснастки для ремонта
-  технологического оборудования (Лекция)
-LOCATION:К-612
-DESCRIPTION:4 пара · Калинина А.С. · группы: З-Тм-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:ce9495d1d99c54326cf4@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T101500
-DTEND;TZID=Europe/Moscow:20261209T115000
-SUMMARY:Монтаж\, эксплуатация и ремонт техно
- логического оборудования (Лекция)
-LOCATION:К-612
-DESCRIPTION:2 пара · Калинина А.С. · группы: З-Тм-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:afee999c85072c84b06e@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T122000
-DTEND;TZID=Europe/Moscow:20261209T135500
-SUMMARY:Проектирование оснастки для ремонта
-  технологического оборудования (Практик
- а)
+DTSTART;TZID=Europe/Moscow:20261208T122000
+DTEND;TZID=Europe/Moscow:20261208T135500
+SUMMARY:Мембранное разделение полидисперсн
+ ых систем (Лекция)
 LOCATION:К-612
 DESCRIPTION:3 пара · Калинина А.С. · группы: З-Тм-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:7f51f7e2f71779c8d5c8@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T140500
-DTEND;TZID=Europe/Moscow:20261210T154000
-SUMMARY:Монтаж\, эксплуатация и ремонт техно
- логического оборудования (Практика)
-LOCATION:К-612
-DESCRIPTION:4 пара · Калинина А.С. · группы: З-Тм-
  231
 END:VEVENT
 END:VCALENDAR

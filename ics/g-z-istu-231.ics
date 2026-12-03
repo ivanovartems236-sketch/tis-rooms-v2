@@ -17,6 +17,136 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:d096e970c74bd934c8ef@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T140500
+DTEND;TZID=Europe/Moscow:20261123T154000
+SUMMARY:Администрирование информационных с
+ истем (Лекция)
+LOCATION:К-406
+DESCRIPTION:4 пара · Саиег Т.Х. · группы: З-ИстУ-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:220b40621da03d1f0686@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T140500
+DTEND;TZID=Europe/Moscow:20261124T154000
+SUMMARY:Моделирование систем (Лекция)
+LOCATION:К-502
+DESCRIPTION:4 пара · Саиег Т.Х. · группы: З-ИстУ-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:7200a7020b5a1099ad0b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T155000
+DTEND;TZID=Europe/Moscow:20261124T172500
+SUMMARY:ПП САПР (Лекция)
+LOCATION:К-502
+DESCRIPTION:5 пара · Шепеть И.П. · группы: З-ИстУ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:8722b38188c97c4900c5@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T155000
+DTEND;TZID=Europe/Moscow:20261125T172500
+SUMMARY:Микроконтроллерная техника систем у
+ правления (Лекция)
+LOCATION:К-408
+DESCRIPTION:5 пара · Шепеть И.П. · группы: З-ИстУ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:c4f91baa7a2e83ca66c8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T173500
+DTEND;TZID=Europe/Moscow:20261125T191000
+SUMMARY:Автоматизированные информационно-у
+ правляющие системы (Лекция)
+LOCATION:К-408
+DESCRIPTION:6 пара · Саиег Т.Х. · группы: З-ИстУ-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:e238e4cb79e1b70546ed@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T155000
+DTEND;TZID=Europe/Moscow:20261126T172500
+SUMMARY:Проектирование информационных сист
+ ем управления (Лекция)
+LOCATION:К-406
+DESCRIPTION:5 пара · Саиег Т.Х. · группы: З-ИстУ-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:19016445c97b1ab38daa@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T173500
+DTEND;TZID=Europe/Moscow:20261126T191000
+SUMMARY:Микроконтроллерная техника систем у
+ правления (Лаб.)
+LOCATION:К-406
+DESCRIPTION:6 пара · Шепеть И.П. · группы: З-ИстУ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:19f242d5e48e94f67d40@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T155000
+DTEND;TZID=Europe/Moscow:20261127T172500
+SUMMARY:Надежность информационных систем (Л
+ екция)
+LOCATION:К-408
+DESCRIPTION:5 пара · Следский А.А. · группы: З-Ис
+ тУ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:58f21ca77aeeeb6f2cf3@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T173500
+DTEND;TZID=Europe/Moscow:20261127T191000
+SUMMARY:Автоматизированные информационно-у
+ правляющие системы (Лаб.)
+LOCATION:К-408
+DESCRIPTION:6 пара · Саиег Т.Х. · группы: З-ИстУ-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:4558896f2ca32356911e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T083000
+DTEND;TZID=Europe/Moscow:20261128T100500
+SUMMARY:Системы искусственного интеллекта (
+ Лекция)
+LOCATION:К-401
+DESCRIPTION:1 пара · Черепов П.В. · группы: З-Ист
+ У-231
+END:VEVENT
+BEGIN:VEVENT
+UID:56c57be6e62776ac1e5c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T101500
+DTEND;TZID=Europe/Moscow:20261128T115000
+SUMMARY:Информационная безопасность и защит
+ а информации (Лекция)
+LOCATION:К-401
+DESCRIPTION:2 пара · Черепов П.В. · группы: З-Ист
+ У-231
+END:VEVENT
+BEGIN:VEVENT
+UID:3ae4d914f9db6994aae2@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T122000
+DTEND;TZID=Europe/Moscow:20261128T135500
+SUMMARY:Теория автоматического управления (
+ Лекция)
+LOCATION:К-401
+DESCRIPTION:3 пара · Черепов П.В. · группы: З-Ист
+ У-231
+END:VEVENT
+BEGIN:VEVENT
 UID:2bfbfd6c702d73dbd6bd@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261130T140500
@@ -147,133 +277,80 @@ DESCRIPTION:1 пара · Черепов П.В. · группы: З-Ист
  У-231
 END:VEVENT
 BEGIN:VEVENT
-UID:83a4aa8d9c65bddeddf9@tis-rooms
+UID:8e94048fca05b69cf6b9@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261207T140500
 DTEND;TZID=Europe/Moscow:20261207T154000
-SUMMARY:Администрирование информационных с
- истем (Лекция)
-LOCATION:К-406
+SUMMARY:экз.Моделирование систем
+LOCATION:К-501
 DESCRIPTION:4 пара · Саиег Т.Х. · группы: З-ИстУ-23
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:202f6ce18c16e2b14c5d@tis-rooms
+UID:bebd46d277d71a19ad10@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261208T140500
 DTEND;TZID=Europe/Moscow:20261208T154000
-SUMMARY:Моделирование систем (Лекция)
-LOCATION:К-502
+SUMMARY:Методы и средства проектирования ин
+ формационных систем и технологий (Лекци
+ я)
+LOCATION:К-406
+DESCRIPTION:4 пара · Орлова А.Ю. · группы: З-ИстУ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:1399f51353ebacf62ea7@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261209T140500
+DTEND;TZID=Europe/Moscow:20261209T154000
+SUMMARY:зач.Проектирование информационных с
+ истем управления
+LOCATION:К-501
 DESCRIPTION:4 пара · Саиег Т.Х. · группы: З-ИстУ-23
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:8a8bad3fefeead8eedee@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T155000
-DTEND;TZID=Europe/Moscow:20261208T172500
-SUMMARY:ПП САПР (Лекция)
-LOCATION:К-502
-DESCRIPTION:5 пара · Шепеть И.П. · группы: З-ИстУ-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:79d8dbdc230f325111c5@tis-rooms
+UID:012d31ad2c0b640346fd@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261209T155000
 DTEND;TZID=Europe/Moscow:20261209T172500
-SUMMARY:Микроконтроллерная техника систем у
- правления (Лекция)
-LOCATION:К-408
-DESCRIPTION:5 пара · Шепеть И.П. · группы: З-ИстУ-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:fd6f4aaad8d8e9749436@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T173500
-DTEND;TZID=Europe/Moscow:20261209T191000
-SUMMARY:Автоматизированные информационно-у
- правляющие системы (Лекция)
-LOCATION:К-408
-DESCRIPTION:6 пара · Саиег Т.Х. · группы: З-ИстУ-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:ea63ca5839a1b7c8de1a@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T155000
-DTEND;TZID=Europe/Moscow:20261210T172500
-SUMMARY:Проектирование информационных сист
- ем управления (Лекция)
-LOCATION:К-406
-DESCRIPTION:5 пара · Саиег Т.Х. · группы: З-ИстУ-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:2885515131898e265efe@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T173500
-DTEND;TZID=Europe/Moscow:20261210T191000
-SUMMARY:Микроконтроллерная техника систем у
- правления (Лаб.)
-LOCATION:К-406
-DESCRIPTION:6 пара · Шепеть И.П. · группы: З-ИстУ-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:d842694a8524b4e531ab@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T155000
-DTEND;TZID=Europe/Moscow:20261211T172500
-SUMMARY:Надежность информационных систем (Л
- екция)
-LOCATION:К-408
-DESCRIPTION:5 пара · Следский А.А. · группы: З-Ис
- тУ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:f725bd411c5eda56583a@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T173500
-DTEND;TZID=Europe/Moscow:20261211T191000
-SUMMARY:Автоматизированные информационно-у
- правляющие системы (Лаб.)
-LOCATION:К-408
-DESCRIPTION:6 пара · Саиег Т.Х. · группы: З-ИстУ-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:ff74c50ec3135899cccb@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T083000
-DTEND;TZID=Europe/Moscow:20261212T100500
-SUMMARY:Системы искусственного интеллекта (
- Лекция)
-LOCATION:К-401
-DESCRIPTION:1 пара · Черепов П.В. · группы: З-Ист
+SUMMARY:зач.Теория автоматического управлен
+ ия
+LOCATION:К-501
+DESCRIPTION:5 пара · Черепов П.В. · группы: З-Ист
  У-231
 END:VEVENT
 BEGIN:VEVENT
-UID:4da7ee074a4530e8fa4a@tis-rooms
+UID:b682f718c256472f12ed@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T101500
-DTEND;TZID=Europe/Moscow:20261212T115000
-SUMMARY:Информационная безопасность и защит
- а информации (Лекция)
-LOCATION:К-401
+DTSTART;TZID=Europe/Moscow:20261210T101500
+DTEND;TZID=Europe/Moscow:20261210T115000
+SUMMARY:экз.Информационная безопасность и з
+ ащита информации
+LOCATION:К-502
 DESCRIPTION:2 пара · Черепов П.В. · группы: З-Ист
  У-231
 END:VEVENT
 BEGIN:VEVENT
-UID:832f5062ff9a1386cf05@tis-rooms
+UID:0dff7ee2bcd4666c75a7@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T122000
-DTEND;TZID=Europe/Moscow:20261212T135500
-SUMMARY:Теория автоматического управления (
- Лекция)
-LOCATION:К-401
-DESCRIPTION:3 пара · Черепов П.В. · группы: З-Ист
+DTSTART;TZID=Europe/Moscow:20261211T155000
+DTEND;TZID=Europe/Moscow:20261211T172500
+SUMMARY:зач.Системы искусственного интеллек
+ та
+LOCATION:К-501
+DESCRIPTION:5 пара · Черепов П.В. · группы: З-Ист
  У-231
+END:VEVENT
+BEGIN:VEVENT
+UID:2015e5bb7fd2ae8fcc44@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261212T101500
+DTEND;TZID=Europe/Moscow:20261212T115000
+SUMMARY:экз.Администрирование информационн
+ ых систем
+LOCATION:К-406
+DESCRIPTION:2 пара · Саиег Т.Х. · группы: З-ИстУ-23
+ 1
 END:VEVENT
 END:VCALENDAR

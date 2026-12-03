@@ -17,48 +17,23 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:02a1c25a5db6f3dc3915@tis-rooms
+UID:bf7447a96bbb5b5bc088@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T140500
-DTEND;TZID=Europe/Moscow:20261116T154000
-SUMMARY:Основы подготовки диссертации (Прак
- тика)
+DTSTART;TZID=Europe/Moscow:20261123T155000
+DTEND;TZID=Europe/Moscow:20261123T172500
+SUMMARY:Управление производственной безопа
+ сностью (Лекция)
 LOCATION:К-609
-DESCRIPTION:4 пара · Гончаров В.Н. / Дрофа Е.А. · г
- руппы: О-МКИ-261
+DESCRIPTION:5 пара · Дрофа Е.А. · группы: З-Тб-231
 END:VEVENT
 BEGIN:VEVENT
-UID:c6eeefeb2e14b090cc52@tis-rooms
+UID:2b5ff24e0d6129c3b0c6@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T155000
-DTEND;TZID=Europe/Moscow:20261116T172500
-SUMMARY:Основы подготовки диссертации (Прак
- тика)
+DTSTART;TZID=Europe/Moscow:20261123T173500
+DTEND;TZID=Europe/Moscow:20261123T191000
+SUMMARY:Основы управления качеством (Лекция)
 LOCATION:К-609
-DESCRIPTION:5 пара · Гончаров В.Н. / Дрофа Е.А. · г
- руппы: О-МКИ-261
-END:VEVENT
-BEGIN:VEVENT
-UID:5762c1a03a9cbca3176b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T140500
-DTEND;TZID=Europe/Moscow:20261117T154000
-SUMMARY:Планирование эксперимента (Практика
- )
-LOCATION:К-609
-DESCRIPTION:4 пара · Приходченко О.В. · группы: О
- -МКИ-261
-END:VEVENT
-BEGIN:VEVENT
-UID:8b38a3d929c6299b78e6@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T155000
-DTEND;TZID=Europe/Moscow:20261117T172500
-SUMMARY:Планирование эксперимента (Практика
- )
-LOCATION:К-609
-DESCRIPTION:5 пара · Приходченко О.В. · группы: О
- -МКИ-261
+DESCRIPTION:6 пара · Дрофа Е.А. · группы: З-Тб-231
 END:VEVENT
 BEGIN:VEVENT
 UID:454209b008f3967a91f0@tis-rooms
@@ -71,6 +46,16 @@ DESCRIPTION:2 пара · Еремина Ю.В. · группы: ОЗ-Ки-
  241
 END:VEVENT
 BEGIN:VEVENT
+UID:e87721dc7d750cd59795@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T155000
+DTEND;TZID=Europe/Moscow:20261124T172500
+SUMMARY:Надзор и контроль в сфере безопаснос
+ ти (Лекция)
+LOCATION:К-609
+DESCRIPTION:5 пара · Дрофа Е.А. · группы: З-Тб-231
+END:VEVENT
+BEGIN:VEVENT
 UID:7d5782aee6ca55a22b2b@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261125T101500
@@ -79,6 +64,17 @@ SUMMARY:Рисунок (Лаб.)
 LOCATION:К-609
 DESCRIPTION:2 пара · Смирнова М.Ю. · группы: ОЗ-К
  и-261
+END:VEVENT
+BEGIN:VEVENT
+UID:5f144a6f91211f455b56@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T155000
+DTEND;TZID=Europe/Moscow:20261125T172500
+SUMMARY:Специальная оценка условий труда (Ла
+ б.)
+LOCATION:К-609
+DESCRIPTION:5 пара · Приходченко О.В. · группы: З
+ -Тб-231
 END:VEVENT
 BEGIN:VEVENT
 UID:66db4f94518fa7fd2ae5@tis-rooms
@@ -109,6 +105,37 @@ DTEND;TZID=Europe/Moscow:20261127T172500
 SUMMARY:Управление проектами (Лекция)
 LOCATION:К-609
 DESCRIPTION:5 пара · Дрофа Е.А. · группы: О-МКИ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:01f2f72df8d525e1bb00@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T173500
+DTEND;TZID=Europe/Moscow:20261127T191000
+SUMMARY:Управление потоками отходов произво
+ дства (Лекция)
+LOCATION:К-609
+DESCRIPTION:6 пара · Приходченко О.В. · группы: З
+ -Тб-231
+END:VEVENT
+BEGIN:VEVENT
+UID:cb06f6817c43284ffc98@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T101500
+DTEND;TZID=Europe/Moscow:20261128T115000
+SUMMARY:Основы управления качеством (Лаб.)
+LOCATION:К-609
+DESCRIPTION:2 пара · Дрофа Е.А. · группы: З-Тб-231
+END:VEVENT
+BEGIN:VEVENT
+UID:24838e970cfa7db49e16@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T122000
+DTEND;TZID=Europe/Moscow:20261128T135500
+SUMMARY:Производственный контроль в области
+  охраны труда (Лекция)
+LOCATION:К-609
+DESCRIPTION:3 пара · Приходченко О.В. · группы: З
+ -Тб-231
 END:VEVENT
 BEGIN:VEVENT
 UID:55e4a52188fba1e1c55c@tis-rooms
@@ -238,74 +265,54 @@ DESCRIPTION:3 пара · Приходченко О.В. · группы: З
  -Тб-231
 END:VEVENT
 BEGIN:VEVENT
-UID:6fd700a5588f778d0afe@tis-rooms
+UID:4d2320451fe90a33e70d@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T155000
-DTEND;TZID=Europe/Moscow:20261207T172500
-SUMMARY:Управление производственной безопа
- сностью (Лекция)
-LOCATION:К-609
-DESCRIPTION:5 пара · Дрофа Е.А. · группы: З-Тб-231
-END:VEVENT
-BEGIN:VEVENT
-UID:7321b912ccc147376be7@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T173500
-DTEND;TZID=Europe/Moscow:20261207T191000
-SUMMARY:Основы управления качеством (Лекция)
-LOCATION:К-609
-DESCRIPTION:6 пара · Дрофа Е.А. · группы: З-Тб-231
-END:VEVENT
-BEGIN:VEVENT
-UID:75f17d4665df02d8d6d6@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T155000
-DTEND;TZID=Europe/Moscow:20261208T172500
-SUMMARY:Надзор и контроль в сфере безопаснос
- ти (Лекция)
-LOCATION:К-609
-DESCRIPTION:5 пара · Дрофа Е.А. · группы: З-Тб-231
-END:VEVENT
-BEGIN:VEVENT
-UID:5b3a8b5ae207ff3c0d5b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T155000
-DTEND;TZID=Europe/Moscow:20261209T172500
-SUMMARY:Специальная оценка условий труда (Ла
- б.)
-LOCATION:К-609
-DESCRIPTION:5 пара · Приходченко О.В. · группы: З
- -Тб-231
-END:VEVENT
-BEGIN:VEVENT
-UID:7c973a454d881f469cea@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T173500
-DTEND;TZID=Europe/Moscow:20261211T191000
-SUMMARY:Управление потоками отходов произво
- дства (Лекция)
-LOCATION:К-609
-DESCRIPTION:6 пара · Приходченко О.В. · группы: З
- -Тб-231
-END:VEVENT
-BEGIN:VEVENT
-UID:fce44bec4980d482b03a@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T101500
-DTEND;TZID=Europe/Moscow:20261212T115000
-SUMMARY:Основы управления качеством (Лаб.)
+DTSTART;TZID=Europe/Moscow:20261207T101500
+DTEND;TZID=Europe/Moscow:20261207T115000
+SUMMARY:экз.Надзор и контроль в сфере безопа
+ сности
 LOCATION:К-609
 DESCRIPTION:2 пара · Дрофа Е.А. · группы: З-Тб-231
 END:VEVENT
 BEGIN:VEVENT
-UID:e092b763c1ba8f68b4c5@tis-rooms
+UID:d466942a2a7dd60956f1@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T122000
-DTEND;TZID=Europe/Moscow:20261212T135500
-SUMMARY:Производственный контроль в области
-  охраны труда (Лекция)
+DTSTART;TZID=Europe/Moscow:20261208T083000
+DTEND;TZID=Europe/Moscow:20261208T100500
+SUMMARY:Промышленная акустика (Лекция)
+LOCATION:К-609
+DESCRIPTION:1 пара · Дрофа Е.А. · группы: З-Тб-231
+END:VEVENT
+BEGIN:VEVENT
+UID:c3eac2887adefb020228@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261208T122000
+DTEND;TZID=Europe/Moscow:20261208T135500
+SUMMARY:зач.Конструкторско-технологическая 
+ подготовка производства
+LOCATION:К-609
+DESCRIPTION:3 пара · Дрофа Е.А. · группы: З-Ки-231
+END:VEVENT
+BEGIN:VEVENT
+UID:0100e6f13a689b9f857a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T122000
+DTEND;TZID=Europe/Moscow:20261211T135500
+SUMMARY:зач.Управление потоками отходов про
+ изводства
 LOCATION:К-609
 DESCRIPTION:3 пара · Приходченко О.В. · группы: З
+ -Тб-231
+END:VEVENT
+BEGIN:VEVENT
+UID:33374fcf5d2809ee6258@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261212T101500
+DTEND;TZID=Europe/Moscow:20261212T115000
+SUMMARY:экз.Специальная оценка условий труд
+ а
+LOCATION:К-609
+DESCRIPTION:2 пара · Приходченко О.В. · группы: З
  -Тб-231
 END:VEVENT
 END:VCALENDAR

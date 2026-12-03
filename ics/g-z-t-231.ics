@@ -17,6 +17,103 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:4e4eecbd42aeac79596c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T155000
+DTEND;TZID=Europe/Moscow:20261123T172500
+SUMMARY:Экономический анализ деятельности т
+ уристского предприятия (Лекция)
+LOCATION:К-204
+DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Т-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:3b5a2d6a77073c4109bd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T173500
+DTEND;TZID=Europe/Moscow:20261123T191000
+SUMMARY:Туристско-рекреационное проектиров
+ ание (Лекция)
+LOCATION:К-204
+DESCRIPTION:6 пара · Ториков А.В. · группы: З-Т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:8190210b78c94c6e09ba@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T140500
+DTEND;TZID=Europe/Moscow:20261124T154000
+SUMMARY:Управление качеством услуг туризма (
+ Лекция)
+LOCATION:К-607
+DESCRIPTION:4 пара · Торикова Е.Ф. · группы: З-Т-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:e5fa3c9f881819b8daec@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T155000
+DTEND;TZID=Europe/Moscow:20261124T172500
+SUMMARY:Технология и организация гостинично
+ й деятельности (Лекция)
+LOCATION:К-607
+DESCRIPTION:5 пара · Торикова Е.Ф. · группы: З-Т-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:4a63dd1244b10196097c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T140500
+DTEND;TZID=Europe/Moscow:20261125T154000
+SUMMARY:Технология и организация экскурсион
+ ных услуг (Лекция)
+LOCATION:К-602
+DESCRIPTION:4 пара · Торикова Е.Ф. · группы: З-Т-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:2c4a1c346678eff3d593@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T155000
+DTEND;TZID=Europe/Moscow:20261125T172500
+SUMMARY:Экономический анализ деятельности т
+ уристского предприятия (Практика)
+LOCATION:К-602
+DESCRIPTION:5 пара · Надеина А.Е. / Лазарева Н.В. 
+ · группы: З-Т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:2980b223e9edfa37bc7b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T140500
+DTEND;TZID=Europe/Moscow:20261126T154000
+SUMMARY:Технология и организация гостинично
+ й деятельности (Практика)
+LOCATION:К-205
+DESCRIPTION:4 пара · Торикова Е.Ф. · группы: З-Т-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:ce61d03d116fa433e224@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T140500
+DTEND;TZID=Europe/Moscow:20261127T154000
+SUMMARY:Технология разработки туристского м
+ аршрута (Лекция)
+LOCATION:К-607
+DESCRIPTION:4 пара · Торикова Е.Ф. · группы: З-Т-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:967a8998e8d5f9801619@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T101500
+DTEND;TZID=Europe/Moscow:20261128T115000
+SUMMARY:Туристско-рекреационное проектиров
+ ание (Практика)
+LOCATION:К-204
+DESCRIPTION:2 пара · Ториков А.В. · группы: З-Т-231
+END:VEVENT
+BEGIN:VEVENT
 UID:4257f077c7784c94a797@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261130T101500
@@ -143,100 +240,58 @@ DESCRIPTION:1 пара · Надеина А.Е. / Торикова Е.Ф.
  · группы: З-Т-231
 END:VEVENT
 BEGIN:VEVENT
-UID:ae60a7288d948102ab9c@tis-rooms
+UID:829be80d7bdd2f106556@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T155000
-DTEND;TZID=Europe/Moscow:20261207T172500
-SUMMARY:Экономический анализ деятельности т
- уристского предприятия (Лекция)
-LOCATION:К-204
-DESCRIPTION:5 пара · Лазарева Н.В. · группы: З-Т-23
+DTSTART;TZID=Europe/Moscow:20261207T101500
+DTEND;TZID=Europe/Moscow:20261207T115000
+SUMMARY:зач.Управление качеством услуг тури
+ зма
+LOCATION:К-607
+DESCRIPTION:2 пара · Торикова Е.Ф. · группы: З-Т-23
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:660b8e370ab539c8a6c1@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T173500
-DTEND;TZID=Europe/Moscow:20261207T191000
-SUMMARY:Туристско-рекреационное проектиров
- ание (Лекция)
-LOCATION:К-204
-DESCRIPTION:6 пара · Ториков А.В. · группы: З-Т-231
-END:VEVENT
-BEGIN:VEVENT
-UID:9cda9cdf357835f46dc1@tis-rooms
+UID:5840464641dfaa5eec70@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261208T140500
 DTEND;TZID=Europe/Moscow:20261208T154000
-SUMMARY:Управление качеством услуг туризма (
- Лекция)
-LOCATION:К-607
-DESCRIPTION:4 пара · Торикова Е.Ф. · группы: З-Т-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:349d34d7478da567bb5e@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T155000
-DTEND;TZID=Europe/Moscow:20261208T172500
-SUMMARY:Технология и организация гостинично
- й деятельности (Лекция)
-LOCATION:К-607
-DESCRIPTION:5 пара · Торикова Е.Ф. · группы: З-Т-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:6d6e9caf5a1c7441e39c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T140500
-DTEND;TZID=Europe/Moscow:20261209T154000
-SUMMARY:Технология и организация экскурсион
- ных услуг (Лекция)
-LOCATION:К-602
-DESCRIPTION:4 пара · Торикова Е.Ф. · группы: З-Т-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:91a4d16d1e7d4d1b50ff@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T155000
-DTEND;TZID=Europe/Moscow:20261209T172500
-SUMMARY:Экономический анализ деятельности т
- уристского предприятия (Практика)
-LOCATION:К-602
-DESCRIPTION:5 пара · Надеина А.Е. / Лазарева Н.В. 
- · группы: З-Т-231
-END:VEVENT
-BEGIN:VEVENT
-UID:19b2270917ed277bca24@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T140500
-DTEND;TZID=Europe/Moscow:20261210T154000
-SUMMARY:Технология и организация гостинично
- й деятельности (Практика)
-LOCATION:К-205
-DESCRIPTION:4 пара · Торикова Е.Ф. · группы: З-Т-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:c22ab381289bcc4e2387@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T140500
-DTEND;TZID=Europe/Moscow:20261211T154000
-SUMMARY:Технология разработки туристского м
- аршрута (Лекция)
-LOCATION:К-607
-DESCRIPTION:4 пара · Торикова Е.Ф. · группы: З-Т-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:7561d8544f542f4685bd@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T101500
-DTEND;TZID=Europe/Moscow:20261212T115000
-SUMMARY:Туристско-рекреационное проектиров
- ание (Практика)
+SUMMARY:Технология организации международн
+ ого туризма (Лекция)
 LOCATION:К-204
-DESCRIPTION:2 пара · Ториков А.В. · группы: З-Т-231
+DESCRIPTION:4 пара · Торикова Е.Ф. · группы: З-Т-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:6ce9baca056cdf908338@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261209T101500
+DTEND;TZID=Europe/Moscow:20261209T115000
+SUMMARY:экз.Экономический анализ деятельнос
+ ти туристского предприятия
+LOCATION:К-607
+DESCRIPTION:2 пара · Лазарева Н.В. · группы: З-Т-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:ba2646a681427957463a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261210T101500
+DTEND;TZID=Europe/Moscow:20261210T115000
+SUMMARY:экз.Технология и организация экскур
+ сионных услуг
+LOCATION:К-607
+DESCRIPTION:2 пара · Торикова Е.Ф. · группы: З-Т-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:d54350cbda050e9f3b7f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T101500
+DTEND;TZID=Europe/Moscow:20261211T115000
+SUMMARY:экз.Технология разработки туристско
+ го маршрута
+LOCATION:К-602
+DESCRIPTION:2 пара · Торикова Е.Ф. · группы: З-Т-23
+ 1
 END:VEVENT
 END:VCALENDAR

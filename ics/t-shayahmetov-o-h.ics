@@ -17,83 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:01c04b87d2671c3125ce@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T083000
-DTEND;TZID=Europe/Moscow:20261117T100500
-SUMMARY:Теория информационной безопасности 
- и защита инфокоммуникаций (Лекция)
-LOCATION:К-505
-DESCRIPTION:1 пара · Шаяхметов О.Х. · группы: О-И
- ксМ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:70af9785341a479590fe@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T101500
-DTEND;TZID=Europe/Moscow:20261117T115000
-SUMMARY:Теория информационной безопасности 
- и защита инфокоммуникаций (Практика)
-LOCATION:К-505
-DESCRIPTION:2 пара · Шаяхметов О.Х. · группы: О-И
- ксМ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:0b86b8e6bc1b3236b74e@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T122000
-DTEND;TZID=Europe/Moscow:20261117T135500
-SUMMARY:Устройства сверхвысоких частот и ан
- тенны (Лекция)
-LOCATION:К-413
-DESCRIPTION:3 пара · Шаяхметов О.Х. · группы: О-Р
- т-231
-END:VEVENT
-BEGIN:VEVENT
-UID:4379ca04d3914b1f212c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T140500
-DTEND;TZID=Europe/Moscow:20261117T154000
-SUMMARY:Устройства сверхвысоких частот и ан
- тенны (Практика)
-LOCATION:К-413
-DESCRIPTION:4 пара · Шаяхметов О.Х. · группы: О-Р
- т-231
-END:VEVENT
-BEGIN:VEVENT
-UID:95b9e0c1e8ef416dd399@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T083000
-DTEND;TZID=Europe/Moscow:20261120T100500
-SUMMARY:Электродинамика и распространение р
- адиоволн (Практика)
-LOCATION:К-413
-DESCRIPTION:1 пара · Шаяхметов О.Х. · группы: О-И
- ксМ-251\, О-Рт-251
-END:VEVENT
-BEGIN:VEVENT
-UID:5b2da6be3579e8df2d49@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T101500
-DTEND;TZID=Europe/Moscow:20261120T115000
-SUMMARY:Цифровые устройства и микропроцессо
- ры (Лекция)
-LOCATION:К-505
-DESCRIPTION:2 пара · Шаяхметов О.Х. · группы: О-Р
- т-241
-END:VEVENT
-BEGIN:VEVENT
-UID:ab03e1ab8aace9f5d50e@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T122000
-DTEND;TZID=Europe/Moscow:20261120T135500
-SUMMARY:Устройства сверхвысоких частот и ан
- тенны (Лекция)
-LOCATION:К-505
-DESCRIPTION:3 пара · Шаяхметов О.Х. · группы: ОЗ-
- Рт-231
-END:VEVENT
-BEGIN:VEVENT
 UID:5d026489037a1a8b8cea@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261124T101500
@@ -127,6 +50,17 @@ DESCRIPTION:4 пара · Шаяхметов О.Х. · группы: ОЗ-
  Рт-231
 END:VEVENT
 BEGIN:VEVENT
+UID:315ca5c35af97a044cce@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T155000
+DTEND;TZID=Europe/Moscow:20261124T172500
+SUMMARY:Теория информационной безопасности 
+ и защита инфокоммуникаций (Лекция)
+LOCATION:К-121
+DESCRIPTION:5 пара · Шаяхметов О.Х. · группы: З-И
+ ксМ-231
+END:VEVENT
+BEGIN:VEVENT
 UID:c5e923177654c41d6725@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261127T083000
@@ -158,6 +92,28 @@ SUMMARY:Цифровые устройства и микропроцессо
 LOCATION:К-413
 DESCRIPTION:3 пара · Шаяхметов О.Х. · группы: О-Р
  т-241
+END:VEVENT
+BEGIN:VEVENT
+UID:b7f27266d42a6f49e266@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T140500
+DTEND;TZID=Europe/Moscow:20261127T154000
+SUMMARY:Устройства сверхвысоких частот и ан
+ тенны (Лекция)
+LOCATION:К-506
+DESCRIPTION:4 пара · Шаяхметов О.Х. · группы: З-И
+ ксМ-231\, З-ИксЭ-231\, З-Рт-231
+END:VEVENT
+BEGIN:VEVENT
+UID:7ede9cc7a0dc494673fa@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T155000
+DTEND;TZID=Europe/Moscow:20261127T172500
+SUMMARY:Теория информационной безопасности 
+ и защита инфокоммуникаций (Практика)
+LOCATION:К-506
+DESCRIPTION:5 пара · Шаяхметов О.Х. · группы: З-И
+ ксМ-231
 END:VEVENT
 BEGIN:VEVENT
 UID:1de0ba53151bdef85dfd@tis-rooms
@@ -270,36 +226,36 @@ DESCRIPTION:5 пара · Шаяхметов О.Х. · группы: З-И
  ксМ-231\, З-ИксЭ-231
 END:VEVENT
 BEGIN:VEVENT
-UID:b1f78f0f159861082ef7@tis-rooms
+UID:29367dc7c9858cdbffb6@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T155000
-DTEND;TZID=Europe/Moscow:20261208T172500
-SUMMARY:Теория информационной безопасности 
- и защита инфокоммуникаций (Лекция)
-LOCATION:К-121
-DESCRIPTION:5 пара · Шаяхметов О.Х. · группы: З-И
- ксМ-231
-END:VEVENT
-BEGIN:VEVENT
-UID:2edeb6c7483618c64ac8@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T140500
-DTEND;TZID=Europe/Moscow:20261211T154000
-SUMMARY:Устройства сверхвысоких частот и ан
- тенны (Лекция)
-LOCATION:К-506
-DESCRIPTION:4 пара · Шаяхметов О.Х. · группы: З-И
+DTSTART;TZID=Europe/Moscow:20261210T101500
+DTEND;TZID=Europe/Moscow:20261210T115000
+SUMMARY:экз.Устройства сверхвысоких частот 
+ и антенны
+LOCATION:К-413
+DESCRIPTION:2 пара · Шаяхметов О.Х. · группы: З-И
  ксМ-231\, З-ИксЭ-231\, З-Рт-231
 END:VEVENT
 BEGIN:VEVENT
-UID:de75a6b18967d2def134@tis-rooms
+UID:642a9266b94e2afe662d@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T155000
-DTEND;TZID=Europe/Moscow:20261211T172500
-SUMMARY:Теория информационной безопасности 
- и защита инфокоммуникаций (Практика)
-LOCATION:К-506
-DESCRIPTION:5 пара · Шаяхметов О.Х. · группы: З-И
- ксМ-231
+DTSTART;TZID=Europe/Moscow:20261210T122000
+DTEND;TZID=Europe/Moscow:20261210T135500
+SUMMARY:экз.Устройства сверхвысоких частот 
+ и антенны
+LOCATION:К-413
+DESCRIPTION:3 пара · Шаяхметов О.Х. · группы: З-И
+ ксМ-231\, З-ИксЭ-231\, З-Рт-231
+END:VEVENT
+BEGIN:VEVENT
+UID:78aa07ed680934ff4bd5@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261210T140500
+DTEND;TZID=Europe/Moscow:20261210T154000
+SUMMARY:экз.Устройства сверхвысоких частот 
+ и антенны
+LOCATION:К-413
+DESCRIPTION:4 пара · Шаяхметов О.Х. · группы: З-И
+ ксМ-231\, З-ИксЭ-231\, З-Рт-231
 END:VEVENT
 END:VCALENDAR

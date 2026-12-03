@@ -17,238 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e106eb115dd90fe0dc5d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T083000
-DTEND;TZID=Europe/Moscow:20261116T100500
-SUMMARY:Технология изделий легкой промышлен
- ности (Лаб.)
-LOCATION:К-503
-DESCRIPTION:1 пара · Аксенова И.С. / Приходченко 
- О.В. · группы: О-Ки-251
-END:VEVENT
-BEGIN:VEVENT
-UID:3907640739e5e2a7b867@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T101500
-DTEND;TZID=Europe/Moscow:20261116T115000
-SUMMARY:Технология изделий легкой промышлен
- ности (Лаб.)
-LOCATION:К-503
-DESCRIPTION:2 пара · Аксенова И.С. / Приходченко 
- О.В. · группы: О-Ки-251
-END:VEVENT
-BEGIN:VEVENT
-UID:d89ea329959106f53915@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T122000
-DTEND;TZID=Europe/Moscow:20261116T135500
-SUMMARY:Конструирование изделий легкой пром
- ышленности (Лаб.)
-LOCATION:К-503
-DESCRIPTION:3 пара · Смирнова М.Ю. · группы: О-Ки-
- 241
-END:VEVENT
-BEGIN:VEVENT
-UID:0743255275bc6b7323b7@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261116T140500
-DTEND;TZID=Europe/Moscow:20261116T154000
-SUMMARY:Конструирование изделий легкой пром
- ышленности (Лаб.)
-LOCATION:К-503
-DESCRIPTION:4 пара · Смирнова М.Ю. · группы: О-Ки-
- 241
-END:VEVENT
-BEGIN:VEVENT
-UID:46d8ba5622a6f548897e@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T083000
-DTEND;TZID=Europe/Moscow:20261117T100500
-SUMMARY:Оборудование швейного производства 
- (Лаб.)
-LOCATION:К-503
-DESCRIPTION:1 пара · Еремина Е.А. · группы: О-Ки-25
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:79b58fbfa80a6bfa71a8@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T101500
-DTEND;TZID=Europe/Moscow:20261117T115000
-SUMMARY:Оборудование швейного производства 
- (Лаб.)
-LOCATION:К-503
-DESCRIPTION:2 пара · Еремина Е.А. · группы: О-Ки-25
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:7c8344b5944eaf8a36ee@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T122000
-DTEND;TZID=Europe/Moscow:20261117T135500
-SUMMARY:Профессиональная подготовка (Практи
- ка)
-LOCATION:К-503
-DESCRIPTION:3 пара · Озерова Д.Б. · группы: О-Ки-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:4eef3858a93a8c7d7d4f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261117T140500
-DTEND;TZID=Europe/Moscow:20261117T154000
-SUMMARY:Профессиональная подготовка (Практи
- ка)
-LOCATION:К-503
-DESCRIPTION:4 пара · Озерова Д.Б. · группы: О-Ки-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:a8836d053f634e8f1ad1@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T101500
-DTEND;TZID=Europe/Moscow:20261118T115000
-SUMMARY:Профессиональная подготовка (Практи
- ка)
-LOCATION:К-503
-DESCRIPTION:2 пара · Озерова Д.Б. · группы: О-Ки-24
- 1\, О-Ки-251
-END:VEVENT
-BEGIN:VEVENT
-UID:89db974c26ba4ad06d9a@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T122000
-DTEND;TZID=Europe/Moscow:20261118T135500
-SUMMARY:Профессиональная подготовка (Практи
- ка)
-LOCATION:К-503
-DESCRIPTION:3 пара · Озерова Д.Б. · группы: О-Ки-24
- 1\, О-Ки-251
-END:VEVENT
-BEGIN:VEVENT
-UID:d394cdf941a779804b50@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T140500
-DTEND;TZID=Europe/Moscow:20261118T154000
-SUMMARY:Моделирование и оптимизация процесс
- ов проектирования изделий легкой промыш
- ленности (Практика)
-LOCATION:К-503
-DESCRIPTION:4 пара · Целиковская О.С. / Приходче
- нко О.В. · группы: О-МКИ-261
-END:VEVENT
-BEGIN:VEVENT
-UID:8c17623df57be54605c4@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261118T155000
-DTEND;TZID=Europe/Moscow:20261118T172500
-SUMMARY:Моделирование и оптимизация процесс
- ов проектирования изделий легкой промыш
- ленности (Практика)
-LOCATION:К-503
-DESCRIPTION:5 пара · Целиковская О.С. / Приходче
- нко О.В. · группы: О-МКИ-261
-END:VEVENT
-BEGIN:VEVENT
-UID:1d99ec9f865bd1545515@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T083000
-DTEND;TZID=Europe/Moscow:20261119T100500
-SUMMARY:Конструктивное моделирование одежд
- ы (Практика)
-LOCATION:К-503
-DESCRIPTION:1 пара · Смирнова М.Ю. · группы: О-Ки-
- 241\, ОЗ-Ки-241
-END:VEVENT
-BEGIN:VEVENT
-UID:207622e66e47baec9906@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T101500
-DTEND;TZID=Europe/Moscow:20261119T115000
-SUMMARY:Конструктивное моделирование одежд
- ы (Практика)
-LOCATION:К-503
-DESCRIPTION:2 пара · Смирнова М.Ю. · группы: О-Ки-
- 241\, ОЗ-Ки-241
-END:VEVENT
-BEGIN:VEVENT
-UID:ffbc3a3d4bfdf76d7dd5@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T122000
-DTEND;TZID=Europe/Moscow:20261119T135500
-SUMMARY:Основы прикладной антропологии и би
- омеханики (Практика)
-LOCATION:К-503
-DESCRIPTION:3 пара · Смирнова М.Ю. · группы: О-Ки-
- 251
-END:VEVENT
-BEGIN:VEVENT
-UID:23d19197ccab879e167e@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T155000
-DTEND;TZID=Europe/Moscow:20261119T172500
-SUMMARY:Ресурсосберегающие системы в отрасл
- ях легкой промышленности (Практика)
-LOCATION:К-503
-DESCRIPTION:5 пара · Аксенова И.С. / Приходченко 
- О.В. · группы: О-МКИ-261
-END:VEVENT
-BEGIN:VEVENT
-UID:d41f388b42f82ef4a2b3@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261119T173500
-DTEND;TZID=Europe/Moscow:20261119T191000
-SUMMARY:Ресурсосберегающие системы в отрасл
- ях легкой промышленности (Практика)
-LOCATION:К-503
-DESCRIPTION:6 пара · Аксенова И.С. / Приходченко 
- О.В. · группы: О-МКИ-261
-END:VEVENT
-BEGIN:VEVENT
-UID:615647051f7225c38901@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T083000
-DTEND;TZID=Europe/Moscow:20261120T100500
-SUMMARY:Конструирование изделий легкой пром
- ышленности (Лаб.)
-LOCATION:К-503
-DESCRIPTION:1 пара · Смирнова М.Ю. · группы: ОЗ-К
- и-241
-END:VEVENT
-BEGIN:VEVENT
-UID:fc92410aed2e82229504@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T101500
-DTEND;TZID=Europe/Moscow:20261120T115000
-SUMMARY:Профессиональная подготовка (Практи
- ка)
-LOCATION:К-503
-DESCRIPTION:2 пара · Озерова Д.Б. · группы: ОЗ-Ки-
- 241
-END:VEVENT
-BEGIN:VEVENT
-UID:f3e1f0e42ac2e314ac74@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T140500
-DTEND;TZID=Europe/Moscow:20261120T154000
-SUMMARY:Теория решения изобретательских зад
- ач (Лаб.)
-LOCATION:К-503
-DESCRIPTION:4 пара · Дрофа Е.А. · группы: О-МКИ-261
-END:VEVENT
-BEGIN:VEVENT
-UID:47964a75cfd9d123edbb@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261120T155000
-DTEND;TZID=Europe/Moscow:20261120T172500
-SUMMARY:Современные проблемы науки и произв
- одства изделий легкой промышленности (Л
- екция)
-LOCATION:К-503
-DESCRIPTION:5 пара · Дрофа Е.А. · группы: О-МКИ-251
-END:VEVENT
-BEGIN:VEVENT
 UID:868ea9313e4b5fe18496@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261123T083000
@@ -325,6 +93,17 @@ DESCRIPTION:4 пара · Приходченко О.В. · группы: О
  -МКИ-261
 END:VEVENT
 BEGIN:VEVENT
+UID:7a1d3552b2daecf245e0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T173500
+DTEND;TZID=Europe/Moscow:20261124T191000
+SUMMARY:Специальная оценка условий труда (Ле
+ кция)
+LOCATION:К-503
+DESCRIPTION:6 пара · Приходченко О.В. · группы: З
+ -Тб-231
+END:VEVENT
+BEGIN:VEVENT
 UID:da8846aba2d2066a591d@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261125T083000
@@ -357,6 +136,17 @@ LOCATION:К-503
 DESCRIPTION:3 пара · Дрофа Е.А. · группы: О-Ки-251
 END:VEVENT
 BEGIN:VEVENT
+UID:b24c4e94fa278034e2e1@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T140500
+DTEND;TZID=Europe/Moscow:20261125T154000
+SUMMARY:Особенности проектирования одежды п
+ о индивидуальным заказам (Практика)
+LOCATION:К-503
+DESCRIPTION:4 пара · Целиковская О.С. / Приходче
+ нко О.В. · группы: З-Ки-231
+END:VEVENT
+BEGIN:VEVENT
 UID:692187ce0a6cc3fdb614@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261125T173500
@@ -366,6 +156,17 @@ SUMMARY:Современные методы и средства иссле
  ка)
 LOCATION:К-503
 DESCRIPTION:6 пара · Дрофа Е.А. · группы: О-МКИ-251
+END:VEVENT
+BEGIN:VEVENT
+UID:247dcfb0d9a780ed82c6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T101500
+DTEND;TZID=Europe/Moscow:20261126T115000
+SUMMARY:Наноматериалы и нанотехнологии (Лек
+ ция)
+LOCATION:К-503
+DESCRIPTION:2 пара · Приходченко О.В. · группы: З
+ -Ки-231
 END:VEVENT
 BEGIN:VEVENT
 UID:8df7e4d760d7af72f7ba@tis-rooms
@@ -451,6 +252,28 @@ SUMMARY:Современные проблемы науки и произв
  екция)
 LOCATION:К-503
 DESCRIPTION:7 пара · Дрофа Е.А. · группы: О-МКИ-251
+END:VEVENT
+BEGIN:VEVENT
+UID:e4be8328cf4c4c83727b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T083000
+DTEND;TZID=Europe/Moscow:20261128T100500
+SUMMARY:Профессиональная подготовка (Практи
+ ка)
+LOCATION:К-503
+DESCRIPTION:1 пара · Приходченко О.В. · группы: З
+ -Ки-231
+END:VEVENT
+BEGIN:VEVENT
+UID:08ecf82777a86d521aed@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T101500
+DTEND;TZID=Europe/Moscow:20261128T115000
+SUMMARY:Профессиональная подготовка (Практи
+ ка)
+LOCATION:К-503
+DESCRIPTION:2 пара · Приходченко О.В. · группы: З
+ -Ки-231
 END:VEVENT
 BEGIN:VEVENT
 UID:ee11db47956a1ed2b3b5@tis-rooms
@@ -717,58 +540,34 @@ DESCRIPTION:3 пара · Приходченко О.В. · группы: З
  -Ки-231
 END:VEVENT
 BEGIN:VEVENT
-UID:9e0726672fbdbe0f94f0@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T173500
-DTEND;TZID=Europe/Moscow:20261208T191000
-SUMMARY:Специальная оценка условий труда (Ле
- кция)
-LOCATION:К-503
-DESCRIPTION:6 пара · Приходченко О.В. · группы: З
- -Тб-231
-END:VEVENT
-BEGIN:VEVENT
-UID:ecce84caff0054844392@tis-rooms
+UID:69aec7e575a668c8873c@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261209T140500
 DTEND;TZID=Europe/Moscow:20261209T154000
-SUMMARY:Особенности проектирования одежды п
- о индивидуальным заказам (Практика)
+SUMMARY:зач.Наноматериалы и нанотехнологии
 LOCATION:К-503
-DESCRIPTION:4 пара · Целиковская О.С. / Приходче
- нко О.В. · группы: З-Ки-231
-END:VEVENT
-BEGIN:VEVENT
-UID:7a6d4f3a2ee9f134d798@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T101500
-DTEND;TZID=Europe/Moscow:20261210T115000
-SUMMARY:Наноматериалы и нанотехнологии (Лек
- ция)
-LOCATION:К-503
-DESCRIPTION:2 пара · Приходченко О.В. · группы: З
+DESCRIPTION:4 пара · Приходченко О.В. · группы: З
  -Ки-231
 END:VEVENT
 BEGIN:VEVENT
-UID:433f9c4482588e4f99b7@tis-rooms
+UID:c9da9fecff4a8cf56f8a@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T083000
-DTEND;TZID=Europe/Moscow:20261212T100500
-SUMMARY:Профессиональная подготовка (Практи
- ка)
+DTSTART;TZID=Europe/Moscow:20261211T140500
+DTEND;TZID=Europe/Moscow:20261211T154000
+SUMMARY:Проектирование одежды с объемным ут
+ еплителем (Лекция)
 LOCATION:К-503
-DESCRIPTION:1 пара · Приходченко О.В. · группы: З
- -Ки-231
+DESCRIPTION:4 пара · Еремина Е.А. · группы: З-Ки-23
+ 1
 END:VEVENT
 BEGIN:VEVENT
-UID:d7bbf6ff34f739ea32d2@tis-rooms
+UID:5c7d6b209d9bcb06de59@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261212T101500
 DTEND;TZID=Europe/Moscow:20261212T115000
-SUMMARY:Профессиональная подготовка (Практи
- ка)
+SUMMARY:Конструирование одежды на индивидуа
+ льного потребителя (Лекция)
 LOCATION:К-503
-DESCRIPTION:2 пара · Приходченко О.В. · группы: З
- -Ки-231
+DESCRIPTION:2 пара · Дрофа Е.А. · группы: З-Ки-231
 END:VEVENT
 END:VCALENDAR

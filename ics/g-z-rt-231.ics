@@ -17,6 +17,151 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:98edc65ae90d029a7fdc@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T140500
+DTEND;TZID=Europe/Moscow:20261123T154000
+SUMMARY:Основы телевидения и видеотехники (Л
+ екция)
+LOCATION:К-505
+DESCRIPTION:4 пара · Сапилкина В.И. · группы: З-Р
+ т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:99eb426bc88842d26380@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T155000
+DTEND;TZID=Europe/Moscow:20261123T172500
+SUMMARY:Электропреобразовательные устройст
+ ва радиоэлектронных систем (Лекция)
+LOCATION:К-413
+DESCRIPTION:5 пара · Дюдюн Д.Е. · группы: З-Рт-231
+END:VEVENT
+BEGIN:VEVENT
+UID:ec76c93f838eeaba41e6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T173500
+DTEND;TZID=Europe/Moscow:20261123T191000
+SUMMARY:Основы конструирования и технологии
+  производства радиоэлектронных средств 
+ (Лекция)
+LOCATION:К-413
+DESCRIPTION:6 пара · Дюдюн Д.Е. · группы: З-Рт-231
+END:VEVENT
+BEGIN:VEVENT
+UID:1b335c3ef4951422feb9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T140500
+DTEND;TZID=Europe/Moscow:20261124T154000
+SUMMARY:Устройства приема и обработки сигна
+ лов (Лекция)
+LOCATION:К-121
+DESCRIPTION:4 пара · Сагдеев К.М. · группы: З-Рт-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:154ec4963dbfdd008af1@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T155000
+DTEND;TZID=Europe/Moscow:20261124T172500
+SUMMARY:Устройства генерирования и формиров
+ ания сигналов (Лекция)
+LOCATION:К-505
+DESCRIPTION:5 пара · Сагдеев К.М. · группы: З-Рт-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:e6c22e4c5858d839805d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T173500
+DTEND;TZID=Europe/Moscow:20261124T191000
+SUMMARY:Основы автомобильной электроники (Л
+ екция)
+LOCATION:К-505
+DESCRIPTION:6 пара · Горяинов М.Ф. · группы: З-Рт-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:08db957bc224a19adb2c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T140500
+DTEND;TZID=Europe/Moscow:20261125T154000
+SUMMARY:Стандартизация\, сертификация и упра
+ вление качеством радиотехнических сист
+ ем (Лекция)
+LOCATION:К-505
+DESCRIPTION:4 пара · Братченко Н.Ю. · группы: З-Р
+ т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:3d1cffd41a817563e51b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T155000
+DTEND;TZID=Europe/Moscow:20261125T172500
+SUMMARY:Программно-аппаратные средства муль
+ тимедиа и компьютерной графики (Лекция)
+LOCATION:К-505
+DESCRIPTION:5 пара · Братченко Н.Ю. · группы: З-Р
+ т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:9b57c3dc83cde6255109@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T173500
+DTEND;TZID=Europe/Moscow:20261125T191000
+SUMMARY:Основы конструирования и технологии
+  производства радиоэлектронных средств 
+ (Практика)
+LOCATION:К-413
+DESCRIPTION:6 пара · Дюдюн Д.Е. · группы: З-Рт-231
+END:VEVENT
+BEGIN:VEVENT
+UID:ee67a5c8cf7105f1c36b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T140500
+DTEND;TZID=Europe/Moscow:20261126T154000
+SUMMARY:Диагностика и обслуживание радиоэле
+ ктронных средств бытового назначения (Л
+ екция)
+LOCATION:К-506
+DESCRIPTION:4 пара · Горяинов М.Ф. · группы: З-Рт-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:500fec0f4735bc7a6afb@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T155000
+DTEND;TZID=Europe/Moscow:20261126T172500
+SUMMARY:Диагностика и обслуживание радиоэле
+ ктронных средств бытового назначения (П
+ рактика)
+LOCATION:К-506
+DESCRIPTION:5 пара · Горяинов М.Ф. · группы: З-Рт-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:4649342fff30ada03cf5@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T140500
+DTEND;TZID=Europe/Moscow:20261127T154000
+SUMMARY:Устройства сверхвысоких частот и ан
+ тенны (Лекция)
+LOCATION:К-506
+DESCRIPTION:4 пара · Шаяхметов О.Х. · группы: З-Р
+ т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:a0babc4d4c422feb6654@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T083000
+DTEND;TZID=Europe/Moscow:20261128T100500
+SUMMARY:Системы искусственного интеллекта (
+ Лекция)
+LOCATION:К-401
+DESCRIPTION:1 пара · Черепов П.В. · группы: З-Рт-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
 UID:596ca72035f4cf747a08@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261130T140500
@@ -171,148 +316,166 @@ DESCRIPTION:3 пара · Сагдеев К.М. · группы: З-Рт-23
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:57abe1cf3e41383e7c5a@tis-rooms
+UID:679b2687a447b65e195b@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261207T140500
 DTEND;TZID=Europe/Moscow:20261207T154000
-SUMMARY:Основы телевидения и видеотехники (Л
- екция)
-LOCATION:К-505
-DESCRIPTION:4 пара · Сапилкина В.И. · группы: З-Р
- т-231
-END:VEVENT
-BEGIN:VEVENT
-UID:18e3f6255a90fae981f4@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T155000
-DTEND;TZID=Europe/Moscow:20261207T172500
-SUMMARY:Электропреобразовательные устройст
- ва радиоэлектронных систем (Лекция)
-LOCATION:К-413
-DESCRIPTION:5 пара · Дюдюн Д.Е. · группы: З-Рт-231
-END:VEVENT
-BEGIN:VEVENT
-UID:4f5f87897b1db9895fff@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T173500
-DTEND;TZID=Europe/Moscow:20261207T191000
-SUMMARY:Основы конструирования и технологии
-  производства радиоэлектронных средств 
- (Лекция)
-LOCATION:К-413
-DESCRIPTION:6 пара · Дюдюн Д.Е. · группы: З-Рт-231
-END:VEVENT
-BEGIN:VEVENT
-UID:3553f0df26d0e711f084@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T140500
-DTEND;TZID=Europe/Moscow:20261208T154000
-SUMMARY:Устройства приема и обработки сигна
- лов (Лекция)
-LOCATION:К-121
-DESCRIPTION:4 пара · Сагдеев К.М. · группы: З-Рт-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:927bc97a64975294b2d0@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T155000
-DTEND;TZID=Europe/Moscow:20261208T172500
-SUMMARY:Устройства генерирования и формиров
- ания сигналов (Лекция)
-LOCATION:К-505
-DESCRIPTION:5 пара · Сагдеев К.М. · группы: З-Рт-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:7206d2d6c53cd7ba71d7@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T173500
-DTEND;TZID=Europe/Moscow:20261208T191000
-SUMMARY:Основы автомобильной электроники (Л
- екция)
-LOCATION:К-505
-DESCRIPTION:6 пара · Горяинов М.Ф. · группы: З-Рт-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:ae7cee0a26ff8b63911c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T140500
-DTEND;TZID=Europe/Moscow:20261209T154000
-SUMMARY:Стандартизация\, сертификация и упра
- вление качеством радиотехнических сист
- ем (Лекция)
+SUMMARY:Технико-экономические аспекты профе
+ ссиональной деятельности (Лекция)
 LOCATION:К-505
 DESCRIPTION:4 пара · Братченко Н.Ю. · группы: З-Р
  т-231
 END:VEVENT
 BEGIN:VEVENT
-UID:d790a74ebd7fdaf5aa4d@tis-rooms
+UID:7e1f5a2830b6db5c178b@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T155000
-DTEND;TZID=Europe/Moscow:20261209T172500
+DTSTART;TZID=Europe/Moscow:20261207T155000
+DTEND;TZID=Europe/Moscow:20261207T172500
 SUMMARY:Программно-аппаратные средства муль
- тимедиа и компьютерной графики (Лекция)
+ тимедиа и компьютерной графики (Лаб.)
 LOCATION:К-505
 DESCRIPTION:5 пара · Братченко Н.Ю. · группы: З-Р
  т-231
 END:VEVENT
 BEGIN:VEVENT
-UID:71d0bf87fa97f6d54273@tis-rooms
+UID:1862b457df34614bae73@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T173500
-DTEND;TZID=Europe/Moscow:20261209T191000
-SUMMARY:Основы конструирования и технологии
-  производства радиоэлектронных средств 
- (Практика)
-LOCATION:К-413
-DESCRIPTION:6 пара · Дюдюн Д.Е. · группы: З-Рт-231
+DTSTART;TZID=Europe/Moscow:20261208T140500
+DTEND;TZID=Europe/Moscow:20261208T154000
+SUMMARY:экз.Устройства генерирования и форм
+ ирования сигналов
+LOCATION:К-506
+DESCRIPTION:4 пара · Сагдеев К.М. · группы: З-Рт-23
+ 1
 END:VEVENT
 BEGIN:VEVENT
-UID:89727fdfc3f47b884e18@tis-rooms
+UID:4b69f9c55b7a32a548be@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261208T155000
+DTEND;TZID=Europe/Moscow:20261208T172500
+SUMMARY:экз.Устройства генерирования и форм
+ ирования сигналов
+LOCATION:К-506
+DESCRIPTION:5 пара · Сагдеев К.М. · группы: З-Рт-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:16b3050c413e802a9cdd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261208T173500
+DTEND;TZID=Europe/Moscow:20261208T191000
+SUMMARY:экз.Устройства генерирования и форм
+ ирования сигналов
+LOCATION:К-506
+DESCRIPTION:6 пара · Сагдеев К.М. · группы: З-Рт-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:6c143f32faf38ccd72ae@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261209T101500
+DTEND;TZID=Europe/Moscow:20261209T115000
+SUMMARY:экз.Программно-аппаратные средства 
+ мультимедиа и компьютерной графики
+LOCATION:К-205
+DESCRIPTION:2 пара · Братченко Н.Ю. · группы: З-Р
+ т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:88b7cf706e4bfb073587@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261209T122000
+DTEND;TZID=Europe/Moscow:20261209T135500
+SUMMARY:экз.Программно-аппаратные средства 
+ мультимедиа и компьютерной графики
+LOCATION:К-204
+DESCRIPTION:3 пара · Братченко Н.Ю. · группы: З-Р
+ т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:2198b5cb83f407bb94e7@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261209T140500
+DTEND;TZID=Europe/Moscow:20261209T154000
+SUMMARY:экз.Программно-аппаратные средства 
+ мультимедиа и компьютерной графики
+LOCATION:К-401
+DESCRIPTION:4 пара · Братченко Н.Ю. · группы: З-Р
+ т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:d09662c7804de3ada257@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261210T101500
+DTEND;TZID=Europe/Moscow:20261210T115000
+SUMMARY:экз.Устройства сверхвысоких частот 
+ и антенны
+LOCATION:К-413
+DESCRIPTION:2 пара · Шаяхметов О.Х. · группы: З-Р
+ т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:7f4c4021a097de4e72f8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261210T122000
+DTEND;TZID=Europe/Moscow:20261210T135500
+SUMMARY:экз.Устройства сверхвысоких частот 
+ и антенны
+LOCATION:К-413
+DESCRIPTION:3 пара · Шаяхметов О.Х. · группы: З-Р
+ т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:e0cf3ba0653366fe757e@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261210T140500
 DTEND;TZID=Europe/Moscow:20261210T154000
-SUMMARY:Диагностика и обслуживание радиоэле
- ктронных средств бытового назначения (Л
- екция)
-LOCATION:К-506
-DESCRIPTION:4 пара · Горяинов М.Ф. · группы: З-Рт-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:a50b4e211a90864985c3@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T155000
-DTEND;TZID=Europe/Moscow:20261210T172500
-SUMMARY:Диагностика и обслуживание радиоэле
- ктронных средств бытового назначения (П
- рактика)
-LOCATION:К-506
-DESCRIPTION:5 пара · Горяинов М.Ф. · группы: З-Рт-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:d27538ebcfb0bf1084de@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T140500
-DTEND;TZID=Europe/Moscow:20261211T154000
-SUMMARY:Устройства сверхвысоких частот и ан
- тенны (Лекция)
-LOCATION:К-506
+SUMMARY:экз.Устройства сверхвысоких частот 
+ и антенны
+LOCATION:К-413
 DESCRIPTION:4 пара · Шаяхметов О.Х. · группы: З-Р
  т-231
 END:VEVENT
 BEGIN:VEVENT
-UID:81d4ca422c440a6faa55@tis-rooms
+UID:6ab09251bd804ced6190@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T122000
+DTEND;TZID=Europe/Moscow:20261211T135500
+SUMMARY:зач.Основы автомобильной электроник
+ и
+LOCATION:К-301
+DESCRIPTION:3 пара · Горяинов М.Ф. · группы: З-Рт-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:23aae198c1281095e706@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T140500
+DTEND;TZID=Europe/Moscow:20261211T154000
+SUMMARY:Радиотехнические системы (Лекция)
+LOCATION:К-506
+DESCRIPTION:4 пара · Сагдеев К.М. · группы: З-Рт-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:39771d0695e1a846844d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T155000
+DTEND;TZID=Europe/Moscow:20261211T172500
+SUMMARY:зач.Системы искусственного интеллек
+ та
+LOCATION:К-501
+DESCRIPTION:5 пара · Черепов П.В. · группы: З-Рт-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:2c9f47a6951c7fc0a2f4@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261212T083000
 DTEND;TZID=Europe/Moscow:20261212T100500
-SUMMARY:Системы искусственного интеллекта (
- Лекция)
-LOCATION:К-401
-DESCRIPTION:1 пара · Черепов П.В. · группы: З-Рт-23
- 1
+SUMMARY:зач.Электропреобразовательные устр
+ ойства радиоэлектронных систем
+LOCATION:К-413
+DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: З-Рт-231
 END:VEVENT
 END:VCALENDAR

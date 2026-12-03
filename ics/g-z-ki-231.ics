@@ -17,6 +17,113 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:bdc08feac6925c18b055@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T140500
+DTEND;TZID=Europe/Moscow:20261123T154000
+SUMMARY:Конструкторско-технологическая под
+ готовка производства (Лекция)
+LOCATION:К-313
+DESCRIPTION:4 пара · Дрофа Е.А. · группы: З-Ки-231
+END:VEVENT
+BEGIN:VEVENT
+UID:6fba081e8ab4b896f6db@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261123T155000
+DTEND;TZID=Europe/Moscow:20261123T172500
+SUMMARY:"САПР одежды ""Грация""" (Лекция)
+LOCATION:В-202
+DESCRIPTION:5 пара · Еремина Ю.В. · группы: З-Ки-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:33560fb2e2f2ca47fec5@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261124T101500
+DTEND;TZID=Europe/Moscow:20261124T115000
+SUMMARY:Проектирование изделий легкой промы
+ шленности в САПР (Лекция)
+LOCATION:В-202
+DESCRIPTION:2 пара · Еремина Ю.В. · группы: З-Ки-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:490753440c07e358509d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T122000
+DTEND;TZID=Europe/Moscow:20261125T135500
+SUMMARY:Особенности проектирования одежды п
+ о индивидуальным заказам (Лекция)
+LOCATION:К-308
+DESCRIPTION:3 пара · Приходченко О.В. · группы: З
+ -Ки-231
+END:VEVENT
+BEGIN:VEVENT
+UID:909ffb01ab21254d014c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261125T140500
+DTEND;TZID=Europe/Moscow:20261125T154000
+SUMMARY:Особенности проектирования одежды п
+ о индивидуальным заказам (Практика)
+LOCATION:К-503
+DESCRIPTION:4 пара · Целиковская О.С. / Приходче
+ нко О.В. · группы: З-Ки-231
+END:VEVENT
+BEGIN:VEVENT
+UID:aefade014600ae715b24@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261126T101500
+DTEND;TZID=Europe/Moscow:20261126T115000
+SUMMARY:Наноматериалы и нанотехнологии (Лек
+ ция)
+LOCATION:К-503
+DESCRIPTION:2 пара · Приходченко О.В. · группы: З
+ -Ки-231
+END:VEVENT
+BEGIN:VEVENT
+UID:cd7bef1b5a2ffc438f6c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T140500
+DTEND;TZID=Europe/Moscow:20261127T154000
+SUMMARY:Основы брендинга и мерчандайзинга (Л
+ екция)
+LOCATION:К-602
+DESCRIPTION:4 пара · Лазарева Н.В. · группы: З-Ки-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:188e0e450d9586a18dd8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261127T155000
+DTEND;TZID=Europe/Moscow:20261127T172500
+SUMMARY:"САПР одежды ""Грация""" (Практика)
+LOCATION:В-202
+DESCRIPTION:5 пара · Еремина Ю.В. · группы: З-Ки-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:e9237b14aff5dffba23c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T083000
+DTEND;TZID=Europe/Moscow:20261128T100500
+SUMMARY:Профессиональная подготовка (Практи
+ ка)
+LOCATION:К-503
+DESCRIPTION:1 пара · Приходченко О.В. · группы: З
+ -Ки-231
+END:VEVENT
+BEGIN:VEVENT
+UID:235e1b41cd5a6086d818@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261128T101500
+DTEND;TZID=Europe/Moscow:20261128T115000
+SUMMARY:Профессиональная подготовка (Практи
+ ка)
+LOCATION:К-503
+DESCRIPTION:2 пара · Приходченко О.В. · группы: З
+ -Ки-231
+END:VEVENT
+BEGIN:VEVENT
 UID:f7bd92dbb13830412328@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261130T122000
@@ -136,110 +243,76 @@ DESCRIPTION:3 пара · Приходченко О.В. · группы: З
  -Ки-231
 END:VEVENT
 BEGIN:VEVENT
-UID:0023f8452429fe9498d4@tis-rooms
+UID:e1d4adaec98006e82184@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T140500
-DTEND;TZID=Europe/Moscow:20261207T154000
-SUMMARY:Конструкторско-технологическая под
- готовка производства (Лекция)
-LOCATION:К-313
-DESCRIPTION:4 пара · Дрофа Е.А. · группы: З-Ки-231
+DTSTART;TZID=Europe/Moscow:20261207T101500
+DTEND;TZID=Europe/Moscow:20261207T115000
+SUMMARY:зач.Основы брендинга и мерчандайзин
+ га
+LOCATION:К-208
+DESCRIPTION:2 пара · Лазарева Н.В. · группы: З-Ки-
+ 231
 END:VEVENT
 BEGIN:VEVENT
-UID:b5aada1213000b79ac81@tis-rooms
+UID:d61d3e4c184a5e45474a@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T155000
-DTEND;TZID=Europe/Moscow:20261207T172500
-SUMMARY:"САПР одежды ""Грация""" (Лекция)
-LOCATION:В-202
-DESCRIPTION:5 пара · Еремина Ю.В. · группы: З-Ки-23
- 1
+DTSTART;TZID=Europe/Moscow:20261208T122000
+DTEND;TZID=Europe/Moscow:20261208T135500
+SUMMARY:зач.Конструкторско-технологическая 
+ подготовка производства
+LOCATION:К-609
+DESCRIPTION:3 пара · Дрофа Е.А. · группы: З-Ки-231
 END:VEVENT
 BEGIN:VEVENT
-UID:4c488ab23835de4ec8b6@tis-rooms
+UID:245f1bf67bbdee5a8e0e@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T101500
-DTEND;TZID=Europe/Moscow:20261208T115000
-SUMMARY:Проектирование изделий легкой промы
- шленности в САПР (Лекция)
+DTSTART;TZID=Europe/Moscow:20261209T140500
+DTEND;TZID=Europe/Moscow:20261209T154000
+SUMMARY:зач.Наноматериалы и нанотехнологии
+LOCATION:К-503
+DESCRIPTION:4 пара · Приходченко О.В. · группы: З
+ -Ки-231
+END:VEVENT
+BEGIN:VEVENT
+UID:b983a444151cbebb6858@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261210T101500
+DTEND;TZID=Europe/Moscow:20261210T115000
+SUMMARY:экз."САПР одежды ""Грация"""
 LOCATION:В-202
 DESCRIPTION:2 пара · Еремина Ю.В. · группы: З-Ки-23
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:a534f58dc9b73cb17a2e@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T122000
-DTEND;TZID=Europe/Moscow:20261209T135500
-SUMMARY:Особенности проектирования одежды п
- о индивидуальным заказам (Лекция)
-LOCATION:К-308
-DESCRIPTION:3 пара · Приходченко О.В. · группы: З
- -Ки-231
-END:VEVENT
-BEGIN:VEVENT
-UID:41c290ed6946ce57ff9d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261209T140500
-DTEND;TZID=Europe/Moscow:20261209T154000
-SUMMARY:Особенности проектирования одежды п
- о индивидуальным заказам (Практика)
-LOCATION:К-503
-DESCRIPTION:4 пара · Целиковская О.С. / Приходче
- нко О.В. · группы: З-Ки-231
-END:VEVENT
-BEGIN:VEVENT
-UID:ae38b6b617b14dc3e509@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261210T101500
-DTEND;TZID=Europe/Moscow:20261210T115000
-SUMMARY:Наноматериалы и нанотехнологии (Лек
- ция)
-LOCATION:К-503
-DESCRIPTION:2 пара · Приходченко О.В. · группы: З
- -Ки-231
-END:VEVENT
-BEGIN:VEVENT
-UID:d38c305c316a3d7b94db@tis-rooms
+UID:7d7e18fc0a2c602df543@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261211T140500
 DTEND;TZID=Europe/Moscow:20261211T154000
-SUMMARY:Основы брендинга и мерчандайзинга (Л
- екция)
-LOCATION:К-602
-DESCRIPTION:4 пара · Лазарева Н.В. · группы: З-Ки-
- 231
+SUMMARY:Проектирование одежды с объемным ут
+ еплителем (Лекция)
+LOCATION:К-503
+DESCRIPTION:4 пара · Еремина Е.А. · группы: З-Ки-23
+ 1
 END:VEVENT
 BEGIN:VEVENT
-UID:c116e1ce4274916bc3c9@tis-rooms
+UID:576fb770eded645efa1b@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261211T155000
 DTEND;TZID=Europe/Moscow:20261211T172500
-SUMMARY:"САПР одежды ""Грация""" (Практика)
+SUMMARY:зчО.Проектирование изделий легкой п
+ ромышленности в САПР
 LOCATION:В-202
 DESCRIPTION:5 пара · Еремина Ю.В. · группы: З-Ки-23
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:4b241cd86c7295bf096b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T083000
-DTEND;TZID=Europe/Moscow:20261212T100500
-SUMMARY:Профессиональная подготовка (Практи
- ка)
-LOCATION:К-503
-DESCRIPTION:1 пара · Приходченко О.В. · группы: З
- -Ки-231
-END:VEVENT
-BEGIN:VEVENT
-UID:809dda5dc5cb838c5b8e@tis-rooms
+UID:2b6b3c887c8f3534020d@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261212T101500
 DTEND;TZID=Europe/Moscow:20261212T115000
-SUMMARY:Профессиональная подготовка (Практи
- ка)
+SUMMARY:Конструирование одежды на индивидуа
+ льного потребителя (Лекция)
 LOCATION:К-503
-DESCRIPTION:2 пара · Приходченко О.В. · группы: З
- -Ки-231
+DESCRIPTION:2 пара · Дрофа Е.А. · группы: З-Ки-231
 END:VEVENT
 END:VCALENDAR
