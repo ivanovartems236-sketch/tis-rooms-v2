@@ -56,4 +56,44 @@ LOCATION:В-102
 DESCRIPTION:5 пара · Левшенков В.Н. · группы: О-И
  ксМ-261\, О-ИстТ-261\, О-Рт-261
 END:VEVENT
+BEGIN:VEVENT
+UID:f51372613716de911779@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261207T083000
+DTEND;TZID=Europe/Moscow:20261207T100500
+SUMMARY:Физика (Практика)
+LOCATION:В-102
+DESCRIPTION:1 пара · Левшенков В.Н. · группы: О-К
+ и-261\, О-Тб-261\, О-Тм-261
+END:VEVENT
+BEGIN:VEVENT
+UID:64ad3ce54c8af36f0be7@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261207T101500
+DTEND;TZID=Europe/Moscow:20261207T115000
+SUMMARY:Физика (Практика)
+LOCATION:В-102
+DESCRIPTION:2 пара · Левшенков В.Н. · группы: О-К
+ и-261\, О-Тб-261\, О-Тм-261
+END:VEVENT
+BEGIN:VEVENT
+UID:f3d7ab6bb09f462fb4c8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261207T140500
+DTEND;TZID=Europe/Moscow:20261207T154000
+SUMMARY:Физика (Практика)
+LOCATION:В-102
+DESCRIPTION:4 пара · Левшенков В.Н. · группы: О-И
+ ксМ-261\, О-ИстТ-261\, О-Рт-261
+END:VEVENT
+BEGIN:VEVENT
+UID:bcf00c51b133ffd1ea53@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261207T155000
+DTEND;TZID=Europe/Moscow:20261207T172500
+SUMMARY:Физика (Практика)
+LOCATION:В-102
+DESCRIPTION:5 пара · Левшенков В.Н. · группы: О-И
+ ксМ-261\, О-ИстТ-261\, О-Рт-261
+END:VEVENT
 END:VCALENDAR

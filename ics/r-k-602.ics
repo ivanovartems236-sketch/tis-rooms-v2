@@ -171,6 +171,17 @@ LOCATION:К-602
 DESCRIPTION:2 пара · Дрофа Е.А. · группы: З-Тб-231
 END:VEVENT
 BEGIN:VEVENT
+UID:445d44fdcea99196c548@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261208T140500
+DTEND;TZID=Europe/Moscow:20261208T154000
+SUMMARY:Менеджмент автотранспортных и серви
+ сных предприятий (Практика)
+LOCATION:К-602
+DESCRIPTION:4 пара · Субботин А.Е. / Семенова Л.В.
+  · группы: О-МСТ-251
+END:VEVENT
+BEGIN:VEVENT
 UID:49206dbe811972ed41f0@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261210T122000

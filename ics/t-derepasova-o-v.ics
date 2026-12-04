@@ -80,4 +80,25 @@ LOCATION:К-301
 DESCRIPTION:3 пара · Дерепасова О.В. · группы: О-
  Дп-11-261\, О-Исп-9-251\, О-Тэис-11-261
 END:VEVENT
+BEGIN:VEVENT
+UID:665b42ee4dd5c111cc91@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261209T083000
+DTEND;TZID=Europe/Moscow:20261209T100500
+SUMMARY:Иностранный язык в профессиональной
+  деятельности (Практика)
+LOCATION:К-301
+DESCRIPTION:1 пара · Дерепасова О.В. · группы: О-
+ Дп-11-261\, О-Исп-9-251\, О-Тэис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:e33047d6334a02f15c33@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261209T101500
+DTEND;TZID=Europe/Moscow:20261209T115000
+SUMMARY:Иностранный язык (Лекция)
+LOCATION:К-308
+DESCRIPTION:2 пара · Дерепасова О.В. · группы: О-
+ Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
 END:VCALENDAR

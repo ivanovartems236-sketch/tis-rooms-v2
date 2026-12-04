@@ -284,6 +284,16 @@ LOCATION:К-609
 DESCRIPTION:1 пара · Дрофа Е.А. · группы: З-Тб-231
 END:VEVENT
 BEGIN:VEVENT
+UID:41e447e3a122d34e85ef@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261208T101500
+DTEND;TZID=Europe/Moscow:20261208T115000
+SUMMARY:Композиция костюма (Практика)
+LOCATION:К-609
+DESCRIPTION:2 пара · Еремина Ю.В. · группы: ОЗ-Ки-
+ 241
+END:VEVENT
+BEGIN:VEVENT
 UID:c3eac2887adefb020228@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261208T122000
@@ -292,6 +302,37 @@ SUMMARY:зач.Конструкторско-технологическая
  подготовка производства
 LOCATION:К-609
 DESCRIPTION:3 пара · Дрофа Е.А. · группы: З-Ки-231
+END:VEVENT
+BEGIN:VEVENT
+UID:f7169a65c3b6619cef58@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261209T101500
+DTEND;TZID=Europe/Moscow:20261209T115000
+SUMMARY:Рисунок (Лаб.)
+LOCATION:К-609
+DESCRIPTION:2 пара · Смирнова М.Ю. · группы: ОЗ-К
+ и-261
+END:VEVENT
+BEGIN:VEVENT
+UID:e17d3be4f9eb854da96a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261210T122000
+DTEND;TZID=Europe/Moscow:20261210T135500
+SUMMARY:Гигиена одежды (Лекция)
+LOCATION:К-609
+DESCRIPTION:3 пара · Приходченко О.В. · группы: О
+ -Ки-241
+END:VEVENT
+BEGIN:VEVENT
+UID:c2cc2d1481c41830797d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261210T140500
+DTEND;TZID=Europe/Moscow:20261210T154000
+SUMMARY:Проектирование одежды на основе объ
+ емных композиционных материалов (Лекция
+ )
+LOCATION:К-609
+DESCRIPTION:4 пара · Дрофа Е.А. · группы: О-МКИ-251
 END:VEVENT
 BEGIN:VEVENT
 UID:0100e6f13a689b9f857a@tis-rooms
@@ -303,6 +344,15 @@ SUMMARY:зач.Управление потоками отходов про
 LOCATION:К-609
 DESCRIPTION:3 пара · Приходченко О.В. · группы: З
  -Тб-231
+END:VEVENT
+BEGIN:VEVENT
+UID:bd5c9e97229693734c41@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T155000
+DTEND;TZID=Europe/Moscow:20261211T172500
+SUMMARY:Управление проектами (Лекция)
+LOCATION:К-609
+DESCRIPTION:5 пара · Дрофа Е.А. · группы: О-МКИ-261
 END:VEVENT
 BEGIN:VEVENT
 UID:33374fcf5d2809ee6258@tis-rooms

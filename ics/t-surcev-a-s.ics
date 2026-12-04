@@ -56,4 +56,24 @@ LOCATION:К-107
 DESCRIPTION:2 пара · Сурцев А.С. / Ионова А.Ч. · гр
  уппы: ОЗ-М-242\, ОЗ-Эбу-242\, ОЗ-Эпо-242
 END:VEVENT
+BEGIN:VEVENT
+UID:5a0b86655bf9dee40b91@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261208T101500
+DTEND;TZID=Europe/Moscow:20261208T115000
+SUMMARY:Микроэкономика (Практика)
+LOCATION:К-210
+DESCRIPTION:2 пара · Сурцев А.С. / Семенова Н.В. · 
+ группы: ОЗ-М-261\, ОЗ-М-262
+END:VEVENT
+BEGIN:VEVENT
+UID:20fba8d3a2b99fa8a442@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261209T101500
+DTEND;TZID=Europe/Moscow:20261209T115000
+SUMMARY:Организационное поведение (Практика
+ )
+LOCATION:К-210
+DESCRIPTION:2 пара · Сурцев А.С. · группы: ОЗ-М-251
+END:VEVENT
 END:VCALENDAR

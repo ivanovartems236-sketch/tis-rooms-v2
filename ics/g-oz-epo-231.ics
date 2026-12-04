@@ -91,4 +91,35 @@ LOCATION:К-210
 DESCRIPTION:2 пара · Зайченко И.А. · группы: ОЗ-Э
  по-231
 END:VEVENT
+BEGIN:VEVENT
+UID:0019fdd6395c6717984f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T122000
+DTEND;TZID=Europe/Moscow:20261211T135500
+SUMMARY:Деловые коммуникации (Практика)
+LOCATION:К-107
+DESCRIPTION:3 пара · Ионова А.Ч. · группы: ОЗ-Эпо-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:6e9cdbd4caf33a9154d1@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T140500
+DTEND;TZID=Europe/Moscow:20261211T154000
+SUMMARY:Производственный менеджмент (Практи
+ ка)
+LOCATION:К-217
+DESCRIPTION:4 пара · Ионова А.Ч. · группы: ОЗ-Эпо-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:e499cd02f7afe2e57de3@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T155000
+DTEND;TZID=Europe/Moscow:20261211T172500
+SUMMARY:Логистика (Практика)
+LOCATION:К-210
+DESCRIPTION:5 пара · Семенова Н.В. · группы: ОЗ-Э
+ по-231
+END:VEVENT
 END:VCALENDAR

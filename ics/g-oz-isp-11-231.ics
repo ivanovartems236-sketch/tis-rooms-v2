@@ -196,4 +196,15 @@ SUMMARY:ПП.01 Производственная практика "Разр
 LOCATION:
 DESCRIPTION:1 пара ·  · группы: ОЗ-Исп-11-231
 END:VEVENT
+BEGIN:VEVENT
+UID:ead899c81e4e11d6e651@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261207T083000
+DTEND;TZID=Europe/Moscow:20261207T100500
+SUMMARY:ПП.01 Производственная практика "Разр
+ аботка модулей программного обеспечени
+ я для компьютерных систем"
+LOCATION:
+DESCRIPTION:1 пара ·  · группы: ОЗ-Исп-11-231
+END:VEVENT
 END:VCALENDAR

@@ -240,6 +240,16 @@ DESCRIPTION:6 пара · Литвин Д.Б. · группы: З-ИстТ-
  231
 END:VEVENT
 BEGIN:VEVENT
+UID:f9a7698abbff4edbbce9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261207T083000
+DTEND;TZID=Europe/Moscow:20261207T100500
+SUMMARY:Информационные технологии (Лекция)
+LOCATION:К-501
+DESCRIPTION:1 пара · Черепов П.В. · группы: О-Исп-
+ 9-251
+END:VEVENT
+BEGIN:VEVENT
 UID:7be787c4a2f5707ed3d1@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261207T140500
@@ -248,6 +258,47 @@ SUMMARY:экз.Моделирование систем
 LOCATION:К-501
 DESCRIPTION:4 пара · Саиег Т.Х. · группы: З-ИстТ-23
  1\, З-ИстУ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:c4f131bbdde5e6a45b17@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261208T101500
+DTEND;TZID=Europe/Moscow:20261208T115000
+SUMMARY:Информационные технологии (Лекция)
+LOCATION:К-501
+DESCRIPTION:2 пара · Черепов П.В. · группы: О-Ист
+ Т-261\, ОЗ-ИстТ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:585e792aaceac4c94304@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261208T122000
+DTEND;TZID=Europe/Moscow:20261208T135500
+SUMMARY:Информационная теория управления (Л
+ екция)
+LOCATION:К-501
+DESCRIPTION:3 пара · Черепов П.В. · группы: О-Ист
+ Т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:877c2810c16cc4e6ca14@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261208T140500
+DTEND;TZID=Europe/Moscow:20261208T154000
+SUMMARY:ПП САПР (Практика)
+LOCATION:К-501
+DESCRIPTION:4 пара · Шепеть И.П. · группы: О-ИстТ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:65bf1a8bd7e5536ca7cd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261209T122000
+DTEND;TZID=Europe/Moscow:20261209T135500
+SUMMARY:Введение в профессию (Лекция)
+LOCATION:К-501
+DESCRIPTION:3 пара · Приходченко О.В. · группы: О
+ -Ки-261
 END:VEVENT
 BEGIN:VEVENT
 UID:abc91e770b118d4a248d@tis-rooms
@@ -270,6 +321,36 @@ SUMMARY:зач.Теория автоматического управлен
 LOCATION:К-501
 DESCRIPTION:5 пара · Черепов П.В. · группы: З-Ист
  У-231
+END:VEVENT
+BEGIN:VEVENT
+UID:60238cdd7f473a041988@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T083000
+DTEND;TZID=Europe/Moscow:20261211T100500
+SUMMARY:Электротехника и электроника (Лаб.)
+LOCATION:К-501
+DESCRIPTION:1 пара · Шепеть И.П. · группы: ОЗ-Ист
+ Т-251
+END:VEVENT
+BEGIN:VEVENT
+UID:4c4a737569d0901335b3@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T101500
+DTEND;TZID=Europe/Moscow:20261211T115000
+SUMMARY:Введение в профессию (Лекция)
+LOCATION:К-501
+DESCRIPTION:2 пара · Черепов П.В. · группы: О-Ист
+ Т-261\, ОЗ-ИстТ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:47f6010b2d5d2dc140fc@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T140500
+DTEND;TZID=Europe/Moscow:20261211T154000
+SUMMARY:Введение в профессию (Лекция)
+LOCATION:К-501
+DESCRIPTION:4 пара · Приходченко О.В. · группы: О
+ З-Ки-261
 END:VEVENT
 BEGIN:VEVENT
 UID:dc691bdc8632599579f1@tis-rooms

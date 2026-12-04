@@ -108,4 +108,45 @@ LOCATION:К-504
 DESCRIPTION:1 пара · Кудашина В.Л. · группы: ОЗ-М-
  242
 END:VEVENT
+BEGIN:VEVENT
+UID:603f6adcc48556a6da36@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261208T083000
+DTEND;TZID=Europe/Moscow:20261208T100500
+SUMMARY:Правовое обеспечение профессиональ
+ ной деятельности (Практика)
+LOCATION:К-121
+DESCRIPTION:1 пара · Герман Р.Э. · группы: ОЗ-М-242
+END:VEVENT
+BEGIN:VEVENT
+UID:5d45c44d568b1513a693@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261210T101500
+DTEND;TZID=Europe/Moscow:20261210T115000
+SUMMARY:Психология командной работы и лидер
+ ства (Лекция)
+LOCATION:К-504
+DESCRIPTION:2 пара · Кудашина В.Л. · группы: ОЗ-М-
+ 242
+END:VEVENT
+BEGIN:VEVENT
+UID:626fcebb22e6180eae34@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T122000
+DTEND;TZID=Europe/Moscow:20261211T135500
+SUMMARY:Финансовый менеджмент (Практика)
+LOCATION:К-217
+DESCRIPTION:3 пара · Ионов М.Ч. / Зайченко И.А. · г
+ руппы: ОЗ-М-242
+END:VEVENT
+BEGIN:VEVENT
+UID:c9b9f29e0789d4922efd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T140500
+DTEND;TZID=Europe/Moscow:20261211T154000
+SUMMARY:Производственный менеджмент (Практи
+ ка)
+LOCATION:К-217
+DESCRIPTION:4 пара · Ионова А.Ч. · группы: ОЗ-М-242
+END:VEVENT
 END:VCALENDAR

@@ -50,4 +50,15 @@ LOCATION:К-401
 DESCRIPTION:5 пара · Протасов К.А. / Саиег Т.Х. · г
  руппы: З-ИстТ-231\, З-ИстУ-231
 END:VEVENT
+BEGIN:VEVENT
+UID:cd4bc27f7139a4d8bc8f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261210T122000
+DTEND;TZID=Europe/Moscow:20261210T135500
+SUMMARY:Проектирование информационных сист
+ ем управления (Лаб.)
+LOCATION:В-201
+DESCRIPTION:3 пара · Протасов К.А. / Саиег Т.Х. · г
+ руппы: О-ИстТ-231
+END:VEVENT
 END:VCALENDAR

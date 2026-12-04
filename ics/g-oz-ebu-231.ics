@@ -70,4 +70,24 @@ LOCATION:К-210
 DESCRIPTION:2 пара · Ионов М.Ч. / Шведова Н.Н. · гр
  уппы: ОЗ-Эбу-231
 END:VEVENT
+BEGIN:VEVENT
+UID:52c0d61b69b6f1d85be9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T122000
+DTEND;TZID=Europe/Moscow:20261211T135500
+SUMMARY:Деловые коммуникации (Практика)
+LOCATION:К-107
+DESCRIPTION:3 пара · Ионова А.Ч. · группы: ОЗ-Эбу-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:7c85e6a6d9717574fc1c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T140500
+DTEND;TZID=Europe/Moscow:20261211T154000
+SUMMARY:Учет ВЭД (Практика)
+LOCATION:К-107
+DESCRIPTION:4 пара · Зайченко И.А. · группы: ОЗ-Э
+ бу-231
+END:VEVENT
 END:VCALENDAR
