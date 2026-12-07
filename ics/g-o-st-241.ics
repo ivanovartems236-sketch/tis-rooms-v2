@@ -313,17 +313,6 @@ DESCRIPTION:2 пара · Ториков А.В. · группы: О-Ст-24
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:3d0b7a1886f573458f24@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T122000
-DTEND;TZID=Europe/Moscow:20261207T135500
-SUMMARY:Электрооборудование и электронные с
- истемы автомобиля (Практика)
-LOCATION:К-122
-DESCRIPTION:3 пара · Ториков А.В. · группы: О-Ст-24
- 1
-END:VEVENT
-BEGIN:VEVENT
 UID:f123f9637773dead8238@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261208T083000
@@ -343,6 +332,17 @@ SUMMARY:Принятие управленческих решений в с
 LOCATION:К-205
 DESCRIPTION:2 пара · Ламанов С.Г. / Семенова Л.В. 
  · группы: О-Ст-241
+END:VEVENT
+BEGIN:VEVENT
+UID:1e42ff75f959b6cfed1c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261208T122000
+DTEND;TZID=Europe/Moscow:20261208T135500
+SUMMARY:Электрооборудование и электронные с
+ истемы автомобиля (Практика)
+LOCATION:К-201
+DESCRIPTION:3 пара · Ториков А.В. · группы: О-Ст-24
+ 1
 END:VEVENT
 BEGIN:VEVENT
 UID:e617816e00d313af57a8@tis-rooms

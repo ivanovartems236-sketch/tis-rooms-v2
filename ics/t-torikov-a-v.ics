@@ -525,15 +525,14 @@ DESCRIPTION:2 пара · Ториков А.В. · группы: О-Ст-24
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:b2fda700e4193a959edb@tis-rooms
+UID:e33730f0de7bbce525dd@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261207T122000
 DTEND;TZID=Europe/Moscow:20261207T135500
-SUMMARY:Электрооборудование и электронные с
- истемы автомобиля (Практика)
-LOCATION:К-122
-DESCRIPTION:3 пара · Ториков А.В. · группы: О-Ст-24
- 1
+SUMMARY:География (Лекция)
+LOCATION:К-204
+DESCRIPTION:3 пара · Ториков А.В. · группы: О-Одл-
+ 9-261\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 BEGIN:VEVENT
 UID:4f5ac262dea26c00ab97@tis-rooms
@@ -575,6 +574,17 @@ SUMMARY:Основы предпринимательской деятель
  ности (Лекция)
 LOCATION:К-204
 DESCRIPTION:2 пара · Ториков А.В. · группы: О-Ст-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:2665161946df58ce99b3@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261208T122000
+DTEND;TZID=Europe/Moscow:20261208T135500
+SUMMARY:Электрооборудование и электронные с
+ истемы автомобиля (Практика)
+LOCATION:К-201
+DESCRIPTION:3 пара · Ториков А.В. · группы: О-Ст-24
  1
 END:VEVENT
 BEGIN:VEVENT
@@ -687,16 +697,6 @@ SUMMARY:Особые условия технической эксплуат
 LOCATION:К-208
 DESCRIPTION:5 пара · Ториков А.В. · группы: О-МСТ-
  251
-END:VEVENT
-BEGIN:VEVENT
-UID:f0b2c1feae5c12c19c68@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T083000
-DTEND;TZID=Europe/Moscow:20261211T100500
-SUMMARY:География (Лекция)
-LOCATION:К-205
-DESCRIPTION:1 пара · Ториков А.В. · группы: О-Одл-
- 9-261\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 BEGIN:VEVENT
 UID:0776e2fd4df0d20f7a0b@tis-rooms

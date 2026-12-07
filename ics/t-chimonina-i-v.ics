@@ -425,16 +425,6 @@ DESCRIPTION:1 пара · Чимонина И.В. · группы: З-Сп-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:8bc5d65f69ad181de11f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T122000
-DTEND;TZID=Europe/Moscow:20261207T135500
-SUMMARY:Биология (Лекция)
-LOCATION:К-204
-DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Од
- л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
 UID:8b55de1901b71f2071ce@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261208T122000
@@ -534,16 +524,6 @@ SUMMARY:Барное дело (Практика)
 LOCATION:К-205
 DESCRIPTION:2 пара · Ядыкина Н.Д. / Чимонина И.В. 
  · группы: О-Сп-231\, ОЗ-Сп-231
-END:VEVENT
-BEGIN:VEVENT
-UID:e4e828dc30f613e31b5c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T101500
-DTEND;TZID=Europe/Moscow:20261211T115000
-SUMMARY:Биология (Лекция)
-LOCATION:К-201
-DESCRIPTION:2 пара · Чимонина И.В. · группы: О-Од
- л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 BEGIN:VEVENT
 UID:d19b2d1df656a9ecbeba@tis-rooms

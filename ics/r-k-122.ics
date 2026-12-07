@@ -109,17 +109,6 @@ LOCATION:К-122
 DESCRIPTION:3 пара · Фурсов В.А. · группы: З-Сэ-231
 END:VEVENT
 BEGIN:VEVENT
-UID:151ef068603edac9fc07@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261207T122000
-DTEND;TZID=Europe/Moscow:20261207T135500
-SUMMARY:Электрооборудование и электронные с
- истемы автомобиля (Практика)
-LOCATION:К-122
-DESCRIPTION:3 пара · Ториков А.В. · группы: О-Ст-24
- 1
-END:VEVENT
-BEGIN:VEVENT
 UID:74fef1786c50198337c6@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261208T122000

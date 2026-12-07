@@ -380,14 +380,14 @@ DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-Т
  эис-9-261
 END:VEVENT
 BEGIN:VEVENT
-UID:ed2883a6d73da2a2645d@tis-rooms
+UID:99479639f430985a5ca2@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261207T122000
 DTEND;TZID=Europe/Moscow:20261207T135500
-SUMMARY:Биология (Лекция)
+SUMMARY:География (Лекция)
 LOCATION:К-204
-DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Тэ
- ис-9-261
+DESCRIPTION:3 пара · Ториков А.В. · группы: О-Тэи
+ с-9-261
 END:VEVENT
 BEGIN:VEVENT
 UID:63fbf96d8df8c435c8bd@tis-rooms
@@ -471,14 +471,14 @@ DESCRIPTION:2 пара · Тишук О.Ю. · группы: О-Тэис-9-
  261
 END:VEVENT
 BEGIN:VEVENT
-UID:499f73645bcea4db4949@tis-rooms
+UID:98a8605cb73412374ace@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261210T122000
 DTEND;TZID=Europe/Moscow:20261210T135500
-SUMMARY:Математика (Лекция)
+SUMMARY:Русский язык (Лекция)
 LOCATION:К-308
-DESCRIPTION:3 пара · Тишук О.Ю. · группы: О-Тэис-9-
- 261
+DESCRIPTION:3 пара · Красникова А.Р. · группы: О-
+ Тэис-9-261
 END:VEVENT
 BEGIN:VEVENT
 UID:dcfed9eb95062ebb6fef@tis-rooms
@@ -491,24 +491,24 @@ DESCRIPTION:4 пара · Петров О.П. · группы: О-Тэис-
  9-261
 END:VEVENT
 BEGIN:VEVENT
-UID:0f3b7952ae4eaafbcece@tis-rooms
+UID:30d2573d388b93e4d8e8@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261211T083000
 DTEND;TZID=Europe/Moscow:20261211T100500
-SUMMARY:География (Лекция)
-LOCATION:К-205
-DESCRIPTION:1 пара · Ториков А.В. · группы: О-Тэи
- с-9-261
+SUMMARY:Математика (Лекция)
+LOCATION:К-308
+DESCRIPTION:1 пара · Тишук О.Ю. · группы: О-Тэис-9-
+ 261
 END:VEVENT
 BEGIN:VEVENT
-UID:dfba3f78a8188d916537@tis-rooms
+UID:cf50d27df6cfc35b03cb@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261211T101500
 DTEND;TZID=Europe/Moscow:20261211T115000
-SUMMARY:Биология (Лекция)
-LOCATION:К-201
-DESCRIPTION:2 пара · Чимонина И.В. · группы: О-Тэ
- ис-9-261
+SUMMARY:Математика (Лекция)
+LOCATION:К-308
+DESCRIPTION:2 пара · Тишук О.Ю. · группы: О-Тэис-9-
+ 261
 END:VEVENT
 BEGIN:VEVENT
 UID:54a6d9a0fee537c5e79a@tis-rooms
