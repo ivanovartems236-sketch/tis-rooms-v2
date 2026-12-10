@@ -17,17 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e6f396cab42e029288c5@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261125T140500
-DTEND;TZID=Europe/Moscow:20261125T154000
-SUMMARY:Особенности проектирования одежды п
- о индивидуальным заказам (Практика)
-LOCATION:К-503
-DESCRIPTION:4 пара · Целиковская О.С. / Приходче
- нко О.В. · группы: З-Ки-231
-END:VEVENT
-BEGIN:VEVENT
 UID:3c2ace7d335eae73dc10@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261202T101500

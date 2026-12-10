@@ -17,61 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bc80e578ed3f77174bd8@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261124T140500
-DTEND;TZID=Europe/Moscow:20261124T154000
-SUMMARY:Управление качеством услуг туризма (
- Лекция)
-LOCATION:К-607
-DESCRIPTION:4 пара · Торикова Е.Ф. · группы: З-Т-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:8e334d7dda180f79df32@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261124T155000
-DTEND;TZID=Europe/Moscow:20261124T172500
-SUMMARY:Технология и организация гостинично
- й деятельности (Лекция)
-LOCATION:К-607
-DESCRIPTION:5 пара · Торикова Е.Ф. · группы: З-Т-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:f921975c2f336188bb8a@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261125T140500
-DTEND;TZID=Europe/Moscow:20261125T154000
-SUMMARY:Технология и организация экскурсион
- ных услуг (Лекция)
-LOCATION:К-602
-DESCRIPTION:4 пара · Торикова Е.Ф. · группы: З-Т-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:ab21747a0a1016643806@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261126T140500
-DTEND;TZID=Europe/Moscow:20261126T154000
-SUMMARY:Технология и организация гостинично
- й деятельности (Практика)
-LOCATION:К-205
-DESCRIPTION:4 пара · Торикова Е.Ф. · группы: З-Т-23
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:b50c99e0386d3eeb75b1@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261127T140500
-DTEND;TZID=Europe/Moscow:20261127T154000
-SUMMARY:Технология разработки туристского м
- аршрута (Лекция)
-LOCATION:К-607
-DESCRIPTION:4 пара · Торикова Е.Ф. · группы: З-Т-23
- 1
-END:VEVENT
-BEGIN:VEVENT
 UID:8deb26b7939b8687ec4c@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261130T101500

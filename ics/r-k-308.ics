@@ -17,210 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:81f2d99ad29dfc6ade01@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261123T083000
-DTEND;TZID=Europe/Moscow:20261123T100500
-SUMMARY:Русский язык (Лекция)
-LOCATION:К-308
-DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
- Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:80a15868e29c781a9ee2@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261123T122000
-DTEND;TZID=Europe/Moscow:20261123T135500
-SUMMARY:История России (Лекция)
-LOCATION:К-308
-DESCRIPTION:3 пара · Варавина А.В. · группы: О-Дп-
- 11-261\, О-Тэис-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:3d9d73223e30f8fed693@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261123T155000
-DTEND;TZID=Europe/Moscow:20261123T172500
-SUMMARY:Рекламная деятельность (Лекция)
-LOCATION:К-308
-DESCRIPTION:5 пара · Приходченко О.В. · группы: О
- -МКИ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:6c3e883ec5423bfcd4ba@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261123T173500
-DTEND;TZID=Europe/Moscow:20261123T191000
-SUMMARY:Рекламная деятельность (Практика)
-LOCATION:К-308
-DESCRIPTION:6 пара · Приходченко О.В. · группы: О
- -МКИ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:442270c2f3b4e3ff10e6@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261123T192000
-DTEND;TZID=Europe/Moscow:20261123T205500
-SUMMARY:Рекламная деятельность (Практика)
-LOCATION:К-308
-DESCRIPTION:7 пара · Приходченко О.В. · группы: О
- -МКИ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:36bea5bfc386cc4a2c46@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261124T083000
-DTEND;TZID=Europe/Moscow:20261124T100500
-SUMMARY:Математика (Лекция)
-LOCATION:К-308
-DESCRIPTION:1 пара · Тишук О.Ю. · группы: О-Одл-9-26
- 1\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:4d86a5f0387e290eac7f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261124T101500
-DTEND;TZID=Europe/Moscow:20261124T115000
-SUMMARY:Русский язык (Лекция)
-LOCATION:К-308
-DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
- Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:6889800a9812058d78f1@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261124T155000
-DTEND;TZID=Europe/Moscow:20261124T172500
-SUMMARY:Квалиметрия изделий легкой промышле
- нности (Лекция)
-LOCATION:К-308
-DESCRIPTION:5 пара · Приходченко О.В. · группы: О
- -МКИ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:0eb805fcacd33298e697@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261125T083000
-DTEND;TZID=Europe/Moscow:20261125T100500
-SUMMARY:Иностранный язык (Лекция)
-LOCATION:К-308
-DESCRIPTION:1 пара · Дерепасова О.В. · группы: О-
- Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:70aed91f6f8958980ed9@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261125T101500
-DTEND;TZID=Europe/Moscow:20261125T115000
-SUMMARY:Литература (Лекция)
-LOCATION:К-308
-DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
- Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:5ef690dd9f1264780df2@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261125T122000
-DTEND;TZID=Europe/Moscow:20261125T135500
-SUMMARY:Особенности проектирования одежды п
- о индивидуальным заказам (Лекция)
-LOCATION:К-308
-DESCRIPTION:3 пара · Приходченко О.В. · группы: З
- -Ки-231
-END:VEVENT
-BEGIN:VEVENT
-UID:3e9c217af9b7c17730fb@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261125T140500
-DTEND;TZID=Europe/Moscow:20261125T154000
-SUMMARY:Математика (Лекция)
-LOCATION:К-308
-DESCRIPTION:4 пара · Тишук О.Ю. · группы: О-Одл-9-26
- 1\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:654aa4db5fd1df3270f4@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261126T083000
-DTEND;TZID=Europe/Moscow:20261126T100500
-SUMMARY:Математика (Лекция)
-LOCATION:К-308
-DESCRIPTION:1 пара · Тишук О.Ю. · группы: О-Одл-9-26
- 1\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:67f9af56c28b7d39b24b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261126T101500
-DTEND;TZID=Europe/Moscow:20261126T115000
-SUMMARY:Русский язык (Лекция)
-LOCATION:К-308
-DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
- Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:dd4b8850aed0afc6c84f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261126T122000
-DTEND;TZID=Europe/Moscow:20261126T135500
-SUMMARY:Литература (Лекция)
-LOCATION:К-308
-DESCRIPTION:3 пара · Красникова А.Р. · группы: О-
- Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:ddc30be6220697c61db0@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261126T155000
-DTEND;TZID=Europe/Moscow:20261126T172500
-SUMMARY:Основы подготовки научной и учебной 
- литературы (Лекция)
-LOCATION:К-308
-DESCRIPTION:5 пара · Дрофа Е.А. · группы: О-МКИ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:9d02d00650231a28b6e0@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261126T173500
-DTEND;TZID=Europe/Moscow:20261126T191000
-SUMMARY:Проектирование одежды на основе объ
- емных композиционных материалов (Практи
- ка)
-LOCATION:К-308
-DESCRIPTION:6 пара · Дрофа Е.А. · группы: О-МКИ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:cbde060c7798b821bfe5@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261126T192000
-DTEND;TZID=Europe/Moscow:20261126T205500
-SUMMARY:Современные проблемы науки и произв
- одства изделий легкой промышленности (П
- рактика)
-LOCATION:К-308
-DESCRIPTION:7 пара · Дрофа Е.А. · группы: О-МКИ-251
-END:VEVENT
-BEGIN:VEVENT
-UID:157cd7196e9c0761bbfa@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261127T101500
-DTEND;TZID=Europe/Moscow:20261127T115000
-SUMMARY:История (Лекция)
-LOCATION:К-308
-DESCRIPTION:2 пара · Варавина А.В. · группы: О-Од
- л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:f8e21c95439a1c06404b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261127T122000
-DTEND;TZID=Europe/Moscow:20261127T135500
-SUMMARY:Обществознание (Лекция)
-LOCATION:К-308
-DESCRIPTION:3 пара · Варавина А.В. · группы: О-Од
- л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
 UID:221c55c117b6e666f54f@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261130T083000
@@ -525,5 +321,175 @@ SUMMARY:Математика (Лекция)
 LOCATION:К-308
 DESCRIPTION:2 пара · Тишук О.Ю. · группы: О-Одл-9-26
  1\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:82c8faf1956bc7e2c0ff@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T083000
+DTEND;TZID=Europe/Moscow:20261214T100500
+SUMMARY:Математика (Лекция)
+LOCATION:К-308
+DESCRIPTION:1 пара · Тишук О.Ю. · группы: О-Одл-9-26
+ 1\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:afaf2461e8b86887f8a0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T101500
+DTEND;TZID=Europe/Moscow:20261214T115000
+SUMMARY:Русский язык (Лекция)
+LOCATION:К-308
+DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
+ Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:aa756f6e4fb8cf8da70c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T122000
+DTEND;TZID=Europe/Moscow:20261214T135500
+SUMMARY:История России (Лекция)
+LOCATION:К-308
+DESCRIPTION:3 пара · Варавина А.В. · группы: О-Дп-
+ 11-261\, О-Тэис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:a83c795ae113db23fd32@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T083000
+DTEND;TZID=Europe/Moscow:20261215T100500
+SUMMARY:Математика (Лекция)
+LOCATION:К-308
+DESCRIPTION:1 пара · Тишук О.Ю. · группы: О-Одл-9-26
+ 1\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:48857f5fe1e803b98379@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T101500
+DTEND;TZID=Europe/Moscow:20261215T115000
+SUMMARY:Математика (Лекция)
+LOCATION:К-308
+DESCRIPTION:2 пара · Тишук О.Ю. · группы: О-Одл-9-26
+ 1\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:3cff015ff8c6e24e155b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T083000
+DTEND;TZID=Europe/Moscow:20261216T100500
+SUMMARY:Русский язык (Лекция)
+LOCATION:К-308
+DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
+ Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:099b5e72c21fc13a03be@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T122000
+DTEND;TZID=Europe/Moscow:20261216T135500
+SUMMARY:Литература (Лекция)
+LOCATION:К-308
+DESCRIPTION:3 пара · Красникова А.Р. · группы: О-
+ Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:75112536ff5d87b15060@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T083000
+DTEND;TZID=Europe/Moscow:20261217T100500
+SUMMARY:Русский язык (Лекция)
+LOCATION:К-308
+DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
+ Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:f4de0268dc57d11977ee@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T101500
+DTEND;TZID=Europe/Moscow:20261217T115000
+SUMMARY:Математика (Лекция)
+LOCATION:К-308
+DESCRIPTION:2 пара · Тишук О.Ю. · группы: О-Одл-9-26
+ 1\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:889d6e7cf9795739a8a7@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T083000
+DTEND;TZID=Europe/Moscow:20261218T100500
+SUMMARY:Русский язык (Лекция)
+LOCATION:К-308
+DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
+ Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:dce4ab012a2b897c654b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T101500
+DTEND;TZID=Europe/Moscow:20261218T115000
+SUMMARY:Психология общения (Практика)
+LOCATION:К-308
+DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
+ Исп-9-251
+END:VEVENT
+BEGIN:VEVENT
+UID:7e06393d12201f36dce8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T083000
+DTEND;TZID=Europe/Moscow:20261221T100500
+SUMMARY:Русский язык (Лекция)
+LOCATION:К-308
+DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
+ Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:72ecfdbc7791bda2add6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T101500
+DTEND;TZID=Europe/Moscow:20261221T115000
+SUMMARY:Литература (Лекция)
+LOCATION:К-308
+DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
+ Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:acb97881efa71d5a9bb1@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T083000
+DTEND;TZID=Europe/Moscow:20261222T100500
+SUMMARY:Математика (Лекция)
+LOCATION:К-308
+DESCRIPTION:1 пара · Тишук О.Ю. · группы: О-Одл-9-26
+ 1\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:f6ac9f38af045dab8654@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T083000
+DTEND;TZID=Europe/Moscow:20261223T100500
+SUMMARY:Математика (Лекция)
+LOCATION:К-308
+DESCRIPTION:1 пара · Тишук О.Ю. · группы: О-Одл-9-26
+ 1\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:95c9aaf662d36228f7ee@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T101500
+DTEND;TZID=Europe/Moscow:20261223T115000
+SUMMARY:Литература (Лекция)
+LOCATION:К-308
+DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
+ Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:d868d010195760166784@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T101500
+DTEND;TZID=Europe/Moscow:20261224T115000
+SUMMARY:Русский язык (Лекция)
+LOCATION:К-308
+DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
+ Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 END:VCALENDAR

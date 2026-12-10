@@ -17,17 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c1f0f02d33ed87f3f511@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261123T083000
-DTEND;TZID=Europe/Moscow:20261123T100500
-SUMMARY:УП.04 Учебная практика "Сопровождение
-  и обслуживание программного обеспечени
- я компьютерных систем"
-LOCATION:
-DESCRIPTION:1 пара ·  · группы: О-Исп-11-251
-END:VEVENT
-BEGIN:VEVENT
 UID:0e6738f94344aa7d7b14@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261130T083000
@@ -48,5 +37,59 @@ SUMMARY:УП.04 Учебная практика "Сопровождение
  я компьютерных систем"
 LOCATION:
 DESCRIPTION:1 пара ·  · группы: О-Исп-11-251
+END:VEVENT
+BEGIN:VEVENT
+UID:00f53e6ea4a8fb2e4ce9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T083000
+DTEND;TZID=Europe/Moscow:20261214T100500
+SUMMARY:УП.04 Учебная практика "Сопровождение
+  и обслуживание программного обеспечени
+ я компьютерных систем"
+LOCATION:
+DESCRIPTION:1 пара ·  · группы: О-Исп-11-251
+END:VEVENT
+BEGIN:VEVENT
+UID:3a2ccd08cf6b98d2f49d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T122000
+DTEND;TZID=Europe/Moscow:20261221T135500
+SUMMARY:экз.Обеспечение качества функционир
+ ования компьютерных систем
+LOCATION:К-501
+DESCRIPTION:3 пара · Орлова А.Ю. · группы: О-Исп-11
+ -251
+END:VEVENT
+BEGIN:VEVENT
+UID:78be9c2943e279d8b500@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T101500
+DTEND;TZID=Europe/Moscow:20261222T115000
+SUMMARY:зач.Физическая культура
+LOCATION:СЗ
+DESCRIPTION:2 пара · Петров О.П. · группы: О-Исп-11
+ -251
+END:VEVENT
+BEGIN:VEVENT
+UID:4d3bc7284328f114c007@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T083000
+DTEND;TZID=Europe/Moscow:20261223T100500
+SUMMARY:экз.Внедрение и поддержка компьютер
+ ных систем
+LOCATION:К-502
+DESCRIPTION:1 пара · Следский А.А. · группы: О-Ис
+ п-11-251
+END:VEVENT
+BEGIN:VEVENT
+UID:0062ec2f9dfed75e2abb@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T083000
+DTEND;TZID=Europe/Moscow:20261225T100500
+SUMMARY:экз."Экзамен по модулю ""Разработка\, 
+ администрирование и защита баз данных"""
+LOCATION:К-501
+DESCRIPTION:1 пара · Архипов В.В.\, Следский А.А. 
+ · группы: О-Исп-11-251
 END:VEVENT
 END:VCALENDAR

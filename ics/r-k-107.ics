@@ -17,90 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:543e0a08d5566e59ecab@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261124T155000
-DTEND;TZID=Europe/Moscow:20261124T172500
-SUMMARY:Инновационный менеджмент (Лекция)
-LOCATION:К-107
-DESCRIPTION:5 пара · Гончаров В.Н. · группы: О-МК
- И-261
-END:VEVENT
-BEGIN:VEVENT
-UID:3e2aa61eaa33703a6a96@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261125T083000
-DTEND;TZID=Europe/Moscow:20261125T100500
-SUMMARY:Бухгалтерский учет и анализ (Лекция)
-LOCATION:К-107
-DESCRIPTION:1 пара · Шведова Н.Н. · группы: ОЗ-Эп
- о-241
-END:VEVENT
-BEGIN:VEVENT
-UID:7de29b316d45d0983f3c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261125T101500
-DTEND;TZID=Europe/Moscow:20261125T115000
-SUMMARY:Архивное дело (Практика)
-LOCATION:К-107
-DESCRIPTION:2 пара · Аверченко С.В. · группы: О-Д
- п-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:c27d6a85149137c64ff1@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261125T122000
-DTEND;TZID=Europe/Moscow:20261125T135500
-SUMMARY:Организация документооборота и доку
- ментирование управленческой деятельнос
- ти (Практика)
-LOCATION:К-107
-DESCRIPTION:3 пара · Аверченко С.В. · группы: О-Д
- п-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:cf4eb7677ffbfdf14daf@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261125T140500
-DTEND;TZID=Europe/Moscow:20261125T154000
-SUMMARY:Делопроизводство (Практика)
-LOCATION:К-107
-DESCRIPTION:4 пара · Ионов М.Ч. / Шведова Н.Н. · гр
- уппы: О-Эбу-251
-END:VEVENT
-BEGIN:VEVENT
-UID:dc255107f0c3f22ab04a@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261127T083000
-DTEND;TZID=Europe/Moscow:20261127T100500
-SUMMARY:Менеджмент (Лекция)
-LOCATION:К-107
-DESCRIPTION:1 пара · Ионова А.Ч. · группы: О-Эбу-25
- 1\, ОЗ-Эбу-252\, ОЗ-Эпо-251\, ОЗ-Эпо-252\, ОЗ-Эфк-252
-END:VEVENT
-BEGIN:VEVENT
-UID:fdeb81817f1fec35907a@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261127T101500
-DTEND;TZID=Europe/Moscow:20261127T115000
-SUMMARY:Теория экономического анализа (Прак
- тика)
-LOCATION:К-107
-DESCRIPTION:2 пара · Шведова Н.Н. · группы: О-Эбу-
- 251
-END:VEVENT
-BEGIN:VEVENT
-UID:a37895e5db9d42572eef@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261127T140500
-DTEND;TZID=Europe/Moscow:20261127T154000
-SUMMARY:История предпринимательства (Лекция
- )
-LOCATION:К-107
-DESCRIPTION:4 пара · Семенова Н.В. · группы: ОЗ-М-
- 261
-END:VEVENT
-BEGIN:VEVENT
 UID:c23a70d7613a866f810b@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261130T083000
@@ -299,5 +215,59 @@ SUMMARY:Учет ВЭД (Практика)
 LOCATION:К-107
 DESCRIPTION:4 пара · Зайченко И.А. · группы: ОЗ-Э
  бу-231\, ОЗ-Эбу-242
+END:VEVENT
+BEGIN:VEVENT
+UID:6171b909e530c19a27fa@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T083000
+DTEND;TZID=Europe/Moscow:20261214T100500
+SUMMARY:Организация документооборота и доку
+ ментирование управленческой деятельнос
+ ти (Лекция)
+LOCATION:К-107
+DESCRIPTION:1 пара · Аверченко С.В. · группы: О-Д
+ п-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:c429234913221912849d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T140500
+DTEND;TZID=Europe/Moscow:20261214T154000
+SUMMARY:Архивное дело (Практика)
+LOCATION:К-107
+DESCRIPTION:4 пара · Аверченко С.В. · группы: О-Д
+ п-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:aff9c21f0909850ee79f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T083000
+DTEND;TZID=Europe/Moscow:20261221T100500
+SUMMARY:экз.Основы делопроизводства
+LOCATION:К-107
+DESCRIPTION:1 пара · Аверченко С.В. · группы: О-Д
+ п-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:b8877cf2cacadfd023ca@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T101500
+DTEND;TZID=Europe/Moscow:20261222T115000
+SUMMARY:зчО.История России
+LOCATION:К-107
+DESCRIPTION:2 пара · Варавина А.В. · группы: О-Дп-
+ 11-261\, О-Тэис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:c4de4cfda8f2ca813d89@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T122000
+DTEND;TZID=Europe/Moscow:20261222T135500
+SUMMARY:Организация документооборота и доку
+ ментирование управленческой деятельнос
+ ти (Практика)
+LOCATION:К-107
+DESCRIPTION:3 пара · Аверченко С.В. · группы: О-Д
+ п-11-261
 END:VEVENT
 END:VCALENDAR
