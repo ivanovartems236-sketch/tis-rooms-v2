@@ -25,18 +25,7 @@ SUMMARY:Системы искусственного интеллекта (
  Практика)
 LOCATION:К-408
 DESCRIPTION:2 пара · Черепов П.В. · группы: О-Икс
- М-231\, О-ИстТ-231\, О-Рт-231\, ОЗ-Рт-231
-END:VEVENT
-BEGIN:VEVENT
-UID:dba858aee0548f23008e@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261201T083000
-DTEND;TZID=Europe/Moscow:20261201T100500
-SUMMARY:Основы конструирования и технологии
-  производства радиоэлектронных средств 
- (Практика)
-LOCATION:К-408
-DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: ОЗ-Рт-231
+ М-231\, О-ИстТ-231\, О-Рт-231
 END:VEVENT
 BEGIN:VEVENT
 UID:4fe3184922990d9d9d24@tis-rooms
@@ -300,6 +289,28 @@ DESCRIPTION:4 пара · Черепов П.В. · группы: О-Ист
  Т-261
 END:VEVENT
 BEGIN:VEVENT
+UID:7d5c60251773284812f2@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T101500
+DTEND;TZID=Europe/Moscow:20261214T115000
+SUMMARY:Системы искусственного интеллекта (
+ Практика)
+LOCATION:К-408
+DESCRIPTION:2 пара · Черепов П.В. · группы: О-Икс
+ М-231\, О-ИстТ-231\, О-Рт-231
+END:VEVENT
+BEGIN:VEVENT
+UID:821a483c3de1ad3b5a6f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T122000
+DTEND;TZID=Europe/Moscow:20261214T135500
+SUMMARY:Технологии обработки информации (Пр
+ актика)
+LOCATION:К-408
+DESCRIPTION:3 пара · Черепов П.В. · группы: ОЗ-Ис
+ тТ-241
+END:VEVENT
+BEGIN:VEVENT
 UID:149a6a49b43aa1e0590d@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T101500
@@ -309,6 +320,38 @@ SUMMARY:Основы алгоритмизации и программиро
 LOCATION:К-408
 DESCRIPTION:2 пара · Литвин Д.Б. · группы: О-Исп-9-
  251\, О-Тэис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:3be36df9b9cba03faeb2@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T122000
+DTEND;TZID=Europe/Moscow:20261215T135500
+SUMMARY:Программирование (Лаб.)
+LOCATION:К-408
+DESCRIPTION:3 пара · Литвин Д.Б. · группы: О-ИстТ-
+ 241
+END:VEVENT
+BEGIN:VEVENT
+UID:e0a59d29c3e5ee736d29@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T140500
+DTEND;TZID=Europe/Moscow:20261215T154000
+SUMMARY:Компьютерная геометрия и графика (Ла
+ б.)
+LOCATION:К-408
+DESCRIPTION:4 пара · Литвин Д.Б. · группы: О-ИстТ-
+ 241
+END:VEVENT
+BEGIN:VEVENT
+UID:024ef9d37ccba5c0ac46@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T155000
+DTEND;TZID=Europe/Moscow:20261215T172500
+SUMMARY:Системы компьютерного моделировани
+ я (Практика)
+LOCATION:К-408
+DESCRIPTION:5 пара · Литвин Д.Б. · группы: О-ИксМ-
+ 251\, О-ИстТ-251\, О-Рт-251
 END:VEVENT
 BEGIN:VEVENT
 UID:1112d2556d5bd4ef2201@tis-rooms
@@ -322,6 +365,46 @@ DESCRIPTION:1 пара · Анкудинов К.А. · группы: О-Т
  эис-11-261
 END:VEVENT
 BEGIN:VEVENT
+UID:3cd7104b3ff2fc9e9f97@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T101500
+DTEND;TZID=Europe/Moscow:20261216T115000
+SUMMARY:Моделирование систем (Лаб.)
+LOCATION:К-408
+DESCRIPTION:2 пара · Саиег Т.Х. · группы: О-ИстТ-24
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:bd2c083d679907f17321@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T122000
+DTEND;TZID=Europe/Moscow:20261216T135500
+SUMMARY:Основы конструирования и технологии
+  производства радиоэлектронных средств 
+ (Практика)
+LOCATION:К-408
+DESCRIPTION:3 пара · Дюдюн Д.Е. · группы: О-Рт-231
+END:VEVENT
+BEGIN:VEVENT
+UID:d61115277b5683ffd43b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T140500
+DTEND;TZID=Europe/Moscow:20261216T154000
+SUMMARY:Радиоматериалы и радиокомпоненты (Л
+ екция)
+LOCATION:К-408
+DESCRIPTION:4 пара · Дюдюн Д.Е. · группы: О-Рт-251
+END:VEVENT
+BEGIN:VEVENT
+UID:4df2e37eef0fef0b1626@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T083000
+DTEND;TZID=Europe/Moscow:20261217T100500
+SUMMARY:Цифровая обработка сигналов (Лаб.)
+LOCATION:К-408
+DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: О-Рт-241
+END:VEVENT
+BEGIN:VEVENT
 UID:786aff3be4ff63fa4344@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261217T101500
@@ -331,6 +414,26 @@ SUMMARY:Архитектура аппаратных средств и ос
 LOCATION:К-408
 DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-Т
  эис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:f6bb61c362f0f00bf781@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T083000
+DTEND;TZID=Europe/Moscow:20261218T100500
+SUMMARY:Цифровая обработка сигналов (Лаб.)
+LOCATION:К-408
+DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: О-ИксМ-24
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:033f400bc1d3485c5da4@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T101500
+DTEND;TZID=Europe/Moscow:20261218T115000
+SUMMARY:Радиоматериалы и радиокомпоненты (Л
+ аб.)
+LOCATION:К-408
+DESCRIPTION:2 пара · Дюдюн Д.Е. · группы: О-Рт-251
 END:VEVENT
 BEGIN:VEVENT
 UID:e4eaaf71bdb7f68f37bb@tis-rooms

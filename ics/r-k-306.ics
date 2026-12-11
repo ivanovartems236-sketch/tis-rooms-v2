@@ -112,6 +112,17 @@ DESCRIPTION:2 пара · Хачатурян Р.Е. · группы: О-Т
  эис-11-261
 END:VEVENT
 BEGIN:VEVENT
+UID:0d1275ce2b55b987cc8b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T173500
+DTEND;TZID=Europe/Moscow:20261215T191000
+SUMMARY:Профессиональная коммуникация на ин
+ остранном языке (Практика)
+LOCATION:К-306
+DESCRIPTION:6 пара · Кудашина В.Л. · группы: О-МС
+ Т-261\, О-МСЭ-261
+END:VEVENT
+BEGIN:VEVENT
 UID:5f8967bbdec351cfbfb9@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261216T122000

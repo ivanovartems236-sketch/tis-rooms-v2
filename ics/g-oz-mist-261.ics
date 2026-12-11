@@ -123,4 +123,59 @@ LOCATION:В-103
 DESCRIPTION:5 пара · Левшенков В.Н. · группы: ОЗ-
  МИСТ-261
 END:VEVENT
+BEGIN:VEVENT
+UID:9e4bcc30887a3aa2b0bc@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T140500
+DTEND;TZID=Europe/Moscow:20261214T154000
+SUMMARY:Методология научных исследований (Л
+ екция)
+LOCATION:К-204
+DESCRIPTION:4 пара · Фурсов В.А. · группы: ОЗ-МИС
+ Т-261
+END:VEVENT
+BEGIN:VEVENT
+UID:b964cd3a6aab60311212@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T155000
+DTEND;TZID=Europe/Moscow:20261214T172500
+SUMMARY:Модели и методы проектирования инфо
+ рмационных систем (Лекция)
+LOCATION:В-202
+DESCRIPTION:5 пара · Черепов П.В. · группы: ОЗ-МИ
+ СТ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:d7481d5285bdfeafcfa8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T173500
+DTEND;TZID=Europe/Moscow:20261214T191000
+SUMMARY:Математические модели информационн
+ ых процессов (Практика)
+LOCATION:К-401
+DESCRIPTION:6 пара · Янковец Ю.Г. / Саиег Т.Х. · гр
+ уппы: ОЗ-МИСТ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:24960fec85471dfb15fb@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T192000
+DTEND;TZID=Europe/Moscow:20261214T205500
+SUMMARY:Методология научных исследований (П
+ рактика)
+LOCATION:К-201
+DESCRIPTION:7 пара · Фурсов В.А. · группы: ОЗ-МИС
+ Т-261
+END:VEVENT
+BEGIN:VEVENT
+UID:93b2a7feaeb7ed9220b4@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T155000
+DTEND;TZID=Europe/Moscow:20261215T172500
+SUMMARY:Современные проблемы науки и произв
+ одства (информационные системы) (Лекция)
+LOCATION:К-401
+DESCRIPTION:5 пара · Черепов П.В. · группы: ОЗ-МИ
+ СТ-261
+END:VEVENT
 END:VCALENDAR

@@ -277,4 +277,109 @@ LOCATION:К-107
 DESCRIPTION:2 пара · Шведова Н.Н. · группы: О-Эбу-
  251
 END:VEVENT
+BEGIN:VEVENT
+UID:c8159142f7b48ab2e377@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T101500
+DTEND;TZID=Europe/Moscow:20261214T115000
+SUMMARY:Статистика: теория статистики (Лекци
+ я)
+LOCATION:К-217
+DESCRIPTION:2 пара · Зайченко И.А. · группы: О-Эб
+ у-251
+END:VEVENT
+BEGIN:VEVENT
+UID:44be34fdab68d42b59e3@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T122000
+DTEND;TZID=Europe/Moscow:20261214T135500
+SUMMARY:Самоменеджмент (Практика)
+LOCATION:К-217
+DESCRIPTION:3 пара · Зайченко И.А. · группы: О-Эб
+ у-251
+END:VEVENT
+BEGIN:VEVENT
+UID:6809c281fc56aab6cfd2@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T122000
+DTEND;TZID=Europe/Moscow:20261215T135500
+SUMMARY:Маркетинг (Практика)
+LOCATION:К-205
+DESCRIPTION:3 пара · Семенова Л.В. · группы: О-Эб
+ у-251
+END:VEVENT
+BEGIN:VEVENT
+UID:1c8e6ba3c5271d5c9d8c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T140500
+DTEND;TZID=Europe/Moscow:20261215T154000
+SUMMARY:Общая физическая подготовка (Практи
+ ка)
+LOCATION:СЗ
+DESCRIPTION:4 пара · Петров О.П. · группы: О-Эбу-25
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:87448ea13951114bf712@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T101500
+DTEND;TZID=Europe/Moscow:20261216T115000
+SUMMARY:Теория экономического анализа (Прак
+ тика)
+LOCATION:К-210
+DESCRIPTION:2 пара · Шведова Н.Н. · группы: О-Эбу-
+ 251
+END:VEVENT
+BEGIN:VEVENT
+UID:0eab8682239bdb32bf37@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T122000
+DTEND;TZID=Europe/Moscow:20261216T135500
+SUMMARY:Делопроизводство (Практика)
+LOCATION:К-210
+DESCRIPTION:3 пара · Шведова Н.Н. · группы: О-Эбу-
+ 251
+END:VEVENT
+BEGIN:VEVENT
+UID:15b2c9bf7d9edce519a9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T083000
+DTEND;TZID=Europe/Moscow:20261217T100500
+SUMMARY:Менеджмент (Практика)
+LOCATION:К-210
+DESCRIPTION:1 пара · Ионова А.Ч. · группы: О-Эбу-25
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:a899b6715166e06e7532@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T101500
+DTEND;TZID=Europe/Moscow:20261217T115000
+SUMMARY:Философия (Лекция)
+LOCATION:К-504
+DESCRIPTION:2 пара · Герман Р.Э. · группы: О-Эбу-25
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:5fb82d01d10f96e0f597@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T122000
+DTEND;TZID=Europe/Moscow:20261218T135500
+SUMMARY:Статистика: социально-экономическая
+  статистика (Лекция)
+LOCATION:К-210
+DESCRIPTION:3 пара · Зайченко И.А. · группы: О-Эб
+ у-251
+END:VEVENT
+BEGIN:VEVENT
+UID:625ba322c638f3d2cb69@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T140500
+DTEND;TZID=Europe/Moscow:20261218T154000
+SUMMARY:Статистика: теория статистики (Практ
+ ика)
+LOCATION:К-210
+DESCRIPTION:4 пара · Зайченко И.А. · группы: О-Эб
+ у-251
+END:VEVENT
 END:VCALENDAR

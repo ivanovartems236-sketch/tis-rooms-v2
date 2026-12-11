@@ -216,6 +216,19 @@ DESCRIPTION:4 пара · Петров О.П. · группы: О-Одл-9-
  261\, О-Тэис-11-261\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 BEGIN:VEVENT
+UID:46af995b08b9e478651a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T101500
+DTEND;TZID=Europe/Moscow:20261215T115000
+SUMMARY:Физическая культура и спорт (Практик
+ а)
+LOCATION:СЗ
+DESCRIPTION:2 пара · Петров О.П. · группы: О-ИксМ-
+ 241\, О-ИстТ-241\, О-Ки-241\, О-Рт-241\, О-Сж-241\, О-Сп-
+ 241\, О-Ст-241\, ОЗ-ИксМ-241\, ОЗ-ИстТ-241\, ОЗ-Ки-241\
+ , ОЗ-М-242\, ОЗ-Эбу-242\, ОЗ-Эпо-241\, ОЗ-Эпо-242
+END:VEVENT
+BEGIN:VEVENT
 UID:14c27def968839c899a8@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T122000
@@ -224,6 +237,19 @@ SUMMARY:Физическая культура (Практика)
 LOCATION:СЗ
 DESCRIPTION:3 пара · Петров О.П. · группы: О-Одл-9-
  261\, О-Тэис-11-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:e1ffa3f119665b8b4494@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T140500
+DTEND;TZID=Europe/Moscow:20261215T154000
+SUMMARY:Общая физическая подготовка (Практи
+ ка)
+LOCATION:СЗ
+DESCRIPTION:4 пара · Петров О.П. · группы: О-ИксМ-
+ 251\, О-ИстТ-251\, О-Ки-251\, О-Рт-251\, О-Эбу-251\, ОЗ-
+ ИстТ-251\, ОЗ-М-251\, ОЗ-М-252\, ОЗ-Эбу-252\, ОЗ-Эпо-2
+ 51\, ОЗ-Эпо-252\, ОЗ-Эфк-252
 END:VEVENT
 BEGIN:VEVENT
 UID:cc3b9823cc911ae2310f@tis-rooms
@@ -246,6 +272,19 @@ DESCRIPTION:4 пара · Петров О.П. · группы: О-Тэис-
  11-261
 END:VEVENT
 BEGIN:VEVENT
+UID:7faf0cb5010492a0cdbd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T101500
+DTEND;TZID=Europe/Moscow:20261218T115000
+SUMMARY:Общая физическая подготовка (Практи
+ ка)
+LOCATION:СЗ
+DESCRIPTION:2 пара · Петров О.П. · группы: О-ИксМ-
+ 261\, О-ИстТ-261\, О-Ки-261\, О-Рт-261\, О-Ст-261\, О-Тб-
+ 261\, О-Тм-261\, ОЗ-ИстТ-261\, ОЗ-Ки-261\, ОЗ-М-261\, ОЗ
+ -М-262
+END:VEVENT
+BEGIN:VEVENT
 UID:896d541c93d768c95a06@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261218T122000
@@ -264,7 +303,7 @@ DTEND;TZID=Europe/Moscow:20261222T100500
 SUMMARY:Физическая культура (Практика)
 LOCATION:СЗ
 DESCRIPTION:1 пара · Петров О.П. · группы: О-Исп-11
- -241\, О-Исп-9-231\, ОЗ-Исп-11-231
+ -241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
 END:VEVENT
 BEGIN:VEVENT
 UID:0a157d8c52741f5fdd5a@tis-rooms
@@ -275,7 +314,7 @@ SUMMARY:зач.Физическая культура
 LOCATION:СЗ
 DESCRIPTION:2 пара · Петров О.П. · группы: О-Исп-11
  -241\, О-Исп-11-251\, О-Исп-9-231\, О-Исп-9-241\, О-Исп-9-
- 251\, ОЗ-Исп-11-231
+ 251\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
 END:VEVENT
 BEGIN:VEVENT
 UID:bd147d88af9730273af2@tis-rooms

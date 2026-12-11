@@ -25,7 +25,7 @@ SUMMARY:Системы искусственного интеллекта (
  Лекция)
 LOCATION:В-201
 DESCRIPTION:1 пара · Черепов П.В. · группы: О-Икс
- М-231\, О-ИстТ-231\, О-Рт-231\, ОЗ-Рт-231
+ М-231\, О-ИстТ-231\, О-Рт-231
 END:VEVENT
 BEGIN:VEVENT
 UID:b5a422136d070c49f43b@tis-rooms
@@ -286,6 +286,60 @@ DESCRIPTION:4 пара · Саиег Т.Х. · группы: ОЗ-ИстТ-
  241
 END:VEVENT
 BEGIN:VEVENT
+UID:fbadb2d7e032c73167cd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T083000
+DTEND;TZID=Europe/Moscow:20261214T100500
+SUMMARY:Системы искусственного интеллекта (
+ Лекция)
+LOCATION:В-201
+DESCRIPTION:1 пара · Черепов П.В. · группы: О-Икс
+ М-231\, О-ИстТ-231\, О-Рт-231
+END:VEVENT
+BEGIN:VEVENT
+UID:95ad5b54e73fa6e41589@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T122000
+DTEND;TZID=Europe/Moscow:20261215T135500
+SUMMARY:Методы и средства проектирования ин
+ формационных систем и технологий (Лекци
+ я)
+LOCATION:В-201
+DESCRIPTION:3 пара · Орлова А.Ю. · группы: О-ИстТ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:81cb0461924b5e6f007c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T155000
+DTEND;TZID=Europe/Moscow:20261215T172500
+SUMMARY:Периферийное оборудование вычислит
+ ельных систем (Лаб.)
+LOCATION:В-201
+DESCRIPTION:5 пара · Следский А.А. · группы: О-Ис
+ тТ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:9684514223237f525933@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T173500
+DTEND;TZID=Europe/Moscow:20261215T191000
+SUMMARY:Геоинформационные системы (Лаб.)
+LOCATION:В-201
+DESCRIPTION:6 пара · Литвин Д.Б. · группы: О-ИстТ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:5d5fdac9f53b51fa05ee@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T192000
+DTEND;TZID=Europe/Moscow:20261215T205500
+SUMMARY:Геоинформационные системы (Лаб.)
+LOCATION:В-201
+DESCRIPTION:7 пара · Литвин Д.Б. · группы: О-ИстТ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
 UID:1f47c3b62a7a4e4f6448@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261216T101500
@@ -308,6 +362,27 @@ DESCRIPTION:4 пара · Архипов В.В. · группы: О-Исп-
  9-251
 END:VEVENT
 BEGIN:VEVENT
+UID:2a2618e714b5673442c8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T155000
+DTEND;TZID=Europe/Moscow:20261216T172500
+SUMMARY:Математические модели информационн
+ ых процессов (Практика)
+LOCATION:В-201
+DESCRIPTION:5 пара · Янковец Ю.Г. / Саиег Т.Х. · гр
+ уппы: О-МИСТ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:e4238387760260762724@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T101500
+DTEND;TZID=Europe/Moscow:20261217T115000
+SUMMARY:ПП САПР (Лаб.)
+LOCATION:В-201
+DESCRIPTION:2 пара · Шепеть И.П. · группы: О-ИстТ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
 UID:2cbfaf4faaf6d4ee984d@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261217T122000
@@ -316,5 +391,27 @@ SUMMARY:Базы данных (Лекция)
 LOCATION:В-201
 DESCRIPTION:3 пара · Архипов В.В. · группы: О-Тэи
  с-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:953e9fa3ad952432856d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T083000
+DTEND;TZID=Europe/Moscow:20261218T100500
+SUMMARY:Информационная безопасность и защит
+ а информации (Лекция)
+LOCATION:В-201
+DESCRIPTION:1 пара · Черепов П.В. · группы: О-Ист
+ Т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:73af3bfdf689f9641e48@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T101500
+DTEND;TZID=Europe/Moscow:20261218T115000
+SUMMARY:Информационная безопасность и защит
+ а информации (Практика)
+LOCATION:В-201
+DESCRIPTION:2 пара · Черепов П.В. · группы: О-Ист
+ Т-231
 END:VEVENT
 END:VCALENDAR

@@ -98,4 +98,45 @@ SUMMARY:Производственный менеджмент (Практи
 LOCATION:К-217
 DESCRIPTION:4 пара · Ионова А.Ч. · группы: ОЗ-М-242
 END:VEVENT
+BEGIN:VEVENT
+UID:9522c1875d61eadb6931@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T101500
+DTEND;TZID=Europe/Moscow:20261214T115000
+SUMMARY:Психология командной работы и лидер
+ ства (Практика)
+LOCATION:К-504
+DESCRIPTION:2 пара · Кудашина В.Л. · группы: ОЗ-М-
+ 242
+END:VEVENT
+BEGIN:VEVENT
+UID:dbae481198fd9d712174@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T083000
+DTEND;TZID=Europe/Moscow:20261215T100500
+SUMMARY:Правовое обеспечение профессиональ
+ ной деятельности (Лекция)
+LOCATION:К-121
+DESCRIPTION:1 пара · Герман Р.Э. · группы: ОЗ-М-242
+END:VEVENT
+BEGIN:VEVENT
+UID:526967d74bb1b0a8256d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T101500
+DTEND;TZID=Europe/Moscow:20261215T115000
+SUMMARY:Физическая культура и спорт (Практик
+ а)
+LOCATION:СЗ
+DESCRIPTION:2 пара · Петров О.П. · группы: ОЗ-М-242
+END:VEVENT
+BEGIN:VEVENT
+UID:4e770c442e5c75c692d3@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T101500
+DTEND;TZID=Europe/Moscow:20261218T115000
+SUMMARY:Стратегический менеджмент (Лекция)
+LOCATION:К-107
+DESCRIPTION:2 пара · Шведова Н.Н. · группы: ОЗ-М-24
+ 2
+END:VEVENT
 END:VCALENDAR

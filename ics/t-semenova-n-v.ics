@@ -90,13 +90,35 @@ DESCRIPTION:7 пара · Семенова Н.В. · группы: О-МЭ-
  261
 END:VEVENT
 BEGIN:VEVENT
-UID:da30f6bff61aeb898ccd@tis-rooms
+UID:1fe32f23ec3bae977cbd@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T155000
-DTEND;TZID=Europe/Moscow:20261211T172500
-SUMMARY:Логистика (Практика)
-LOCATION:К-210
-DESCRIPTION:5 пара · Семенова Н.В. · группы: ОЗ-М-
- 231\, ОЗ-Эпо-231
+DTSTART;TZID=Europe/Moscow:20261216T155000
+DTEND;TZID=Europe/Moscow:20261216T172500
+SUMMARY:Микроэкономика (продвинутый уровень
+ ) (Практика)
+LOCATION:К-217
+DESCRIPTION:5 пара · Семенова Н.В. · группы: О-МЭ-
+ 261
+END:VEVENT
+BEGIN:VEVENT
+UID:04332bcfbc703f122b6a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T192000
+DTEND;TZID=Europe/Moscow:20261216T205500
+SUMMARY:Микроэкономика (продвинутый уровень
+ ) (Лекция)
+LOCATION:К-217
+DESCRIPTION:7 пара · Семенова Н.В. · группы: О-МЭ-
+ 261
+END:VEVENT
+BEGIN:VEVENT
+UID:8702c382253fa1f7617e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T122000
+DTEND;TZID=Europe/Moscow:20261218T135500
+SUMMARY:Экономика предприятия (Практика)
+LOCATION:К-107
+DESCRIPTION:3 пара · Семенова Н.В. · группы: ОЗ-Э
+ по-241
 END:VEVENT
 END:VCALENDAR

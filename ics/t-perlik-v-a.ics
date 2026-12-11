@@ -60,4 +60,15 @@ LOCATION:К-408
 DESCRIPTION:2 пара · Перлик В.А. / Сагдеев К.М. · г
  руппы: О-Рт-231
 END:VEVENT
+BEGIN:VEVENT
+UID:51428f052611bda67041@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T101500
+DTEND;TZID=Europe/Moscow:20261217T115000
+SUMMARY:Радиотехнические цепи и сигналы (Пра
+ ктика)
+LOCATION:К-217
+DESCRIPTION:2 пара · Перлик В.А. / Сагдеев К.М. · г
+ руппы: О-Рт-241
+END:VEVENT
 END:VCALENDAR

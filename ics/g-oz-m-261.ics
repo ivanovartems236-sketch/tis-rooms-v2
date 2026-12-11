@@ -208,4 +208,74 @@ SUMMARY:Общая физическая подготовка (Практи
 LOCATION:СЗ
 DESCRIPTION:3 пара · Петров О.П. · группы: ОЗ-М-261
 END:VEVENT
+BEGIN:VEVENT
+UID:911b7060680e52a2d9ba@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T083000
+DTEND;TZID=Europe/Moscow:20261215T100500
+SUMMARY:Иностранный язык (Практика)
+LOCATION:К-301
+DESCRIPTION:1 пара · Кудашина В.Л. · группы: ОЗ-М-
+ 261
+END:VEVENT
+BEGIN:VEVENT
+UID:5b84e16c86e34d8561df@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T101500
+DTEND;TZID=Europe/Moscow:20261215T115000
+SUMMARY:Основы российской государственност
+ и (Лекция)
+LOCATION:К-121
+DESCRIPTION:2 пара · Герман Р.Э. · группы: ОЗ-М-261
+END:VEVENT
+BEGIN:VEVENT
+UID:900b86ab71eaf777ea93@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T101500
+DTEND;TZID=Europe/Moscow:20261216T115000
+SUMMARY:Высшая математика (Практика)
+LOCATION:К-121
+DESCRIPTION:2 пара · Хачатурян Р.Е. · группы: ОЗ-
+ М-261
+END:VEVENT
+BEGIN:VEVENT
+UID:7cbf7a69db87a5a36b42@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T083000
+DTEND;TZID=Europe/Moscow:20261217T100500
+SUMMARY:Основы российской государственност
+ и (Практика)
+LOCATION:К-121
+DESCRIPTION:1 пара · Герман Р.Э. · группы: ОЗ-М-261
+END:VEVENT
+BEGIN:VEVENT
+UID:1d7f19aa840aa2ad827f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T101500
+DTEND;TZID=Europe/Moscow:20261217T115000
+SUMMARY:История России (Практика)
+LOCATION:К-121
+DESCRIPTION:2 пара · Смирнова Н.Г. · группы: ОЗ-М-
+ 261
+END:VEVENT
+BEGIN:VEVENT
+UID:64a62c6e890d16fe29cd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T083000
+DTEND;TZID=Europe/Moscow:20261218T100500
+SUMMARY:Высшая математика (Лекция)
+LOCATION:К-121
+DESCRIPTION:1 пара · Хачатурян Р.Е. · группы: ОЗ-
+ М-261
+END:VEVENT
+BEGIN:VEVENT
+UID:7cc3c412a5d8a97a41f6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T101500
+DTEND;TZID=Europe/Moscow:20261218T115000
+SUMMARY:Общая физическая подготовка (Практи
+ ка)
+LOCATION:СЗ
+DESCRIPTION:2 пара · Петров О.П. · группы: ОЗ-М-261
+END:VEVENT
 END:VCALENDAR

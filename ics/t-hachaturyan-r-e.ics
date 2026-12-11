@@ -140,6 +140,18 @@ DESCRIPTION:1 пара · Хачатурян Р.Е. · группы: О-И
  сп-9-251
 END:VEVENT
 BEGIN:VEVENT
+UID:0a9609c3322b79a18299@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T101500
+DTEND;TZID=Europe/Moscow:20261216T115000
+SUMMARY:Высшая математика (Практика)
+LOCATION:К-121
+DESCRIPTION:2 пара · Хачатурян Р.Е. · группы: О-И
+ ксМ-261\, О-ИстТ-261\, О-Ки-261\, О-Рт-261\, О-Ст-261\, 
+ О-Тб-261\, О-Тм-261\, ОЗ-ИстТ-261\, ОЗ-Ки-261\, ОЗ-М-26
+ 1\, ОЗ-М-262
+END:VEVENT
+BEGIN:VEVENT
 UID:24545caf1291a407e53a@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261216T122000
@@ -148,6 +160,18 @@ SUMMARY:Элементы высшей математики (Лекция)
 LOCATION:К-306
 DESCRIPTION:3 пара · Хачатурян Р.Е. · группы: О-И
  сп-9-251
+END:VEVENT
+BEGIN:VEVENT
+UID:2022eaae5d401e7fd866@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T083000
+DTEND;TZID=Europe/Moscow:20261218T100500
+SUMMARY:Высшая математика (Лекция)
+LOCATION:К-121
+DESCRIPTION:1 пара · Хачатурян Р.Е. · группы: О-И
+ ксМ-261\, О-ИстТ-261\, О-Ки-261\, О-Рт-261\, О-Ст-261\, 
+ О-Тб-261\, О-Тм-261\, ОЗ-ИстТ-261\, ОЗ-Ки-261\, ОЗ-М-26
+ 1\, ОЗ-М-262
 END:VEVENT
 BEGIN:VEVENT
 UID:9e4613c51a77214a1ca5@tis-rooms

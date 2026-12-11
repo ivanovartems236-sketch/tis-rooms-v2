@@ -468,6 +468,50 @@ DESCRIPTION:7 пара · Черепов П.В. · группы: О-МИС
  Т-261
 END:VEVENT
 BEGIN:VEVENT
+UID:5d67030c76ed031e7f7b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T083000
+DTEND;TZID=Europe/Moscow:20261214T100500
+SUMMARY:Технологии обработки информации (Ла
+ б.)
+LOCATION:В-202
+DESCRIPTION:1 пара · Янковец Ю.Г. / Черепов П.В. · 
+ группы: О-ИстТ-251
+END:VEVENT
+BEGIN:VEVENT
+UID:28e433821315b748c250@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T155000
+DTEND;TZID=Europe/Moscow:20261214T172500
+SUMMARY:Модели и методы проектирования инфо
+ рмационных систем (Лекция)
+LOCATION:В-202
+DESCRIPTION:5 пара · Черепов П.В. · группы: О-МИС
+ Т-261\, ОЗ-МИСТ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:fb0e1346674563c6b61c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T173500
+DTEND;TZID=Europe/Moscow:20261214T191000
+SUMMARY:Теория решения изобретательских зад
+ ач (Практика)
+LOCATION:В-202
+DESCRIPTION:6 пара · Шепеть И.П. · группы: О-МИСТ-
+ 261
+END:VEVENT
+BEGIN:VEVENT
+UID:778f00d99b2f943e5033@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T192000
+DTEND;TZID=Europe/Moscow:20261214T205500
+SUMMARY:Модели и методы проектирования инфо
+ рмационных систем (Лаб.)
+LOCATION:В-202
+DESCRIPTION:7 пара · Черепов П.В. · группы: О-МИС
+ Т-261
+END:VEVENT
+BEGIN:VEVENT
 UID:7ad246434849ee0501a9@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T122000
@@ -489,6 +533,28 @@ DESCRIPTION:4 пара · Архипов В.В. · группы: О-Тэи
  с-11-261
 END:VEVENT
 BEGIN:VEVENT
+UID:c1cebddd77442716cd47@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T173500
+DTEND;TZID=Europe/Moscow:20261215T191000
+SUMMARY:Цифровые технологии в профессиональ
+ ной деятельности (Лаб.)
+LOCATION:В-202
+DESCRIPTION:6 пара · Черепов П.В. · группы: О-МЭ-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:02df8131f7c38638d671@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T192000
+DTEND;TZID=Europe/Moscow:20261215T205500
+SUMMARY:Компьютерные технологии в науке (Лаб
+ .)
+LOCATION:В-202
+DESCRIPTION:7 пара · Черепов П.В. · группы: О-МЭ-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
 UID:234ea51cfd845c5f5677@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261216T122000
@@ -497,6 +563,73 @@ SUMMARY:Базы данных (Практика)
 LOCATION:В-202
 DESCRIPTION:3 пара · Архипов В.В. · группы: О-Тэи
  с-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:5460f3f8b26c9e5c766a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T173500
+DTEND;TZID=Europe/Moscow:20261216T191000
+SUMMARY:Математические модели информационн
+ ых процессов (Лаб.)
+LOCATION:В-202
+DESCRIPTION:6 пара · Янковец Ю.Г. / Саиег Т.Х. · гр
+ уппы: О-МИСТ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:bc6b2a27a7ca587d9d25@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T192000
+DTEND;TZID=Europe/Moscow:20261216T205500
+SUMMARY:Современные проблемы науки и произв
+ одства (информационные системы) (Лаб.)
+LOCATION:В-202
+DESCRIPTION:7 пара · Черепов П.В. · группы: О-МИС
+ Т-261
+END:VEVENT
+BEGIN:VEVENT
+UID:1d77d3c7884eb974abf4@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T101500
+DTEND;TZID=Europe/Moscow:20261217T115000
+SUMMARY:Конструирование одежды на индивидуа
+ льного потребителя (Лаб.)
+LOCATION:В-202
+DESCRIPTION:2 пара · Озерова Д.Б. · группы: О-Ки-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:26359fed9632bd0ac1b9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T122000
+DTEND;TZID=Europe/Moscow:20261217T135500
+SUMMARY:Конструирование одежды на индивидуа
+ льного потребителя (Лаб.)
+LOCATION:В-202
+DESCRIPTION:3 пара · Озерова Д.Б. · группы: О-Ки-23
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:7cab59dcbb6739d29bd4@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T155000
+DTEND;TZID=Europe/Moscow:20261217T172500
+SUMMARY:Методы исследования и моделирования
+  информационных процессов и технологий (
+ Практика)
+LOCATION:В-202
+DESCRIPTION:5 пара · Орлова А.Ю. · группы: ОЗ-МИС
+ Т-251
+END:VEVENT
+BEGIN:VEVENT
+UID:8ea5345f10f70eeb2185@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T173500
+DTEND;TZID=Europe/Moscow:20261217T191000
+SUMMARY:Модели и методы интеллектуального а
+ нализа данных (Лаб.)
+LOCATION:В-202
+DESCRIPTION:6 пара · Черепов П.В. · группы: ОЗ-МИ
+ СТ-251
 END:VEVENT
 BEGIN:VEVENT
 UID:9fdbd61a988001f92eb6@tis-rooms
@@ -539,7 +672,8 @@ SUMMARY:экз."Экзамен по модулю ""Разработка м
  пьютерных систем"""
 LOCATION:В-202
 DESCRIPTION:1 пара · Архипов В.В.\, Следский А.А. 
- · группы: О-Исп-11-241\, О-Исп-9-231\, ОЗ-Исп-11-231
+ · группы: О-Исп-11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\,
+  ОЗ-Исп-9-221
 END:VEVENT
 BEGIN:VEVENT
 UID:a359b91855110879ac6c@tis-rooms
@@ -589,7 +723,7 @@ DTEND;TZID=Europe/Moscow:20261223T135500
 SUMMARY:Веб - программирование (Лекция)
 LOCATION:В-202
 DESCRIPTION:3 пара · Архипов В.В. · группы: О-Исп-
- 11-241\, О-Исп-9-231\, ОЗ-Исп-11-231
+ 11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
 END:VEVENT
 BEGIN:VEVENT
 UID:c86badaf6f965772e646@tis-rooms
@@ -620,7 +754,7 @@ DTEND;TZID=Europe/Moscow:20261224T135500
 SUMMARY:Веб - программирование (Лекция)
 LOCATION:В-202
 DESCRIPTION:3 пара · Архипов В.В. · группы: О-Исп-
- 11-241\, О-Исп-9-231\, ОЗ-Исп-11-231
+ 11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
 END:VEVENT
 BEGIN:VEVENT
 UID:62c551af1e7700abb207@tis-rooms
@@ -630,7 +764,7 @@ DTEND;TZID=Europe/Moscow:20261224T154000
 SUMMARY:Веб - программирование (Практика)
 LOCATION:В-202
 DESCRIPTION:4 пара · Архипов В.В. · группы: О-Исп-
- 11-241\, О-Исп-9-231\, ОЗ-Исп-11-231
+ 11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
 END:VEVENT
 BEGIN:VEVENT
 UID:67c8ca2002a8785e20ae@tis-rooms
@@ -650,6 +784,6 @@ DTEND;TZID=Europe/Moscow:20261225T154000
 SUMMARY:экз.Веб - программирование
 LOCATION:В-202
 DESCRIPTION:4 пара · Архипов В.В. · группы: О-Исп-
- 11-241\, О-Исп-9-231\, ОЗ-Исп-11-231
+ 11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
 END:VEVENT
 END:VCALENDAR

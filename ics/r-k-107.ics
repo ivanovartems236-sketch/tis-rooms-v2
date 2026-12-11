@@ -35,16 +35,6 @@ DTSTART;TZID=Europe/Moscow:20261130T101500
 DTEND;TZID=Europe/Moscow:20261130T115000
 SUMMARY:Бизнес-планирование (Практика)
 LOCATION:К-107
-DESCRIPTION:2 пара · Сурцев А.С. · группы: ОЗ-М-231\
- , ОЗ-Эбу-231\, ОЗ-Эпо-231
-END:VEVENT
-BEGIN:VEVENT
-UID:984c91080374ee25826d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261130T101500
-DTEND;TZID=Europe/Moscow:20261130T115000
-SUMMARY:Бизнес-планирование (Практика)
-LOCATION:К-107
 DESCRIPTION:2 пара · Сурцев А.С. / Ионова А.Ч. · гр
  уппы: ОЗ-М-242\, ОЗ-Эбу-242\, ОЗ-Эпо-242
 END:VEVENT
@@ -93,17 +83,6 @@ DESCRIPTION:3 пара · Ионова А.Ч. · группы: ОЗ-М-252\
  , ОЗ-Эбу-252\, ОЗ-Эпо-241\, ОЗ-Эпо-252\, ОЗ-Эфк-252
 END:VEVENT
 BEGIN:VEVENT
-UID:b2b3cd26f84cf1692009@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261203T140500
-DTEND;TZID=Europe/Moscow:20261203T154000
-SUMMARY:Теоретические основы прогнозирован
- ия (Лекция)
-LOCATION:К-107
-DESCRIPTION:4 пара · Колосова О.Ю. / Ионова А.Ч. · 
- группы: ОЗ-М-231
-END:VEVENT
-BEGIN:VEVENT
 UID:47f1679046cc43cfb3f1@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261204T122000
@@ -112,16 +91,6 @@ SUMMARY:Экономика предприятия (Практика)
 LOCATION:К-107
 DESCRIPTION:3 пара · Семенова Н.В. · группы: ОЗ-Э
  по-241
-END:VEVENT
-BEGIN:VEVENT
-UID:34dc3a0da1dadf6ca154@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T101500
-DTEND;TZID=Europe/Moscow:20261208T115000
-SUMMARY:Электропреобразовательные устройст
- ва радиоэлектронных систем (Практика)
-LOCATION:К-107
-DESCRIPTION:2 пара · Дюдюн Д.Е. · группы: ОЗ-Рт-231
 END:VEVENT
 BEGIN:VEVENT
 UID:eda34b15d174c4158891@tis-rooms
@@ -204,7 +173,7 @@ DTEND;TZID=Europe/Moscow:20261211T135500
 SUMMARY:Деловые коммуникации (Практика)
 LOCATION:К-107
 DESCRIPTION:3 пара · Ионова А.Ч. · группы: ОЗ-Эбу-
- 231\, ОЗ-Эбу-242\, ОЗ-Эпо-231\, ОЗ-Эпо-242
+ 242\, ОЗ-Эпо-242
 END:VEVENT
 BEGIN:VEVENT
 UID:940c3e46e2ebe28b80e2@tis-rooms
@@ -214,7 +183,7 @@ DTEND;TZID=Europe/Moscow:20261211T154000
 SUMMARY:Учет ВЭД (Практика)
 LOCATION:К-107
 DESCRIPTION:4 пара · Зайченко И.А. · группы: ОЗ-Э
- бу-231\, ОЗ-Эбу-242
+ бу-242
 END:VEVENT
 BEGIN:VEVENT
 UID:6171b909e530c19a27fa@tis-rooms
@@ -237,6 +206,70 @@ SUMMARY:Архивное дело (Практика)
 LOCATION:К-107
 DESCRIPTION:4 пара · Аверченко С.В. · группы: О-Д
  п-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:d07f29761d0a30aa322b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T155000
+DTEND;TZID=Europe/Moscow:20261215T172500
+SUMMARY:Институциональная экономика (Практи
+ ка)
+LOCATION:К-107
+DESCRIPTION:5 пара · Ионова А.Ч. · группы: ОЗ-Эбу-
+ 252\, ОЗ-Эпо-252\, ОЗ-Эфк-252
+END:VEVENT
+BEGIN:VEVENT
+UID:738a2baab890f86515e9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T140500
+DTEND;TZID=Europe/Moscow:20261216T154000
+SUMMARY:Учет и анализ: управленческий учет (П
+ рактика)
+LOCATION:К-107
+DESCRIPTION:4 пара · Зайченко И.А. · группы: ОЗ-М-
+ 251
+END:VEVENT
+BEGIN:VEVENT
+UID:13e94ecc443702d05692@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T101500
+DTEND;TZID=Europe/Moscow:20261217T115000
+SUMMARY:Экономическая оценка инвестиций (Ле
+ кция)
+LOCATION:К-107
+DESCRIPTION:2 пара · Зайченко И.А. · группы: ОЗ-Э
+ по-242
+END:VEVENT
+BEGIN:VEVENT
+UID:aeed00226fd66eabd7ba@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T122000
+DTEND;TZID=Europe/Moscow:20261217T135500
+SUMMARY:Экономическая оценка инвестиций (Пр
+ актика)
+LOCATION:К-107
+DESCRIPTION:3 пара · Зайченко И.А. · группы: ОЗ-Э
+ по-242
+END:VEVENT
+BEGIN:VEVENT
+UID:63b3497f23fff6efad4a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T101500
+DTEND;TZID=Europe/Moscow:20261218T115000
+SUMMARY:Стратегический менеджмент (Лекция)
+LOCATION:К-107
+DESCRIPTION:2 пара · Шведова Н.Н. · группы: ОЗ-М-24
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:6838f65a4cb2e0a94cb4@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T122000
+DTEND;TZID=Europe/Moscow:20261218T135500
+SUMMARY:Экономика предприятия (Практика)
+LOCATION:К-107
+DESCRIPTION:3 пара · Семенова Н.В. · группы: ОЗ-Э
+ по-241
 END:VEVENT
 BEGIN:VEVENT
 UID:aff9c21f0909850ee79f@tis-rooms

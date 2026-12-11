@@ -25,8 +25,7 @@ SUMMARY:Этика профессиональной деятельност
  и (Лекция)
 LOCATION:К-210
 DESCRIPTION:2 пара · Зайченко И.А. · группы: ОЗ-М-
- 252\, ОЗ-Эбу-231\, ОЗ-Эбу-252\, ОЗ-Эпо-231\, ОЗ-Эпо-25
- 2\, ОЗ-Эфк-252
+ 252\, ОЗ-Эбу-252\, ОЗ-Эпо-252\, ОЗ-Эфк-252
 END:VEVENT
 BEGIN:VEVENT
 UID:f9a42a80c5d699342a85@tis-rooms
@@ -37,8 +36,7 @@ SUMMARY:Комплексный экономический анализ (П
  рактика)
 LOCATION:К-210
 DESCRIPTION:2 пара · Ионов М.Ч. / Шведова Н.Н. · гр
- уппы: ОЗ-Эбу-231\, ОЗ-Эбу-242\, ОЗ-Эпо-231\, ОЗ-Эп
- о-242
+ уппы: ОЗ-Эбу-242\, ОЗ-Эпо-242
 END:VEVENT
 BEGIN:VEVENT
 UID:fd256bfc2e6c3f0adbb1@tis-rooms
@@ -90,7 +88,7 @@ SUMMARY:Экономическая оценка инвестиций (Ле
  кция)
 LOCATION:К-210
 DESCRIPTION:2 пара · Зайченко И.А. · группы: ОЗ-Э
- по-231\, ОЗ-Эпо-242
+ по-242
 END:VEVENT
 BEGIN:VEVENT
 UID:589c4c70b5a4db8a5c68@tis-rooms
@@ -101,7 +99,7 @@ SUMMARY:Организация и технология специальны
  х видов питания (Практика)
 LOCATION:К-210
 DESCRIPTION:3 пара · Ядыкина Н.Д. / Чимонина И.В. 
- · группы: О-Сп-231\, ОЗ-Сп-231
+ · группы: О-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:259ff21f9fe273673248@tis-rooms
@@ -241,13 +239,67 @@ DESCRIPTION:4 пара · Ионова А.Ч. · группы: О-МКИ-26
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:e769c11472ebdcb5d9f4@tis-rooms
+UID:347f160d422a1dbacdaf@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261211T155000
-DTEND;TZID=Europe/Moscow:20261211T172500
-SUMMARY:Логистика (Практика)
+DTSTART;TZID=Europe/Moscow:20261216T101500
+DTEND;TZID=Europe/Moscow:20261216T115000
+SUMMARY:Теория экономического анализа (Прак
+ тика)
 LOCATION:К-210
-DESCRIPTION:5 пара · Семенова Н.В. · группы: ОЗ-М-
- 231\, ОЗ-Эпо-231
+DESCRIPTION:2 пара · Шведова Н.Н. · группы: О-Эбу-
+ 251
+END:VEVENT
+BEGIN:VEVENT
+UID:c15f9595305b55bb63ce@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T122000
+DTEND;TZID=Europe/Moscow:20261216T135500
+SUMMARY:Делопроизводство (Практика)
+LOCATION:К-210
+DESCRIPTION:3 пара · Шведова Н.Н. · группы: О-Эбу-
+ 251
+END:VEVENT
+BEGIN:VEVENT
+UID:29a54ced9bdbd5de30de@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T083000
+DTEND;TZID=Europe/Moscow:20261217T100500
+SUMMARY:Менеджмент (Практика)
+LOCATION:К-210
+DESCRIPTION:1 пара · Ионова А.Ч. · группы: О-Эбу-25
+ 1\, ОЗ-Эбу-252\, ОЗ-Эпо-251\, ОЗ-Эпо-252\, ОЗ-Эфк-252
+END:VEVENT
+BEGIN:VEVENT
+UID:4c86cdeb63466edcb018@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T122000
+DTEND;TZID=Europe/Moscow:20261217T135500
+SUMMARY:Организация и технология специальны
+ х видов питания (Практика)
+LOCATION:К-210
+DESCRIPTION:3 пара · Ядыкина Н.Д. / Чимонина И.В. 
+ · группы: О-Сп-231
+END:VEVENT
+BEGIN:VEVENT
+UID:efe3808f6a94e8dbc8fc@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T122000
+DTEND;TZID=Europe/Moscow:20261218T135500
+SUMMARY:Статистика: социально-экономическая
+  статистика (Лекция)
+LOCATION:К-210
+DESCRIPTION:3 пара · Зайченко И.А. · группы: О-Эб
+ у-251
+END:VEVENT
+BEGIN:VEVENT
+UID:443e22e13834e725953d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T140500
+DTEND;TZID=Europe/Moscow:20261218T154000
+SUMMARY:Статистика: теория статистики (Практ
+ ика)
+LOCATION:К-210
+DESCRIPTION:4 пара · Зайченко И.А. · группы: О-Эб
+ у-251
 END:VEVENT
 END:VCALENDAR

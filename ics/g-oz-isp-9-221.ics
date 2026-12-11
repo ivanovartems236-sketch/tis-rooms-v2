@@ -1,0 +1,124 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tis-rooms//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Группа ОЗ-Исп-9-221 — ТИС
+X-WR-TIMEZONE:Europe/Moscow
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bbb644ba7b5e3a04cbb1@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261130T083000
+DTEND;TZID=Europe/Moscow:20261130T100500
+SUMMARY:ПП.01 Производственная практика "Разр
+ аботка модулей программного обеспечени
+ я для компьютерных систем"
+LOCATION:
+DESCRIPTION:1 пара ·  · группы: ОЗ-Исп-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:3c02568eaf32b2a4fa0c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261207T083000
+DTEND;TZID=Europe/Moscow:20261207T100500
+SUMMARY:ПП.01 Производственная практика "Разр
+ аботка модулей программного обеспечени
+ я для компьютерных систем"
+LOCATION:
+DESCRIPTION:1 пара ·  · группы: ОЗ-Исп-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:32ef13e68ebeccd046e7@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T083000
+DTEND;TZID=Europe/Moscow:20261214T100500
+SUMMARY:ПП.01 Производственная практика "Разр
+ аботка модулей программного обеспечени
+ я для компьютерных систем"
+LOCATION:
+DESCRIPTION:1 пара ·  · группы: ОЗ-Исп-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:0e5e8e14ca497003a99c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T083000
+DTEND;TZID=Europe/Moscow:20261221T100500
+SUMMARY:экз."Экзамен по модулю ""Разработка м
+ одулей программного обеспечения для ком
+ пьютерных систем"""
+LOCATION:В-202
+DESCRIPTION:1 пара · Архипов В.В.\, Следский А.А. 
+ · группы: ОЗ-Исп-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:001b8a502e260b87cfcc@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T083000
+DTEND;TZID=Europe/Moscow:20261222T100500
+SUMMARY:Физическая культура (Практика)
+LOCATION:СЗ
+DESCRIPTION:1 пара · Петров О.П. · группы: ОЗ-Исп-
+ 9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:17f579080f8e196efb4a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T101500
+DTEND;TZID=Europe/Moscow:20261222T115000
+SUMMARY:зач.Физическая культура
+LOCATION:СЗ
+DESCRIPTION:2 пара · Петров О.П. · группы: ОЗ-Исп-
+ 9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:76da752400b7d4f62538@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T122000
+DTEND;TZID=Europe/Moscow:20261223T135500
+SUMMARY:Веб - программирование (Лекция)
+LOCATION:В-202
+DESCRIPTION:3 пара · Архипов В.В. · группы: ОЗ-Ис
+ п-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:19bcbdd0f64e1f7e371e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T122000
+DTEND;TZID=Europe/Moscow:20261224T135500
+SUMMARY:Веб - программирование (Лекция)
+LOCATION:В-202
+DESCRIPTION:3 пара · Архипов В.В. · группы: ОЗ-Ис
+ п-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:90ed73ea4253c144f863@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T140500
+DTEND;TZID=Europe/Moscow:20261224T154000
+SUMMARY:Веб - программирование (Практика)
+LOCATION:В-202
+DESCRIPTION:4 пара · Архипов В.В. · группы: ОЗ-Ис
+ п-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:fe9876a9824edbde3090@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T140500
+DTEND;TZID=Europe/Moscow:20261225T154000
+SUMMARY:экз.Веб - программирование
+LOCATION:В-202
+DESCRIPTION:4 пара · Архипов В.В. · группы: ОЗ-Ис
+ п-9-221
+END:VEVENT
+END:VCALENDAR

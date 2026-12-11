@@ -78,7 +78,7 @@ SUMMARY:Организация и технология специальны
  х видов питания (Лекция)
 LOCATION:К-201
 DESCRIPTION:4 пара · Чимонина И.В. · группы: О-Сп-
- 231\, ОЗ-Сп-231
+ 231
 END:VEVENT
 BEGIN:VEVENT
 UID:34527184579524abc740@tis-rooms
@@ -101,7 +101,7 @@ SUMMARY:Безопасность\, санитария и гигиена п
  я)
 LOCATION:К-208
 DESCRIPTION:2 пара · Чимонина И.В. · группы: О-Сп-
- 231\, ОЗ-Сп-231
+ 231
 END:VEVENT
 BEGIN:VEVENT
 UID:617c67b8f0732d22bede@tis-rooms
@@ -113,7 +113,7 @@ SUMMARY:Безопасность\, санитария и гигиена п
  ика)
 LOCATION:К-208
 DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Сп-
- 231\, ОЗ-Сп-231
+ 231
 END:VEVENT
 BEGIN:VEVENT
 UID:e61dbb81b93a0dd29598@tis-rooms
@@ -167,7 +167,7 @@ SUMMARY:Организация и технология специальны
  х видов питания (Практика)
 LOCATION:К-210
 DESCRIPTION:3 пара · Ядыкина Н.Д. / Чимонина И.В. 
- · группы: О-Сп-231\, ОЗ-Сп-231
+ · группы: О-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:5b6bd8259164ddb6e65f@tis-rooms
@@ -256,7 +256,7 @@ DTEND;TZID=Europe/Moscow:20261208T154000
 SUMMARY:Барное дело (Лекция)
 LOCATION:К-201
 DESCRIPTION:4 пара · Чимонина И.В. · группы: О-Сп-
- 231\, ОЗ-Сп-231
+ 231
 END:VEVENT
 BEGIN:VEVENT
 UID:1408907e2cbe73840ed3@tis-rooms
@@ -268,7 +268,7 @@ SUMMARY:Безопасность\, санитария и гигиена п
  я)
 LOCATION:К-205
 DESCRIPTION:5 пара · Чимонина И.В. · группы: О-Сп-
- 231\, ОЗ-Сп-231
+ 231
 END:VEVENT
 BEGIN:VEVENT
 UID:f75d28d3bae4c03b56d9@tis-rooms
@@ -314,7 +314,7 @@ SUMMARY:Безопасность\, санитария и гигиена п
  ика)
 LOCATION:К-122
 DESCRIPTION:5 пара · Чимонина И.В. · группы: О-Сп-
- 231\, ОЗ-Сп-231
+ 231
 END:VEVENT
 BEGIN:VEVENT
 UID:17f54f32c595ca79d137@tis-rooms
@@ -335,7 +335,7 @@ DTEND;TZID=Europe/Moscow:20261210T115000
 SUMMARY:Барное дело (Практика)
 LOCATION:К-205
 DESCRIPTION:2 пара · Ядыкина Н.Д. / Чимонина И.В. 
- · группы: О-Сп-231\, ОЗ-Сп-231
+ · группы: О-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:d19b2d1df656a9ecbeba@tis-rooms
@@ -381,6 +381,17 @@ DESCRIPTION:2 пара · Чимонина И.В. · группы: З-Сп-
  231
 END:VEVENT
 BEGIN:VEVENT
+UID:6065ff06345b5c998839@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T101500
+DTEND;TZID=Europe/Moscow:20261214T115000
+SUMMARY:Организация развлекательно-досугов
+ ой деятельности (Лекция)
+LOCATION:К-201
+DESCRIPTION:2 пара · Чимонина И.В. · группы: О-Сп-
+ 241
+END:VEVENT
+BEGIN:VEVENT
 UID:f9770d7ad8f140c0c8fe@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261214T122000
@@ -389,6 +400,86 @@ SUMMARY:Биология (Лекция)
 LOCATION:К-208
 DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Од
  л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:f2ece41f8157fb060585@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T140500
+DTEND;TZID=Europe/Moscow:20261214T154000
+SUMMARY:Организация развлекательно-досугов
+ ой деятельности (Практика)
+LOCATION:К-205
+DESCRIPTION:4 пара · Чимонина И.В. · группы: О-Сп-
+ 241
+END:VEVENT
+BEGIN:VEVENT
+UID:bc3337dfc897284d9d65@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T140500
+DTEND;TZID=Europe/Moscow:20261215T154000
+SUMMARY:Организация и технология специальны
+ х видов питания (Лекция)
+LOCATION:К-201
+DESCRIPTION:4 пара · Чимонина И.В. · группы: О-Сп-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:51297ed011e790257a93@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T155000
+DTEND;TZID=Europe/Moscow:20261215T172500
+SUMMARY:Технологии профессиональных коммун
+ икаций в сервисе (Лекция)
+LOCATION:К-204
+DESCRIPTION:5 пара · Чимонина И.В. · группы: О-МС
+ Т-261\, О-МСЭ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:0d0b8b3db60821501121@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T101500
+DTEND;TZID=Europe/Moscow:20261216T115000
+SUMMARY:Безопасность\, санитария и гигиена п
+ редприятий общественного питания (Лекци
+ я)
+LOCATION:К-208
+DESCRIPTION:2 пара · Чимонина И.В. · группы: О-Сп-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:48d0759a2d252a9fcb05@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T122000
+DTEND;TZID=Europe/Moscow:20261216T135500
+SUMMARY:Безопасность\, санитария и гигиена п
+ редприятий общественного питания (Практ
+ ика)
+LOCATION:К-208
+DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Сп-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:41e853c7d62b0a0cf2f3@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T173500
+DTEND;TZID=Europe/Moscow:20261216T191000
+SUMMARY:Современные подходы к организационн
+ о- управленческой деятельности (Практик
+ а)
+LOCATION:К-201
+DESCRIPTION:6 пара · Чимонина И.В. · группы: О-МС
+ Т-261\, О-МСЭ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:d9934b174f987bdcabcf@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T101500
+DTEND;TZID=Europe/Moscow:20261217T115000
+SUMMARY:Сервировка и декорирование стола (Пр
+ актика)
+LOCATION:К-201
+DESCRIPTION:2 пара · Чимонина И.В. · группы: О-Сп-
+ 241
 END:VEVENT
 BEGIN:VEVENT
 UID:785805c753e79e24d85c@tis-rooms
@@ -401,6 +492,28 @@ DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Од
  л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 BEGIN:VEVENT
+UID:f2f37565c2aa68834cdd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T122000
+DTEND;TZID=Europe/Moscow:20261217T135500
+SUMMARY:Организация и технология специальны
+ х видов питания (Практика)
+LOCATION:К-210
+DESCRIPTION:3 пара · Ядыкина Н.Д. / Чимонина И.В. 
+ · группы: О-Сп-231
+END:VEVENT
+BEGIN:VEVENT
+UID:22b860bc418d12aa91ed@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T140500
+DTEND;TZID=Europe/Moscow:20261217T154000
+SUMMARY:Товароведение продовольственных то
+ варов (Практика)
+LOCATION:К-205
+DESCRIPTION:4 пара · Чимонина И.В. · группы: О-Сп-
+ 241
+END:VEVENT
+BEGIN:VEVENT
 UID:c8497bf72e52431e4cfe@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261218T101500
@@ -409,6 +522,29 @@ SUMMARY:Биология (Лекция)
 LOCATION:К-201
 DESCRIPTION:2 пара · Чимонина И.В. · группы: О-Од
  л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:f947a57cbe94b4f4f2f6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T122000
+DTEND;TZID=Europe/Moscow:20261218T135500
+SUMMARY:Сервировка и декорирование стола (Ле
+ кция)
+LOCATION:К-201
+DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Сп-
+ 241
+END:VEVENT
+BEGIN:VEVENT
+UID:428e15cc731fa1f7d04f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T140500
+DTEND;TZID=Europe/Moscow:20261218T154000
+SUMMARY:Организация производства и технолог
+ ии обслуживания на предприятиях сервиса
+  (по отраслям) (Практика)
+LOCATION:К-201
+DESCRIPTION:4 пара · Чимонина И.В. · группы: О-Сп-
+ 241
 END:VEVENT
 BEGIN:VEVENT
 UID:f97bfb1cc9cb182acd58@tis-rooms

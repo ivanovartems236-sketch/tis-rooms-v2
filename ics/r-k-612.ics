@@ -232,7 +232,7 @@ BEGIN:VEVENT
 UID:ed7269faf8635a343b82@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261212T083000
-DTEND;TZID=Europe/Moscow:20261212T100000
+DTEND;TZID=Europe/Moscow:20261212T100500
 SUMMARY:Введение в профессиональную деятель
  ность (Лекция)
 LOCATION:К-612
@@ -242,8 +242,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:96fa4d9bba972076af98@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T101000
-DTEND;TZID=Europe/Moscow:20261212T114000
+DTSTART;TZID=Europe/Moscow:20261212T101500
+DTEND;TZID=Europe/Moscow:20261212T115000
 SUMMARY:Введение в профессиональную деятель
  ность (Практика)
 LOCATION:К-612
@@ -259,5 +259,35 @@ SUMMARY:экз.Проектирование бытовой техники
 LOCATION:К-612
 DESCRIPTION:3 пара · Малсугенов А.В. · группы: З-
  Тм-231
+END:VEVENT
+BEGIN:VEVENT
+UID:0f2e3a8e5eaa18c8edd2@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T122000
+DTEND;TZID=Europe/Moscow:20261215T135500
+SUMMARY:Механика (Лаб.)
+LOCATION:К-612
+DESCRIPTION:3 пара · Калинина А.С. · группы: О-Ки-
+ 251
+END:VEVENT
+BEGIN:VEVENT
+UID:a56f986b39b0752607d7@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261219T083000
+DTEND;TZID=Europe/Moscow:20261219T100500
+SUMMARY:История отрасли и введение в специал
+ ьность (Лекция)
+LOCATION:К-612
+DESCRIPTION:1 пара · Кутин А.О. · группы: О-Тб-261
+END:VEVENT
+BEGIN:VEVENT
+UID:321712a8b6b9989e2e42@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261219T101500
+DTEND;TZID=Europe/Moscow:20261219T115000
+SUMMARY:История отрасли и введение в специал
+ ьность (Практика)
+LOCATION:К-612
+DESCRIPTION:2 пара · Кутин А.О. · группы: О-Тб-261
 END:VEVENT
 END:VCALENDAR

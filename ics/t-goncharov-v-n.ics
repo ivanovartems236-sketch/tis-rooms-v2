@@ -70,4 +70,46 @@ LOCATION:К-505
 DESCRIPTION:2 пара · Гончаров В.Н. / Шепеть И.П. · 
  группы: О-ИксМ-231
 END:VEVENT
+BEGIN:VEVENT
+UID:3bdd1a80451ef058d67e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T140500
+DTEND;TZID=Europe/Moscow:20261214T154000
+SUMMARY:Основы подготовки диссертации (Прак
+ тика)
+LOCATION:К-609
+DESCRIPTION:4 пара · Гончаров В.Н. / Дрофа Е.А. · г
+ руппы: О-МКИ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:6762897f54bf536f1d8c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T155000
+DTEND;TZID=Europe/Moscow:20261214T172500
+SUMMARY:Основы подготовки диссертации (Прак
+ тика)
+LOCATION:К-609
+DESCRIPTION:5 пара · Гончаров В.Н. / Дрофа Е.А. · г
+ руппы: О-МКИ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:1ee465be0b279354d2d8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T122000
+DTEND;TZID=Europe/Moscow:20261217T135500
+SUMMARY:Введение в профессию (Практика)
+LOCATION:К-401
+DESCRIPTION:3 пара · Гончаров В.Н. · группы: О-Ис
+ тТ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:1ee465be0b279354d2d8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T122000
+DTEND;TZID=Europe/Moscow:20261217T135500
+SUMMARY:Введение в профессию (Практика)
+LOCATION:К-401
+DESCRIPTION:3 пара · Гончаров В.Н. / Черепов П.В. 
+ · группы: ОЗ-ИстТ-261
+END:VEVENT
 END:VCALENDAR

@@ -17,28 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fa7b110d4988d7d74718@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261201T083000
-DTEND;TZID=Europe/Moscow:20261201T100500
-SUMMARY:Основы конструирования и технологии
-  производства радиоэлектронных средств 
- (Практика)
-LOCATION:К-408
-DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: ОЗ-Рт-231
-END:VEVENT
-BEGIN:VEVENT
-UID:ffb73cdbb3b8ac8c67e7@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261201T101500
-DTEND;TZID=Europe/Moscow:20261201T115000
-SUMMARY:Основы конструирования и технологии
-  производства радиоэлектронных средств 
- (Лекция)
-LOCATION:К-413
-DESCRIPTION:2 пара · Дюдюн Д.Е. · группы: ОЗ-Рт-231
-END:VEVENT
-BEGIN:VEVENT
 UID:508dbb52d849ea6a477a@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261202T122000
@@ -192,26 +170,6 @@ LOCATION:К-408
 DESCRIPTION:4 пара · Дюдюн Д.Е. · группы: О-Рт-241
 END:VEVENT
 BEGIN:VEVENT
-UID:b85c2e63d16b3a72f546@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T083000
-DTEND;TZID=Europe/Moscow:20261208T100500
-SUMMARY:Электропреобразовательные устройст
- ва радиоэлектронных систем (Лекция)
-LOCATION:К-413
-DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: ОЗ-Рт-231
-END:VEVENT
-BEGIN:VEVENT
-UID:1d6495aa4325126ec77f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261208T101500
-DTEND;TZID=Europe/Moscow:20261208T115000
-SUMMARY:Электропреобразовательные устройст
- ва радиоэлектронных систем (Практика)
-LOCATION:К-107
-DESCRIPTION:2 пара · Дюдюн Д.Е. · группы: ОЗ-Рт-231
-END:VEVENT
-BEGIN:VEVENT
 UID:c8150f0364fe585e3ab6@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261209T122000
@@ -292,5 +250,55 @@ SUMMARY:зач.Электропреобразовательные устр
  ойства радиоэлектронных систем
 LOCATION:К-413
 DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: З-Рт-231
+END:VEVENT
+BEGIN:VEVENT
+UID:2eacaf8f7162ab2c4bf2@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T122000
+DTEND;TZID=Europe/Moscow:20261216T135500
+SUMMARY:Основы конструирования и технологии
+  производства радиоэлектронных средств 
+ (Практика)
+LOCATION:К-408
+DESCRIPTION:3 пара · Дюдюн Д.Е. · группы: О-Рт-231
+END:VEVENT
+BEGIN:VEVENT
+UID:8c9bf29b37a7aedcb73a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T140500
+DTEND;TZID=Europe/Moscow:20261216T154000
+SUMMARY:Радиоматериалы и радиокомпоненты (Л
+ екция)
+LOCATION:К-408
+DESCRIPTION:4 пара · Дюдюн Д.Е. · группы: О-Рт-251
+END:VEVENT
+BEGIN:VEVENT
+UID:4397c4396d0c450c6c07@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T083000
+DTEND;TZID=Europe/Moscow:20261217T100500
+SUMMARY:Цифровая обработка сигналов (Лаб.)
+LOCATION:К-408
+DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: О-Рт-241
+END:VEVENT
+BEGIN:VEVENT
+UID:8a16ed993b11366cf486@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T083000
+DTEND;TZID=Europe/Moscow:20261218T100500
+SUMMARY:Цифровая обработка сигналов (Лаб.)
+LOCATION:К-408
+DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: О-ИксМ-24
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:31e952ef387afb3e4a87@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T101500
+DTEND;TZID=Europe/Moscow:20261218T115000
+SUMMARY:Радиоматериалы и радиокомпоненты (Л
+ аб.)
+LOCATION:К-408
+DESCRIPTION:2 пара · Дюдюн Д.Е. · группы: О-Рт-251
 END:VEVENT
 END:VCALENDAR

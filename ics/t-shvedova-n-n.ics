@@ -25,8 +25,7 @@ SUMMARY:Комплексный экономический анализ (П
  рактика)
 LOCATION:К-210
 DESCRIPTION:2 пара · Ионов М.Ч. / Шведова Н.Н. · гр
- уппы: ОЗ-Эбу-231\, ОЗ-Эбу-242\, ОЗ-Эпо-231\, ОЗ-Эп
- о-242
+ уппы: ОЗ-Эбу-242\, ОЗ-Эпо-242
 END:VEVENT
 BEGIN:VEVENT
 UID:95dcb199a07a4e201bab@tis-rooms
@@ -142,5 +141,36 @@ SUMMARY:Бухгалтерский учет и анализ (Практик
 LOCATION:К-121
 DESCRIPTION:3 пара · Шведова Н.Н. · группы: ОЗ-Эп
  о-241
+END:VEVENT
+BEGIN:VEVENT
+UID:403459c4e1ba5ffb71a0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T101500
+DTEND;TZID=Europe/Moscow:20261216T115000
+SUMMARY:Теория экономического анализа (Прак
+ тика)
+LOCATION:К-210
+DESCRIPTION:2 пара · Шведова Н.Н. · группы: О-Эбу-
+ 251
+END:VEVENT
+BEGIN:VEVENT
+UID:9ae629421c90eac3e911@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T122000
+DTEND;TZID=Europe/Moscow:20261216T135500
+SUMMARY:Делопроизводство (Практика)
+LOCATION:К-210
+DESCRIPTION:3 пара · Шведова Н.Н. · группы: О-Эбу-
+ 251
+END:VEVENT
+BEGIN:VEVENT
+UID:1eaa4c85dff98c70cddf@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T101500
+DTEND;TZID=Europe/Moscow:20261218T115000
+SUMMARY:Стратегический менеджмент (Лекция)
+LOCATION:К-107
+DESCRIPTION:2 пара · Шведова Н.Н. · группы: ОЗ-М-24
+ 2
 END:VEVENT
 END:VCALENDAR

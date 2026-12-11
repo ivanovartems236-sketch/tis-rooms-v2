@@ -137,27 +137,56 @@ DESCRIPTION:2 пара · Горяинов М.Ф. · группы: О-Рт-
  241
 END:VEVENT
 BEGIN:VEVENT
-UID:75bf4a2c695a893eceb0@tis-rooms
+UID:3198ece743b4fe453a3d@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T122000
-DTEND;TZID=Europe/Moscow:20261212T135500
-SUMMARY:Диагностика и обслуживание радиоэле
- ктронных средств бытового назначения (Л
- екция)
+DTSTART;TZID=Europe/Moscow:20261219T083000
+DTEND;TZID=Europe/Moscow:20261219T100500
+SUMMARY:Метрология и радиоизмерения (Лекция)
 LOCATION:К-413
-DESCRIPTION:3 пара · Горяинов М.Ф. · группы: ОЗ-Р
- т-231
+DESCRIPTION:1 пара · Горяинов М.Ф. · группы: О-Рт-
+ 251
 END:VEVENT
 BEGIN:VEVENT
-UID:444294e44b7c97038cbd@tis-rooms
+UID:de1b29c965695275ecd9@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261212T140500
-DTEND;TZID=Europe/Moscow:20261212T154000
-SUMMARY:Диагностика и обслуживание радиоэле
- ктронных средств бытового назначения (П
- рактика)
+DTSTART;TZID=Europe/Moscow:20261219T101500
+DTEND;TZID=Europe/Moscow:20261219T115000
+SUMMARY:Метрология и радиоизмерения (Практи
+ ка)
 LOCATION:К-413
-DESCRIPTION:4 пара · Горяинов М.Ф. · группы: ОЗ-Р
- т-231
+DESCRIPTION:2 пара · Горяинов М.Ф. · группы: О-Рт-
+ 251
+END:VEVENT
+BEGIN:VEVENT
+UID:513291cee5e598a47e3c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261219T122000
+DTEND;TZID=Europe/Moscow:20261219T135500
+SUMMARY:Метрология и радиоизмерения (Лаб.)
+LOCATION:К-413
+DESCRIPTION:3 пара · Горяинов М.Ф. · группы: О-Рт-
+ 251
+END:VEVENT
+BEGIN:VEVENT
+UID:a42c028aff5a7bafee2e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261219T140500
+DTEND;TZID=Europe/Moscow:20261219T154000
+SUMMARY:Метрология\, стандартизация и сертиф
+ икация в телекоммуникациях (Практика)
+LOCATION:К-413
+DESCRIPTION:4 пара · Горяинов М.Ф. · группы: ОЗ-И
+ ксМ-241
+END:VEVENT
+BEGIN:VEVENT
+UID:99f0bd55641d87c923fd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261219T155000
+DTEND;TZID=Europe/Moscow:20261219T172500
+SUMMARY:Метрология\, стандартизация и сертиф
+ икация в телекоммуникациях (Лаб.)
+LOCATION:К-413
+DESCRIPTION:5 пара · Горяинов М.Ф. · группы: ОЗ-И
+ ксМ-241
 END:VEVENT
 END:VCALENDAR
