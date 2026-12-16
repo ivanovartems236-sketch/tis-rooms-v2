@@ -676,16 +676,6 @@ DESCRIPTION:1 пара · Архипов В.В.\, Следский А.А.
   ОЗ-Исп-9-221
 END:VEVENT
 BEGIN:VEVENT
-UID:a359b91855110879ac6c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T101500
-DTEND;TZID=Europe/Moscow:20261222T115000
-SUMMARY:Информатика (Лекция)
-LOCATION:В-202
-DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-О
- дл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
 UID:21b7e307f1e7e41f2098@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261222T155000
@@ -745,6 +735,16 @@ SUMMARY:Веб - программирование (Лекция)
 LOCATION:В-202
 DESCRIPTION:1 пара · Архипов В.В. · группы: О-Исп-
  11-241\, О-Исп-9-231\, ОЗ-Исп-11-231
+END:VEVENT
+BEGIN:VEVENT
+UID:53f82e8252108bbe9b28@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T101500
+DTEND;TZID=Europe/Moscow:20261224T115000
+SUMMARY:Базы данных (Лекция)
+LOCATION:В-202
+DESCRIPTION:2 пара · Архипов В.В. · группы: О-Тэи
+ с-11-261
 END:VEVENT
 BEGIN:VEVENT
 UID:25b90a19d82ba2f9fb3b@tis-rooms

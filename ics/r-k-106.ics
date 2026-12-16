@@ -408,53 +408,23 @@ DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
  Исп-9-251
 END:VEVENT
 BEGIN:VEVENT
-UID:d110d2a9e41580fbcc24@tis-rooms
+UID:37d94631c4c8eead1c52@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T122000
-DTEND;TZID=Europe/Moscow:20261222T135500
-SUMMARY:История (Лекция)
-LOCATION:К-106
-DESCRIPTION:3 пара · Варавина А.В. · группы: О-Ис
- п-9-251
-END:VEVENT
-BEGIN:VEVENT
-UID:fc263b1d639815ead075@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T140500
-DTEND;TZID=Europe/Moscow:20261222T154000
-SUMMARY:зчО.История
-LOCATION:К-106
-DESCRIPTION:4 пара · Варавина А.В. · группы: О-Ис
- п-9-251
-END:VEVENT
-BEGIN:VEVENT
-UID:deec7a346913c3f289c6@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T122000
-DTEND;TZID=Europe/Moscow:20261223T135500
+DTSTART;TZID=Europe/Moscow:20261222T101500
+DTEND;TZID=Europe/Moscow:20261222T115000
 SUMMARY:зчО.Деловая культура
 LOCATION:К-106
-DESCRIPTION:3 пара · Красникова А.Р. · группы: О-
+DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
  Тэис-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:e1e4a80e92751b0ce22a@tis-rooms
+UID:cd0aca69c795ae5aaac3@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261224T122000
 DTEND;TZID=Europe/Moscow:20261224T135500
-SUMMARY:Психология общения (Лекция)
-LOCATION:К-106
-DESCRIPTION:3 пара · Красникова А.Р. · группы: О-
- Исп-9-251
-END:VEVENT
-BEGIN:VEVENT
-UID:cc1bcf9b8ad27b5e918b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261224T140500
-DTEND;TZID=Europe/Moscow:20261224T154000
 SUMMARY:зчО.Психология общения
 LOCATION:К-106
-DESCRIPTION:4 пара · Красникова А.Р. · группы: О-
+DESCRIPTION:3 пара · Красникова А.Р. · группы: О-
  Исп-9-251
 END:VEVENT
 BEGIN:VEVENT

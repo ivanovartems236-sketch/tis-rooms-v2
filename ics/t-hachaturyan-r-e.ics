@@ -174,6 +174,17 @@ DESCRIPTION:1 пара · Хачатурян Р.Е. · группы: О-И
  1\, ОЗ-М-262
 END:VEVENT
 BEGIN:VEVENT
+UID:d91ef5a3106ec8cf2230@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T101500
+DTEND;TZID=Europe/Moscow:20261223T115000
+SUMMARY:зчО.Высшая математика
+LOCATION:К-121
+DESCRIPTION:2 пара · Хачатурян Р.Е. · группы: О-И
+ ксМ-261\, О-ИстТ-261\, О-Ки-261\, О-Рт-261\, О-Ст-261\, 
+ О-Тб-261\, О-Тм-261
+END:VEVENT
+BEGIN:VEVENT
 UID:9e4613c51a77214a1ca5@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261224T083000

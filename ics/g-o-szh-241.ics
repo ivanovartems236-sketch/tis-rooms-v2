@@ -419,4 +419,59 @@ LOCATION:К-205
 DESCRIPTION:3 пара · Макеенко И.П. · группы: О-Сж-
  241
 END:VEVENT
+BEGIN:VEVENT
+UID:d3e5d68ad883270ac6ad@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T101500
+DTEND;TZID=Europe/Moscow:20261221T115000
+SUMMARY:зач.Правовое обеспечение в сфере ЖКХ
+  и жилищное законодательство
+LOCATION:К-205
+DESCRIPTION:2 пара · Макеенко И.П. · группы: О-Сж-
+ 241
+END:VEVENT
+BEGIN:VEVENT
+UID:9f3bac65656a5d17eb18@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T083000
+DTEND;TZID=Europe/Moscow:20261222T100500
+SUMMARY:зач.Конструкции инженерных систем\, 
+ внутридомового и внутриквартирного обо
+ рудования
+LOCATION:К-205
+DESCRIPTION:1 пара · Макеенко И.П. · группы: О-Сж-
+ 241
+END:VEVENT
+BEGIN:VEVENT
+UID:7d3931a7bb16d3afff2b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T083000
+DTEND;TZID=Europe/Moscow:20261223T100500
+SUMMARY:зач.Организация производства и техн
+ ологии обслуживания на предприятиях сер
+ виса (по отраслям)
+LOCATION:К-205
+DESCRIPTION:1 пара · Макеенко И.П. · группы: О-Сж-
+ 241
+END:VEVENT
+BEGIN:VEVENT
+UID:4538b3f3219a85d8d3ad@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T083000
+DTEND;TZID=Europe/Moscow:20261224T100500
+SUMMARY:зач.Физическая культура и спорт
+LOCATION:СЗ
+DESCRIPTION:1 пара · Петров О.П. · группы: О-Сж-241
+END:VEVENT
+BEGIN:VEVENT
+UID:9233755ad078ab6baebb@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T083000
+DTEND;TZID=Europe/Moscow:20261225T100500
+SUMMARY:зчО.Организация и планирование деят
+ ельности предприятий сервиса
+LOCATION:К-204
+DESCRIPTION:1 пара · Семенова Л.В. · группы: О-Сж-
+ 241
+END:VEVENT
 END:VCALENDAR

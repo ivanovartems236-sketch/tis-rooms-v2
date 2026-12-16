@@ -445,17 +445,6 @@ DESCRIPTION:4 пара · Архипов В.В. · группы: О-Тэи
  с-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:5be2474c39d8088d58b4@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T083000
-DTEND;TZID=Europe/Moscow:20261216T100500
-SUMMARY:Архитектура аппаратных средств и ос
- новы сетевых технологий (Практика)
-LOCATION:К-408
-DESCRIPTION:1 пара · Анкудинов К.А. · группы: О-Т
- эис-11-261
-END:VEVENT
-BEGIN:VEVENT
 UID:c7776e77010973f1c963@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261216T101500
@@ -498,14 +487,15 @@ DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-Т
  эис-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:c9a5a8ee37212b2d4878@tis-rooms
+UID:d8e0180260b7af8f1037@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261217T122000
 DTEND;TZID=Europe/Moscow:20261217T135500
-SUMMARY:Базы данных (Лекция)
-LOCATION:В-201
-DESCRIPTION:3 пара · Архипов В.В. · группы: О-Тэи
- с-11-261
+SUMMARY:Архитектура аппаратных средств и ос
+ новы сетевых технологий (Практика)
+LOCATION:К-408
+DESCRIPTION:3 пара · Анкудинов К.А. · группы: О-Т
+ эис-11-261
 END:VEVENT
 BEGIN:VEVENT
 UID:377be1b8d0f0740443e6@tis-rooms
@@ -559,14 +549,14 @@ DESCRIPTION:1 пара · Анкудинов К.А. · группы: О-Т
  эис-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:6b33202af3e7903554f4@tis-rooms
+UID:e7016d8b999b195a2a98@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261222T101500
 DTEND;TZID=Europe/Moscow:20261222T115000
-SUMMARY:зчО.История России
-LOCATION:К-107
-DESCRIPTION:2 пара · Варавина А.В. · группы: О-Тэ
- ис-11-261
+SUMMARY:зчО.Деловая культура
+LOCATION:К-106
+DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
+ Тэис-11-261
 END:VEVENT
 BEGIN:VEVENT
 UID:24ad492b2593c41be956@tis-rooms
@@ -589,14 +579,24 @@ DESCRIPTION:2 пара · Архипов В.В. · группы: О-Тэи
  с-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:259bc2883871bf287094@tis-rooms
+UID:d85ebd2d0015493fb871@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261223T122000
 DTEND;TZID=Europe/Moscow:20261223T135500
-SUMMARY:зчО.Деловая культура
-LOCATION:К-106
-DESCRIPTION:3 пара · Красникова А.Р. · группы: О-
- Тэис-11-261
+SUMMARY:зчО.История России
+LOCATION:К-308
+DESCRIPTION:3 пара · Варавина А.В. · группы: О-Тэ
+ ис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:87ce5293622a14e2522d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T101500
+DTEND;TZID=Europe/Moscow:20261224T115000
+SUMMARY:Базы данных (Лекция)
+LOCATION:В-202
+DESCRIPTION:2 пара · Архипов В.В. · группы: О-Тэи
+ с-11-261
 END:VEVENT
 BEGIN:VEVENT
 UID:5d1b4cec6f8dc4905a7f@tis-rooms

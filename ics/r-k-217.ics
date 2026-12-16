@@ -501,4 +501,56 @@ LOCATION:К-217
 DESCRIPTION:3 пара · Ионова А.Ч. · группы: ОЗ-Эпо-
  251
 END:VEVENT
+BEGIN:VEVENT
+UID:c9b96141f9815447057b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T101500
+DTEND;TZID=Europe/Moscow:20261222T115000
+SUMMARY:зчО.Делопроизводство
+LOCATION:К-217
+DESCRIPTION:2 пара · Шведова Н.Н. · группы: О-Эбу-
+ 251
+END:VEVENT
+BEGIN:VEVENT
+UID:d2611603607cca6eab47@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T122000
+DTEND;TZID=Europe/Moscow:20261222T135500
+SUMMARY:Статистика: социально-экономическая
+  статистика (Практика)
+LOCATION:К-217
+DESCRIPTION:3 пара · Зайченко И.А. · группы: О-Эб
+ у-251
+END:VEVENT
+BEGIN:VEVENT
+UID:c1623e7b88c936a315be@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T140500
+DTEND;TZID=Europe/Moscow:20261222T154000
+SUMMARY:Самоменеджмент (Лекция)
+LOCATION:К-217
+DESCRIPTION:4 пара · Зайченко И.А. · группы: О-Эб
+ у-251
+END:VEVENT
+BEGIN:VEVENT
+UID:5fa9eff184979638d49e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T122000
+DTEND;TZID=Europe/Moscow:20261224T135500
+SUMMARY:зач.Статистика: социально-экономиче
+ ская статистика
+LOCATION:К-217
+DESCRIPTION:3 пара · Зайченко И.А. · группы: О-Эб
+ у-251
+END:VEVENT
+BEGIN:VEVENT
+UID:eb2bef81087d4ebe83f4@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T140500
+DTEND;TZID=Europe/Moscow:20261224T154000
+SUMMARY:зач.Инновационный менеджмент
+LOCATION:К-217
+DESCRIPTION:4 пара · Ионова А.Ч. · группы: О-МКИ-26
+ 1
+END:VEVENT
 END:VCALENDAR

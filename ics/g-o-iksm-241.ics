@@ -342,4 +342,36 @@ LOCATION:К-408
 DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: О-ИксМ-24
  1
 END:VEVENT
+BEGIN:VEVENT
+UID:7c2de881b45e918e413c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T083000
+DTEND;TZID=Europe/Moscow:20261221T100500
+SUMMARY:зчО.Электропитание устройств и сист
+ ем инфокоммуникаций
+LOCATION:К-505
+DESCRIPTION:1 пара · Шепеть И.П. · группы: О-ИксМ-
+ 241
+END:VEVENT
+BEGIN:VEVENT
+UID:f7d7b9255daebc0c9134@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T122000
+DTEND;TZID=Europe/Moscow:20261222T135500
+SUMMARY:зач.Психология командной работы и ли
+ дерства
+LOCATION:К-121
+DESCRIPTION:3 пара · Кудашина В.Л. · группы: О-Ик
+ сМ-241
+END:VEVENT
+BEGIN:VEVENT
+UID:73c9565719ecc29c249f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T083000
+DTEND;TZID=Europe/Moscow:20261224T100500
+SUMMARY:зач.Физическая культура и спорт
+LOCATION:СЗ
+DESCRIPTION:1 пара · Петров О.П. · группы: О-ИксМ-
+ 241
+END:VEVENT
 END:VCALENDAR

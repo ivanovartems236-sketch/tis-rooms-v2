@@ -282,25 +282,34 @@ DESCRIPTION:1 пара · Аверченко С.В. · группы: О-Д
  п-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:b8877cf2cacadfd023ca@tis-rooms
+UID:db1ce6469ffa7f62fe4f@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T101500
-DTEND;TZID=Europe/Moscow:20261222T115000
-SUMMARY:зчО.История России
+DTSTART;TZID=Europe/Moscow:20261224T101500
+DTEND;TZID=Europe/Moscow:20261224T115000
+SUMMARY:Менеджмент (Практика)
 LOCATION:К-107
-DESCRIPTION:2 пара · Варавина А.В. · группы: О-Дп-
- 11-261\, О-Тэис-11-261
+DESCRIPTION:2 пара · Ионова А.Ч. · группы: О-Эбу-25
+ 1
 END:VEVENT
 BEGIN:VEVENT
-UID:c4de4cfda8f2ca813d89@tis-rooms
+UID:3209fe71b713db92840a@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T122000
-DTEND;TZID=Europe/Moscow:20261222T135500
-SUMMARY:Организация документооборота и доку
- ментирование управленческой деятельнос
- ти (Практика)
+DTSTART;TZID=Europe/Moscow:20261225T101500
+DTEND;TZID=Europe/Moscow:20261225T115000
+SUMMARY:Теория экономического анализа (Прак
+ тика)
 LOCATION:К-107
-DESCRIPTION:3 пара · Аверченко С.В. · группы: О-Д
- п-11-261
+DESCRIPTION:2 пара · Шведова Н.Н. · группы: О-Эбу-
+ 251
+END:VEVENT
+BEGIN:VEVENT
+UID:9e4fff934215889d55e6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T122000
+DTEND;TZID=Europe/Moscow:20261225T135500
+SUMMARY:зач.Теория экономического анализа
+LOCATION:К-107
+DESCRIPTION:3 пара · Шведова Н.Н. · группы: О-Эбу-
+ 251
 END:VEVENT
 END:VCALENDAR

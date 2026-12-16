@@ -173,4 +173,26 @@ LOCATION:В-202
 DESCRIPTION:6 пара · Черепов П.В. · группы: ОЗ-МИ
  СТ-251
 END:VEVENT
+BEGIN:VEVENT
+UID:d50a1ad7689ff2568637@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T140500
+DTEND;TZID=Europe/Moscow:20261224T154000
+SUMMARY:зач.Модели и методы интеллектуально
+ го анализа данных
+LOCATION:К-501
+DESCRIPTION:4 пара · Черепов П.В. · группы: ОЗ-МИ
+ СТ-251
+END:VEVENT
+BEGIN:VEVENT
+UID:6445bad09289668c822a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T101500
+DTEND;TZID=Europe/Moscow:20261225T115000
+SUMMARY:зач.Модели и методы поддержки принят
+ ия решений
+LOCATION:К-401
+DESCRIPTION:2 пара · Орлова А.Ю. · группы: ОЗ-МИС
+ Т-251
+END:VEVENT
 END:VCALENDAR

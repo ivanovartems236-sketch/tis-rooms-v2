@@ -407,4 +407,55 @@ LOCATION:К-506
 DESCRIPTION:3 пара · Братченко Н.Ю. · группы: О-Р
  т-231
 END:VEVENT
+BEGIN:VEVENT
+UID:bd7346e31c1ebdd32300@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T083000
+DTEND;TZID=Europe/Moscow:20261221T100500
+SUMMARY:зач.Радиоматериалы и радиокомпонент
+ ы
+LOCATION:К-506
+DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: О-Рт-251
+END:VEVENT
+BEGIN:VEVENT
+UID:77b9d92cccee21fa8ca0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T101500
+DTEND;TZID=Europe/Moscow:20261221T115000
+SUMMARY:Электроника (Лаб.)
+LOCATION:К-506
+DESCRIPTION:2 пара · Гривенная Н.В. · группы: О-И
+ ксМ-251
+END:VEVENT
+BEGIN:VEVENT
+UID:f0658c2ce556b15be45d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T083000
+DTEND;TZID=Europe/Moscow:20261222T100500
+SUMMARY:зач.Электропреобразовательные устр
+ ойства радиоэлектронных систем
+LOCATION:К-506
+DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: О-Рт-231
+END:VEVENT
+BEGIN:VEVENT
+UID:8c9007db8cfa06b4ae84@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T122000
+DTEND;TZID=Europe/Moscow:20261223T135500
+SUMMARY:зчО.Моделирование систем и объектов 
+ связи
+LOCATION:К-506
+DESCRIPTION:3 пара · Шепеть И.П. · группы: О-ИксМ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:f67c24734cdaad541bed@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T083000
+DTEND;TZID=Europe/Moscow:20261225T100500
+SUMMARY:зач.Основы научного эксперимента
+LOCATION:К-506
+DESCRIPTION:1 пара · Братченко Н.Ю. · группы: О-Р
+ т-241
+END:VEVENT
 END:VCALENDAR

@@ -617,4 +617,103 @@ SUMMARY:Современные проблемы науки и произв
 LOCATION:К-301
 DESCRIPTION:7 пара · Дрофа Е.А. · группы: О-МКИ-251
 END:VEVENT
+BEGIN:VEVENT
+UID:a74e1d5816dc774762ff@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T101500
+DTEND;TZID=Europe/Moscow:20261223T115000
+SUMMARY:Конструкторско-технологическая под
+ готовка производства (Лекция)
+LOCATION:К-503
+DESCRIPTION:2 пара · Дрофа Е.А. · группы: О-Ки-231
+END:VEVENT
+BEGIN:VEVENT
+UID:0335483fa0c02d3b3012@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T122000
+DTEND;TZID=Europe/Moscow:20261223T135500
+SUMMARY:зач.Конструктивное моделирование од
+ ежды
+LOCATION:В-301
+DESCRIPTION:3 пара · Дрофа Е.А. · группы: О-Ки-241
+END:VEVENT
+BEGIN:VEVENT
+UID:259051c99aec328d8b84@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T140500
+DTEND;TZID=Europe/Moscow:20261223T154000
+SUMMARY:зач.Основы подготовки диссертации
+LOCATION:К-609
+DESCRIPTION:4 пара · Дрофа Е.А. · группы: О-МКИ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:5a67c59085daeb97e0bd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T155000
+DTEND;TZID=Europe/Moscow:20261223T172500
+SUMMARY:зач.Теория решения изобретательских
+  задач
+LOCATION:К-609
+DESCRIPTION:5 пара · Дрофа Е.А. · группы: О-МКИ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:a363555123b4f44888cf@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T173500
+DTEND;TZID=Europe/Moscow:20261223T191000
+SUMMARY:зач.Современные проблемы науки и про
+ изводства изделий легкой промышленност
+ и
+LOCATION:К-609
+DESCRIPTION:6 пара · Дрофа Е.А. · группы: О-МКИ-251
+END:VEVENT
+BEGIN:VEVENT
+UID:29a283938f9d63fc4e5e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T140500
+DTEND;TZID=Europe/Moscow:20261224T154000
+SUMMARY:зач.Основы подготовки научной и учеб
+ ной литературы
+LOCATION:К-609
+DESCRIPTION:4 пара · Дрофа Е.А. · группы: О-МКИ-251
+END:VEVENT
+BEGIN:VEVENT
+UID:998644fc3706295830dc@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T155000
+DTEND;TZID=Europe/Moscow:20261224T172500
+SUMMARY:зач.Управление проектами
+LOCATION:К-609
+DESCRIPTION:5 пара · Дрофа Е.А. · группы: О-МКИ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:9aefb5931882fa79b01d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T101500
+DTEND;TZID=Europe/Moscow:20261225T115000
+SUMMARY:зач.Основы прикладной антропологии 
+ и биомеханики
+LOCATION:К-503
+DESCRIPTION:2 пара · Дрофа Е.А. · группы: О-Ки-251
+END:VEVENT
+BEGIN:VEVENT
+UID:5c3fe083bf37fe417f02@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T122000
+DTEND;TZID=Europe/Moscow:20261225T135500
+SUMMARY:зач.Конструкторско-технологическая 
+ подготовка производства
+LOCATION:К-503
+DESCRIPTION:3 пара · Дрофа Е.А. · группы: О-Ки-231
+END:VEVENT
+BEGIN:VEVENT
+UID:9380f49daae8e5b8c670@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T140500
+DTEND;TZID=Europe/Moscow:20261225T154000
+SUMMARY:зач.Проектирование одежды на основе 
+ объемных композиционных материалов
+LOCATION:В-301
+DESCRIPTION:4 пара · Дрофа Е.А. · группы: О-МКИ-251
+END:VEVENT
 END:VCALENDAR

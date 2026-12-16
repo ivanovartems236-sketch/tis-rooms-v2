@@ -86,4 +86,69 @@ LOCATION:К-122
 DESCRIPTION:3 пара · Фурсов В.А. · группы: О-МСТ-25
  1
 END:VEVENT
+BEGIN:VEVENT
+UID:613b30500cc1891db3fa@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T155000
+DTEND;TZID=Europe/Moscow:20261221T172500
+SUMMARY:зач.Технологии профессиональных ком
+ муникаций в сервисе
+LOCATION:К-122
+DESCRIPTION:5 пара · Чимонина И.В. · группы: О-МС
+ Э-261
+END:VEVENT
+BEGIN:VEVENT
+UID:1b8ed18102c4eb837ea4@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T173500
+DTEND;TZID=Europe/Moscow:20261221T191000
+SUMMARY:зач.Управление проектами
+LOCATION:К-122
+DESCRIPTION:6 пара · Лазарева Н.В. · группы: О-МС
+ Э-261
+END:VEVENT
+BEGIN:VEVENT
+UID:22a5b12e0c04d94195e9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T155000
+DTEND;TZID=Europe/Moscow:20261222T172500
+SUMMARY:зач.Современные подходы к организац
+ ионно- управленческой деятельности
+LOCATION:К-122
+DESCRIPTION:5 пара · Чимонина И.В. · группы: О-МС
+ Э-261
+END:VEVENT
+BEGIN:VEVENT
+UID:99c06e6893e95a61bd99@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T173500
+DTEND;TZID=Europe/Moscow:20261222T191000
+SUMMARY:зач.Энергосбережение и энергоаудит 
+ предприятий и организаций
+LOCATION:К-122
+DESCRIPTION:6 пара · Лазарева Н.В. · группы: О-МС
+ Э-261
+END:VEVENT
+BEGIN:VEVENT
+UID:7455e6294656a52daec5@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T155000
+DTEND;TZID=Europe/Moscow:20261223T172500
+SUMMARY:зач.Управление системами энергообес
+ печения хозяйствующих субъектов
+LOCATION:К-122
+DESCRIPTION:5 пара · Фурсов В.А. · группы: О-МСЭ-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:822475743832f7e6f047@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T155000
+DTEND;TZID=Europe/Moscow:20261224T172500
+SUMMARY:зач.Теория решения изобретательских
+  задач
+LOCATION:К-122
+DESCRIPTION:5 пара · Фурсов В.А. · группы: О-МСЭ-26
+ 1
+END:VEVENT
 END:VCALENDAR

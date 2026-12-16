@@ -174,4 +174,48 @@ LOCATION:К-301
 DESCRIPTION:4 пара · Смирнова Н.Г. · группы: О-МК
  И-261
 END:VEVENT
+BEGIN:VEVENT
+UID:01bb30e630bf3d455c18@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T122000
+DTEND;TZID=Europe/Moscow:20261221T135500
+SUMMARY:Практикум по коммуникативной компет
+ ентности (Практика)
+LOCATION:К-306
+DESCRIPTION:3 пара · Смирнова Н.Г. · группы: О-Тб-
+ 261
+END:VEVENT
+BEGIN:VEVENT
+UID:6cc663353446b486661b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T122000
+DTEND;TZID=Europe/Moscow:20261222T135500
+SUMMARY:зач.История России
+LOCATION:К-504
+DESCRIPTION:3 пара · Смирнова Н.Г. · группы: О-Ик
+ сМ-261\, О-ИстТ-261\, О-Ки-261\, О-Рт-261\, О-Ст-261\, О-
+ Тб-261\, О-Тм-261
+END:VEVENT
+BEGIN:VEVENT
+UID:41931b3458bfd5e5cfbd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T140500
+DTEND;TZID=Europe/Moscow:20261222T154000
+SUMMARY:зач.Профессиональная коммуникация н
+ а иностранном языке
+LOCATION:К-301
+DESCRIPTION:4 пара · Смирнова Н.Г. · группы: О-МК
+ И-261
+END:VEVENT
+BEGIN:VEVENT
+UID:ac47255676e4ded9c8c0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T122000
+DTEND;TZID=Europe/Moscow:20261224T135500
+SUMMARY:зач.Практикум по коммуникативной ко
+ мпетентности
+LOCATION:К-306
+DESCRIPTION:3 пара · Смирнова Н.Г. · группы: О-Тб-
+ 261
+END:VEVENT
 END:VCALENDAR

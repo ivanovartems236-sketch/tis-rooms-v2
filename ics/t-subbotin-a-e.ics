@@ -156,4 +156,15 @@ LOCATION:К-205
 DESCRIPTION:6 пара · Субботин А.Е. / Семенова Л.В.
   · группы: О-МСЭ-251
 END:VEVENT
+BEGIN:VEVENT
+UID:415ee404335ec851c1dd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T083000
+DTEND;TZID=Europe/Moscow:20261224T100500
+SUMMARY:Основы предпринимательской деятель
+ ности (Практика)
+LOCATION:К-204
+DESCRIPTION:1 пара · Субботин А.Е. · группы: О-Ст-
+ 261
+END:VEVENT
 END:VCALENDAR

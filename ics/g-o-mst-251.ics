@@ -336,4 +336,27 @@ LOCATION:К-208
 DESCRIPTION:6 пара · Фурсов В.А. · группы: О-МСТ-25
  1
 END:VEVENT
+BEGIN:VEVENT
+UID:0e21face9d529cd86f67@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T122000
+DTEND;TZID=Europe/Moscow:20261222T135500
+SUMMARY:зчО.Менеджмент автотранспортных и с
+ ервисных предприятий
+LOCATION:К-204
+DESCRIPTION:3 пара · Семенова Л.В. · группы: О-МС
+ Т-251
+END:VEVENT
+BEGIN:VEVENT
+UID:f093d74f7484ecee1c72@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T140500
+DTEND;TZID=Europe/Moscow:20261225T154000
+SUMMARY:зач.Современные технологии повышени
+ я работоспособности и восстановления де
+ талей автомобилей
+LOCATION:К-201
+DESCRIPTION:4 пара · Фурсов В.А. · группы: О-МСТ-25
+ 1
+END:VEVENT
 END:VCALENDAR

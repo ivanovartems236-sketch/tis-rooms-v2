@@ -312,4 +312,80 @@ LOCATION:К-201
 DESCRIPTION:7 пара · Фурсов В.А. · группы: О-МСЭ-26
  1
 END:VEVENT
+BEGIN:VEVENT
+UID:8704444007f8b66ecda7@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T155000
+DTEND;TZID=Europe/Moscow:20261221T172500
+SUMMARY:зач.Технологии профессиональных ком
+ муникаций в сервисе
+LOCATION:К-122
+DESCRIPTION:5 пара · Чимонина И.В. · группы: О-МС
+ Э-261
+END:VEVENT
+BEGIN:VEVENT
+UID:f01825fd3f572472572b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T173500
+DTEND;TZID=Europe/Moscow:20261221T191000
+SUMMARY:зач.Управление проектами
+LOCATION:К-122
+DESCRIPTION:6 пара · Лазарева Н.В. · группы: О-МС
+ Э-261
+END:VEVENT
+BEGIN:VEVENT
+UID:34c722d028454c27bbba@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T155000
+DTEND;TZID=Europe/Moscow:20261222T172500
+SUMMARY:зач.Современные подходы к организац
+ ионно- управленческой деятельности
+LOCATION:К-122
+DESCRIPTION:5 пара · Чимонина И.В. · группы: О-МС
+ Э-261
+END:VEVENT
+BEGIN:VEVENT
+UID:9bcf931728a95cf3b722@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T173500
+DTEND;TZID=Europe/Moscow:20261222T191000
+SUMMARY:зач.Энергосбережение и энергоаудит 
+ предприятий и организаций
+LOCATION:К-122
+DESCRIPTION:6 пара · Лазарева Н.В. · группы: О-МС
+ Э-261
+END:VEVENT
+BEGIN:VEVENT
+UID:c72cc197f3cfd7e65c08@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T155000
+DTEND;TZID=Europe/Moscow:20261223T172500
+SUMMARY:зач.Управление системами энергообес
+ печения хозяйствующих субъектов
+LOCATION:К-122
+DESCRIPTION:5 пара · Фурсов В.А. · группы: О-МСЭ-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f6f461aa3ef2d5d93553@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T155000
+DTEND;TZID=Europe/Moscow:20261224T172500
+SUMMARY:зач.Теория решения изобретательских
+  задач
+LOCATION:К-122
+DESCRIPTION:5 пара · Фурсов В.А. · группы: О-МСЭ-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:77a07229ea53a468a7a6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T155000
+DTEND;TZID=Europe/Moscow:20261225T172500
+SUMMARY:зач.Профессиональная коммуникация н
+ а иностранном языке
+LOCATION:К-301
+DESCRIPTION:5 пара · Кудашина В.Л. · группы: О-МС
+ Э-261
+END:VEVENT
 END:VCALENDAR

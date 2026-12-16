@@ -276,4 +276,25 @@ LOCATION:К-205
 DESCRIPTION:5 пара · Макеенко И.П. · группы: О-МС
  Э-251
 END:VEVENT
+BEGIN:VEVENT
+UID:2fc28692b3e4fb310de9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T140500
+DTEND;TZID=Europe/Moscow:20261221T154000
+SUMMARY:зач.Теория и модели организации серв
+ иса энергетического оборудования
+LOCATION:К-201
+DESCRIPTION:4 пара · Фурсов В.А. · группы: О-МСЭ-25
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:4d81f0d1b8e9301aa39c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T140500
+DTEND;TZID=Europe/Moscow:20261222T154000
+SUMMARY:зчО.Энергоменеджмент
+LOCATION:К-204
+DESCRIPTION:4 пара · Семенова Л.В. · группы: О-МС
+ Э-251
+END:VEVENT
 END:VCALENDAR

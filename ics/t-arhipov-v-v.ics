@@ -218,16 +218,6 @@ DESCRIPTION:4 пара · Архипов В.В. · группы: О-Исп-
  9-251
 END:VEVENT
 BEGIN:VEVENT
-UID:0e083e346b970b11f133@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T122000
-DTEND;TZID=Europe/Moscow:20261217T135500
-SUMMARY:Базы данных (Лекция)
-LOCATION:В-201
-DESCRIPTION:3 пара · Архипов В.В. · группы: О-Тэи
- с-11-261
-END:VEVENT
-BEGIN:VEVENT
 UID:6ac1e7fe52840f8d30a1@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261218T083000
@@ -318,6 +308,16 @@ SUMMARY:Веб - программирование (Лекция)
 LOCATION:В-202
 DESCRIPTION:1 пара · Архипов В.В. · группы: О-Исп-
  11-241\, О-Исп-9-231\, ОЗ-Исп-11-231
+END:VEVENT
+BEGIN:VEVENT
+UID:c7085ada2d5df77a33c2@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T101500
+DTEND;TZID=Europe/Moscow:20261224T115000
+SUMMARY:Базы данных (Лекция)
+LOCATION:В-202
+DESCRIPTION:2 пара · Архипов В.В. · группы: О-Тэи
+ с-11-261
 END:VEVENT
 BEGIN:VEVENT
 UID:c812a792d0b6d0030eb6@tis-rooms

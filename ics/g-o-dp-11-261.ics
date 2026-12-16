@@ -545,36 +545,36 @@ DESCRIPTION:1 пара · Аверченко С.В. · группы: О-Д
  п-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:b0993d30e0ed20ccab36@tis-rooms
+UID:563a6b7c8c71a5e9798c@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261222T101500
 DTEND;TZID=Europe/Moscow:20261222T115000
-SUMMARY:зчО.История России
-LOCATION:К-107
-DESCRIPTION:2 пара · Варавина А.В. · группы: О-Дп-
- 11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:08615def012c7d9b0756@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T122000
-DTEND;TZID=Europe/Moscow:20261222T135500
 SUMMARY:Организация документооборота и доку
  ментирование управленческой деятельнос
  ти (Практика)
-LOCATION:К-107
-DESCRIPTION:3 пара · Аверченко С.В. · группы: О-Д
+LOCATION:К-406
+DESCRIPTION:2 пара · Аверченко С.В. · группы: О-Д
  п-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:59df617c2266a70bd707@tis-rooms
+UID:aa0e827f06d90a07fcbc@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T101500
+DTEND;TZID=Europe/Moscow:20261223T115000
+SUMMARY:Деловая культура (Практика)
+LOCATION:К-301
+DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
+ Дп-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:244b66d1c85953af6bc1@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261223T122000
 DTEND;TZID=Europe/Moscow:20261223T135500
-SUMMARY:Деловая культура (Практика)
-LOCATION:К-301
-DESCRIPTION:3 пара · Красникова А.Р. · группы: О-
- Дп-11-261
+SUMMARY:зчО.История России
+LOCATION:К-308
+DESCRIPTION:3 пара · Варавина А.В. · группы: О-Дп-
+ 11-261
 END:VEVENT
 BEGIN:VEVENT
 UID:877f75642bbf3c01ffd1@tis-rooms

@@ -354,17 +354,6 @@ DESCRIPTION:5 пара · Литвин Д.Б. · группы: О-ИксМ-
  251\, О-ИстТ-251\, О-Рт-251
 END:VEVENT
 BEGIN:VEVENT
-UID:1112d2556d5bd4ef2201@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T083000
-DTEND;TZID=Europe/Moscow:20261216T100500
-SUMMARY:Архитектура аппаратных средств и ос
- новы сетевых технологий (Практика)
-LOCATION:К-408
-DESCRIPTION:1 пара · Анкудинов К.А. · группы: О-Т
- эис-11-261
-END:VEVENT
-BEGIN:VEVENT
 UID:3cd7104b3ff2fc9e9f97@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261216T101500
@@ -416,6 +405,17 @@ DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-Т
  эис-11-261
 END:VEVENT
 BEGIN:VEVENT
+UID:9169a24896af59e0a771@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T122000
+DTEND;TZID=Europe/Moscow:20261217T135500
+SUMMARY:Архитектура аппаратных средств и ос
+ новы сетевых технологий (Практика)
+LOCATION:К-408
+DESCRIPTION:3 пара · Анкудинов К.А. · группы: О-Т
+ эис-11-261
+END:VEVENT
+BEGIN:VEVENT
 UID:f6bb61c362f0f00bf781@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261218T083000
@@ -457,6 +457,27 @@ DESCRIPTION:1 пара · Анкудинов К.А. · группы: О-Т
  эис-11-261
 END:VEVENT
 BEGIN:VEVENT
+UID:7abbf726a0c770bfcc87@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T101500
+DTEND;TZID=Europe/Moscow:20261222T115000
+SUMMARY:Информатика (Лекция)
+LOCATION:К-408
+DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-О
+ дл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:a1b257f4d35dabede5bd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T101500
+DTEND;TZID=Europe/Moscow:20261224T115000
+SUMMARY:зач.Методы и средства проектировани
+ я информационных систем и технологий
+LOCATION:К-408
+DESCRIPTION:2 пара · Орлова А.Ю. · группы: О-ИстТ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
 UID:9fecd67441c15de8da6c@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261225T083000
@@ -465,6 +486,6 @@ SUMMARY:экз."Экзамен по модулю ""Разработка\,
  администрирование и защита баз данных"""
 LOCATION:К-408
 DESCRIPTION:1 пара · Архипов В.В.\, Следский А.А. 
- · группы: О-Исп-9-241
+ · группы: О-Исп-11-251\, О-Исп-9-241
 END:VEVENT
 END:VCALENDAR

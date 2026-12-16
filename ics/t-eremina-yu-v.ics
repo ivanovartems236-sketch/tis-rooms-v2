@@ -222,4 +222,34 @@ LOCATION:К-301
 DESCRIPTION:3 пара · Еремина Ю.В. · группы: О-Тм-26
  1
 END:VEVENT
+BEGIN:VEVENT
+UID:84f228229be9fcae7ad4@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T122000
+DTEND;TZID=Europe/Moscow:20261221T135500
+SUMMARY:зач.Основы инженерного творчества
+LOCATION:К-301
+DESCRIPTION:3 пара · Еремина Ю.В. · группы: О-Тм-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:003f3691da1b1a769afe@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T101500
+DTEND;TZID=Europe/Moscow:20261223T115000
+SUMMARY:Архитектоника объемных форм (Лекция)
+LOCATION:В-301
+DESCRIPTION:2 пара · Еремина Ю.В. · группы: О-Ки-25
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:c021833f208c65d0e579@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T101500
+DTEND;TZID=Europe/Moscow:20261224T115000
+SUMMARY:зач.Архитектоника объемных форм
+LOCATION:В-301
+DESCRIPTION:2 пара · Еремина Ю.В. · группы: О-Ки-25
+ 1
+END:VEVENT
 END:VCALENDAR

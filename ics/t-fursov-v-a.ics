@@ -683,4 +683,84 @@ LOCATION:К-208
 DESCRIPTION:6 пара · Фурсов В.А. · группы: О-МСТ-25
  1
 END:VEVENT
+BEGIN:VEVENT
+UID:0164adbc364101c5ac27@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T140500
+DTEND;TZID=Europe/Moscow:20261221T154000
+SUMMARY:зач.Теория и модели организации серв
+ иса энергетического оборудования
+LOCATION:К-201
+DESCRIPTION:4 пара · Фурсов В.А. · группы: О-МСЭ-25
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:9e5003124de4565dd70a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T155000
+DTEND;TZID=Europe/Moscow:20261221T172500
+SUMMARY:зач.Современные проблемы и направле
+ ния развития технической эксплуатации а
+ втомобилей
+LOCATION:К-201
+DESCRIPTION:5 пара · Фурсов В.А. · группы: О-МСТ-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:0f38d4ed639f05faa3a8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T173500
+DTEND;TZID=Europe/Moscow:20261221T191000
+SUMMARY:зач.Теория решения изобретательских
+  задач
+LOCATION:К-201
+DESCRIPTION:6 пара · Фурсов В.А. · группы: О-МСТ-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:526f346a9ad43edba921@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T155000
+DTEND;TZID=Europe/Moscow:20261223T172500
+SUMMARY:зач.Управление системами энергообес
+ печения хозяйствующих субъектов
+LOCATION:К-122
+DESCRIPTION:5 пара · Фурсов В.А. · группы: О-МСЭ-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:e21b04c78d855c8c37ee@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T155000
+DTEND;TZID=Europe/Moscow:20261224T172500
+SUMMARY:зач.Теория решения изобретательских
+  задач
+LOCATION:К-122
+DESCRIPTION:5 пара · Фурсов В.А. · группы: О-МСЭ-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:57ed4b2d8242b9000338@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T140500
+DTEND;TZID=Europe/Moscow:20261225T154000
+SUMMARY:зач.Современные технологии повышени
+ я работоспособности и восстановления де
+ талей автомобилей
+LOCATION:К-201
+DESCRIPTION:4 пара · Фурсов В.А. · группы: О-МСТ-25
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f86a9333cfd76b8fabaf@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T155000
+DTEND;TZID=Europe/Moscow:20261225T172500
+SUMMARY:зач.Расчет и проектирование инфраст
+ руктуры предприятий автомобильного сер
+ виса
+LOCATION:К-201
+DESCRIPTION:5 пара · Фурсов В.А. · группы: О-МСТ-26
+ 1
+END:VEVENT
 END:VCALENDAR

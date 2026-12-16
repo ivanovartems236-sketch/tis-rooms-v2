@@ -128,8 +128,41 @@ DTSTART;TZID=Europe/Moscow:20261221T122000
 DTEND;TZID=Europe/Moscow:20261221T135500
 SUMMARY:экз.Обеспечение качества функционир
  ования компьютерных систем
-LOCATION:К-501
+LOCATION:К-502
 DESCRIPTION:3 пара · Орлова А.Ю. · группы: О-Исп-11
- -251\, О-Исп-9-241
+ -251
+END:VEVENT
+BEGIN:VEVENT
+UID:91926cae23e2b64897b2@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T122000
+DTEND;TZID=Europe/Moscow:20261221T135500
+SUMMARY:экз.Обеспечение качества функционир
+ ования компьютерных систем
+LOCATION:К-501
+DESCRIPTION:3 пара · Орлова А.Ю. · группы: О-Исп-9-
+ 241
+END:VEVENT
+BEGIN:VEVENT
+UID:edd55093f9897c8381d6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T101500
+DTEND;TZID=Europe/Moscow:20261224T115000
+SUMMARY:зач.Методы и средства проектировани
+ я информационных систем и технологий
+LOCATION:К-408
+DESCRIPTION:2 пара · Орлова А.Ю. · группы: О-ИстТ-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:4b5f1f4ed41e77901015@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T101500
+DTEND;TZID=Europe/Moscow:20261225T115000
+SUMMARY:зач.Модели и методы поддержки принят
+ ия решений
+LOCATION:К-401
+DESCRIPTION:2 пара · Орлова А.Ю. · группы: ОЗ-МИС
+ Т-251
 END:VEVENT
 END:VCALENDAR

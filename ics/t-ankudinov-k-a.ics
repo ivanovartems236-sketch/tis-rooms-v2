@@ -114,17 +114,6 @@ DESCRIPTION:1 пара · Анкудинов К.А. · группы: О-И
  сп-9-251\, О-Тэис-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:e0d0ac55ebede34c46be@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T083000
-DTEND;TZID=Europe/Moscow:20261216T100500
-SUMMARY:Архитектура аппаратных средств и ос
- новы сетевых технологий (Практика)
-LOCATION:К-408
-DESCRIPTION:1 пара · Анкудинов К.А. · группы: О-Т
- эис-11-261
-END:VEVENT
-BEGIN:VEVENT
 UID:cea6f40214f8129c9083@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261216T101500
@@ -157,6 +146,17 @@ DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-Т
  эис-11-261
 END:VEVENT
 BEGIN:VEVENT
+UID:93ea39a64990c5aeceff@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T122000
+DTEND;TZID=Europe/Moscow:20261217T135500
+SUMMARY:Архитектура аппаратных средств и ос
+ новы сетевых технологий (Практика)
+LOCATION:К-408
+DESCRIPTION:3 пара · Анкудинов К.А. · группы: О-Т
+ эис-11-261
+END:VEVENT
+BEGIN:VEVENT
 UID:7e54c6a8d770961b1e44@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261221T083000
@@ -183,7 +183,7 @@ DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261222T101500
 DTEND;TZID=Europe/Moscow:20261222T115000
 SUMMARY:Информатика (Лекция)
-LOCATION:В-202
+LOCATION:К-408
 DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-О
  дл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT

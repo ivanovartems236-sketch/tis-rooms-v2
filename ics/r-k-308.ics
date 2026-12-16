@@ -494,24 +494,34 @@ DESCRIPTION:1 пара · Тишук О.Ю. · группы: О-Одл-9-26
  1\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 BEGIN:VEVENT
-UID:f6ac9f38af045dab8654@tis-rooms
+UID:7bb383f7a9618d270568@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261223T083000
 DTEND;TZID=Europe/Moscow:20261223T100500
-SUMMARY:Математика (Лекция)
+SUMMARY:Литература (Лекция)
 LOCATION:К-308
-DESCRIPTION:1 пара · Тишук О.Ю. · группы: О-Одл-9-26
- 1\, О-Тэис-9-261\, О-Эбу-9-261
+DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
+ Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 BEGIN:VEVENT
-UID:95c9aaf662d36228f7ee@tis-rooms
+UID:e7adbd1df7145332e7a0@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261223T101500
 DTEND;TZID=Europe/Moscow:20261223T115000
-SUMMARY:Литература (Лекция)
+SUMMARY:Математика (Лекция)
 LOCATION:К-308
-DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
- Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+DESCRIPTION:2 пара · Тишук О.Ю. · группы: О-Одл-9-26
+ 1\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:e1c5cc45f7b14238bae5@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T122000
+DTEND;TZID=Europe/Moscow:20261223T135500
+SUMMARY:зчО.История России
+LOCATION:К-308
+DESCRIPTION:3 пара · Варавина А.В. · группы: О-Дп-
+ 11-261\, О-Тэис-11-261
 END:VEVENT
 BEGIN:VEVENT
 UID:d868d010195760166784@tis-rooms

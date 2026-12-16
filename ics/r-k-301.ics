@@ -590,13 +590,45 @@ LOCATION:К-301
 DESCRIPTION:7 пара · Дрофа Е.А. · группы: О-МКИ-251
 END:VEVENT
 BEGIN:VEVENT
-UID:d797bd49590dbed3697a@tis-rooms
+UID:413216f98ac0e4573c53@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T122000
-DTEND;TZID=Europe/Moscow:20261223T135500
+DTSTART;TZID=Europe/Moscow:20261221T122000
+DTEND;TZID=Europe/Moscow:20261221T135500
+SUMMARY:зач.Основы инженерного творчества
+LOCATION:К-301
+DESCRIPTION:3 пара · Еремина Ю.В. · группы: О-Тм-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:d36cd08d461f70814c30@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T140500
+DTEND;TZID=Europe/Moscow:20261222T154000
+SUMMARY:зач.Профессиональная коммуникация н
+ а иностранном языке
+LOCATION:К-301
+DESCRIPTION:4 пара · Смирнова Н.Г. · группы: О-МК
+ И-261
+END:VEVENT
+BEGIN:VEVENT
+UID:e5cb275544114e052c24@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T155000
+DTEND;TZID=Europe/Moscow:20261222T172500
+SUMMARY:зач.Профессиональная коммуникация н
+ а иностранном языке
+LOCATION:К-301
+DESCRIPTION:5 пара · Кудашина В.Л. · группы: О-МС
+ Т-261
+END:VEVENT
+BEGIN:VEVENT
+UID:b9d51121c37db2168b78@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T101500
+DTEND;TZID=Europe/Moscow:20261223T115000
 SUMMARY:Деловая культура (Практика)
 LOCATION:К-301
-DESCRIPTION:3 пара · Красникова А.Р. · группы: О-
+DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
  Дп-11-261
 END:VEVENT
 BEGIN:VEVENT
@@ -620,5 +652,38 @@ SUMMARY:зчО.Дискретная математика с элемент
 LOCATION:К-301
 DESCRIPTION:2 пара · Хачатурян Р.Е. · группы: О-И
  сп-9-251
+END:VEVENT
+BEGIN:VEVENT
+UID:23af0e7a109e890768fc@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T083000
+DTEND;TZID=Europe/Moscow:20261225T100500
+SUMMARY:Концепции современного естествозна
+ ния (Практика)
+LOCATION:К-301
+DESCRIPTION:1 пара · Левшенков В.Н. · группы: О-С
+ т-261
+END:VEVENT
+BEGIN:VEVENT
+UID:14bc1e0b9346f590bf9c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T101500
+DTEND;TZID=Europe/Moscow:20261225T115000
+SUMMARY:зчО.Концепции современного естество
+ знания
+LOCATION:К-301
+DESCRIPTION:2 пара · Левшенков В.Н. · группы: О-С
+ т-261
+END:VEVENT
+BEGIN:VEVENT
+UID:cdf221e92eb2e560f399@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T155000
+DTEND;TZID=Europe/Moscow:20261225T172500
+SUMMARY:зач.Профессиональная коммуникация н
+ а иностранном языке
+LOCATION:К-301
+DESCRIPTION:5 пара · Кудашина В.Л. · группы: О-МС
+ Э-261
 END:VEVENT
 END:VCALENDAR

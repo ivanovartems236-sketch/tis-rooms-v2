@@ -577,29 +577,29 @@ DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261222T101500
 DTEND;TZID=Europe/Moscow:20261222T115000
 SUMMARY:Информатика (Лекция)
-LOCATION:В-202
+LOCATION:К-408
 DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-О
  дл-9-261
 END:VEVENT
 BEGIN:VEVENT
-UID:f235a35ec57ed1d68cf0@tis-rooms
+UID:b1b97860cb36cf842934@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261223T083000
 DTEND;TZID=Europe/Moscow:20261223T100500
-SUMMARY:Математика (Лекция)
+SUMMARY:Литература (Лекция)
 LOCATION:К-308
-DESCRIPTION:1 пара · Тишук О.Ю. · группы: О-Одл-9-26
- 1
+DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
+ Одл-9-261
 END:VEVENT
 BEGIN:VEVENT
-UID:5cb427b4eee1f2032ac0@tis-rooms
+UID:b3e604366b10f140fea0@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261223T101500
 DTEND;TZID=Europe/Moscow:20261223T115000
-SUMMARY:Литература (Лекция)
+SUMMARY:Математика (Лекция)
 LOCATION:К-308
-DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
- Одл-9-261
+DESCRIPTION:2 пара · Тишук О.Ю. · группы: О-Одл-9-26
+ 1
 END:VEVENT
 BEGIN:VEVENT
 UID:5da08cca1f225597d1c0@tis-rooms

@@ -36,19 +36,8 @@ DTSTART;TZID=Europe/Moscow:20261225T083000
 DTEND;TZID=Europe/Moscow:20261225T100500
 SUMMARY:экз."Экзамен по модулю ""Разработка\, 
  администрирование и защита баз данных"""
-LOCATION:К-501
-DESCRIPTION:1 пара · Архипов В.В.\, Следский А.А. 
- · группы: О-Исп-11-251
-END:VEVENT
-BEGIN:VEVENT
-UID:643346c87134ae78ad39@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261225T083000
-DTEND;TZID=Europe/Moscow:20261225T100500
-SUMMARY:экз."Экзамен по модулю ""Разработка\, 
- администрирование и защита баз данных"""
 LOCATION:К-408
 DESCRIPTION:1 пара · Архипов В.В.\, Следский А.А. 
- · группы: О-Исп-9-241
+ · группы: О-Исп-11-251\, О-Исп-9-241
 END:VEVENT
 END:VCALENDAR

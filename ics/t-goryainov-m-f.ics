@@ -189,4 +189,25 @@ LOCATION:К-413
 DESCRIPTION:5 пара · Горяинов М.Ф. · группы: ОЗ-И
  ксМ-241
 END:VEVENT
+BEGIN:VEVENT
+UID:89b6e5f9b9fd6b27e009@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261226T083000
+DTEND;TZID=Europe/Moscow:20261226T100500
+SUMMARY:зчО.Метрология и радиоизмерения
+LOCATION:К-413
+DESCRIPTION:1 пара · Горяинов М.Ф. · группы: О-Рт-
+ 251
+END:VEVENT
+BEGIN:VEVENT
+UID:4a65e78895a0d63d6566@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261226T101500
+DTEND;TZID=Europe/Moscow:20261226T115000
+SUMMARY:зач.Основы автомобильной электроник
+ и
+LOCATION:К-413
+DESCRIPTION:2 пара · Горяинов М.Ф. · группы: О-Рт-
+ 241
+END:VEVENT
 END:VCALENDAR

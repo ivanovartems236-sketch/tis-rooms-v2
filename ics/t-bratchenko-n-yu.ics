@@ -187,4 +187,37 @@ LOCATION:К-506
 DESCRIPTION:3 пара · Братченко Н.Ю. · группы: О-Р
  т-231
 END:VEVENT
+BEGIN:VEVENT
+UID:e41eeb9c403d97cb8b9b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T083000
+DTEND;TZID=Europe/Moscow:20261225T100500
+SUMMARY:зач.Основы научного эксперимента
+LOCATION:К-506
+DESCRIPTION:1 пара · Братченко Н.Ю. · группы: О-Р
+ т-241
+END:VEVENT
+BEGIN:VEVENT
+UID:ab04a5ffd4f768b90475@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T101500
+DTEND;TZID=Europe/Moscow:20261225T115000
+SUMMARY:зач.Основы компьютерного проектиров
+ ания сетей и средств инфокоммуникаций
+LOCATION:К-413
+DESCRIPTION:2 пара · Братченко Н.Ю. · группы: О-И
+ ксМ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:3f58d92e00773a74de2a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T122000
+DTEND;TZID=Europe/Moscow:20261225T135500
+SUMMARY:зчО.Стандартизация\, сертификация и 
+ управление качеством радиотехнических 
+ систем
+LOCATION:К-413
+DESCRIPTION:3 пара · Братченко Н.Ю. · группы: О-Р
+ т-231
+END:VEVENT
 END:VCALENDAR

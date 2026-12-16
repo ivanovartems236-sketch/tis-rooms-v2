@@ -301,4 +301,24 @@ SUMMARY:Радиоматериалы и радиокомпоненты (Л
 LOCATION:К-408
 DESCRIPTION:2 пара · Дюдюн Д.Е. · группы: О-Рт-251
 END:VEVENT
+BEGIN:VEVENT
+UID:cb89bcd802ef7259667a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T083000
+DTEND;TZID=Europe/Moscow:20261221T100500
+SUMMARY:зач.Радиоматериалы и радиокомпонент
+ ы
+LOCATION:К-506
+DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: О-Рт-251
+END:VEVENT
+BEGIN:VEVENT
+UID:3fef5d4043edc5906100@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T083000
+DTEND;TZID=Europe/Moscow:20261222T100500
+SUMMARY:зач.Электропреобразовательные устр
+ ойства радиоэлектронных систем
+LOCATION:К-506
+DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: О-Рт-231
+END:VEVENT
 END:VCALENDAR

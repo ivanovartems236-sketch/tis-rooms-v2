@@ -299,18 +299,60 @@ DTEND;TZID=Europe/Moscow:20261221T135500
 SUMMARY:экз.Обеспечение качества функционир
  ования компьютерных систем
 LOCATION:К-501
-DESCRIPTION:3 пара · Орлова А.Ю. · группы: О-Исп-11
- -251\, О-Исп-9-241
+DESCRIPTION:3 пара · Орлова А.Ю. · группы: О-Исп-9-
+ 241
 END:VEVENT
 BEGIN:VEVENT
-UID:22c0e22a2f141f85a7c2@tis-rooms
+UID:b81331e7f76b2f5e10f2@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261225T083000
-DTEND;TZID=Europe/Moscow:20261225T100500
-SUMMARY:экз."Экзамен по модулю ""Разработка\, 
- администрирование и защита баз данных"""
+DTSTART;TZID=Europe/Moscow:20261221T122000
+DTEND;TZID=Europe/Moscow:20261221T135500
+SUMMARY:зчО.Основы проектной деятельности
 LOCATION:К-501
-DESCRIPTION:1 пара · Архипов В.В.\, Следский А.А. 
- · группы: О-Исп-11-251
+DESCRIPTION:3 пара · Черепов П.В. · группы: О-Ист
+ Т-261
+END:VEVENT
+BEGIN:VEVENT
+UID:68f1cc254a36732a0283@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T101500
+DTEND;TZID=Europe/Moscow:20261222T115000
+SUMMARY:зач.Инфокоммуникационные системы и 
+ сети
+LOCATION:К-501
+DESCRIPTION:2 пара · Шепеть И.П. · группы: О-ИстТ-
+ 241
+END:VEVENT
+BEGIN:VEVENT
+UID:cf384f622b41ec9556ae@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T101500
+DTEND;TZID=Europe/Moscow:20261223T115000
+SUMMARY:зач.Системы искусственного интеллек
+ та
+LOCATION:К-501
+DESCRIPTION:2 пара · Черепов П.В. · группы: О-Икс
+ М-231\, О-ИстТ-231\, О-Рт-231
+END:VEVENT
+BEGIN:VEVENT
+UID:fd4494cf4eaffc407d17@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T140500
+DTEND;TZID=Europe/Moscow:20261224T154000
+SUMMARY:зач.Модели и методы интеллектуально
+ го анализа данных
+LOCATION:К-501
+DESCRIPTION:4 пара · Черепов П.В. · группы: ОЗ-МИ
+ СТ-251
+END:VEVENT
+BEGIN:VEVENT
+UID:2d7961ed47744181a211@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T101500
+DTEND;TZID=Europe/Moscow:20261225T115000
+SUMMARY:зач.Информатика
+LOCATION:К-501
+DESCRIPTION:2 пара · Саиег Т.Х. · группы: О-ИстТ-26
+ 1
 END:VEVENT
 END:VCALENDAR

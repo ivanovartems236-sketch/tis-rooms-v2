@@ -384,4 +384,37 @@ LOCATION:К-607
 DESCRIPTION:3 пара · Ламанов С.Г. / Фурсов В.А. · г
  руппы: О-Сж-231
 END:VEVENT
+BEGIN:VEVENT
+UID:b45dc7c78c4ec2ced2b9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T083000
+DTEND;TZID=Europe/Moscow:20261222T100500
+SUMMARY:зчО.Проектирование услуг на предпри
+ ятиях сервиса
+LOCATION:К-201
+DESCRIPTION:1 пара · Лазарева Н.В. · группы: О-Сж-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:7459f5ebce92c25f8f10@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T101500
+DTEND;TZID=Europe/Moscow:20261223T115000
+SUMMARY:зач.Энерго- и ресурсосбережение в си
+ стеме ЖКХ
+LOCATION:К-204
+DESCRIPTION:2 пара · Макеенко И.П. · группы: О-Сж-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:e85e7a9992eeddf26bb9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T101500
+DTEND;TZID=Europe/Moscow:20261225T115000
+SUMMARY:зач.Управление качеством услуг серв
+ иса
+LOCATION:К-204
+DESCRIPTION:2 пара · Семенова Л.В. · группы: О-Сж-
+ 231
+END:VEVENT
 END:VCALENDAR

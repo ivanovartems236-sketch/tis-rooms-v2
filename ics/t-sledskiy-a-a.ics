@@ -318,6 +318,28 @@ DESCRIPTION:3 пара · Следский А.А. · группы: О-Ис
  тТ-251
 END:VEVENT
 BEGIN:VEVENT
+UID:40c0234a9f83695a7040@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T083000
+DTEND;TZID=Europe/Moscow:20261221T100500
+SUMMARY:зач.Периферийное оборудование вычис
+ лительных систем
+LOCATION:К-502
+DESCRIPTION:1 пара · Следский А.А. · группы: О-Ис
+ тТ-231
+END:VEVENT
+BEGIN:VEVENT
+UID:9951add809909909c041@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T101500
+DTEND;TZID=Europe/Moscow:20261221T115000
+SUMMARY:зач.Системы поддержки принятия реше
+ ний
+LOCATION:К-502
+DESCRIPTION:2 пара · Следский А.А. · группы: О-Ис
+ тТ-231
+END:VEVENT
+BEGIN:VEVENT
 UID:dc16ae3485cbcb34690e@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261223T083000
@@ -327,5 +349,17 @@ SUMMARY:экз.Внедрение и поддержка компьютер
 LOCATION:К-502
 DESCRIPTION:1 пара · Следский А.А. · группы: О-Ис
  п-11-251\, О-Исп-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:395d8223108d32d5db81@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T101500
+DTEND;TZID=Europe/Moscow:20261224T115000
+SUMMARY:зач.Стандартизация\, сертификация и 
+ контроль качества информационных систе
+ м
+LOCATION:К-406
+DESCRIPTION:2 пара · Следский А.А. · группы: О-Ис
+ тТ-251
 END:VEVENT
 END:VCALENDAR

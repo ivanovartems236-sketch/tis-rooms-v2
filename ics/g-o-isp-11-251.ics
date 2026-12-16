@@ -56,7 +56,7 @@ DTSTART;TZID=Europe/Moscow:20261221T122000
 DTEND;TZID=Europe/Moscow:20261221T135500
 SUMMARY:экз.Обеспечение качества функционир
  ования компьютерных систем
-LOCATION:К-501
+LOCATION:К-502
 DESCRIPTION:3 пара · Орлова А.Ю. · группы: О-Исп-11
  -251
 END:VEVENT
@@ -88,7 +88,7 @@ DTSTART;TZID=Europe/Moscow:20261225T083000
 DTEND;TZID=Europe/Moscow:20261225T100500
 SUMMARY:экз."Экзамен по модулю ""Разработка\, 
  администрирование и защита баз данных"""
-LOCATION:К-501
+LOCATION:К-408
 DESCRIPTION:1 пара · Архипов В.В.\, Следский А.А. 
  · группы: О-Исп-11-251
 END:VEVENT

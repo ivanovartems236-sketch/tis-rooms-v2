@@ -441,4 +441,57 @@ LOCATION:К-602
 DESCRIPTION:3 пара · Лазарева Н.В. · группы: О-Ки-
  231
 END:VEVENT
+BEGIN:VEVENT
+UID:cbfe628312a242882b69@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T173500
+DTEND;TZID=Europe/Moscow:20261221T191000
+SUMMARY:зач.Управление проектами
+LOCATION:К-122
+DESCRIPTION:6 пара · Лазарева Н.В. · группы: О-МС
+ Э-261
+END:VEVENT
+BEGIN:VEVENT
+UID:afd952918a7099d28c78@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T083000
+DTEND;TZID=Europe/Moscow:20261222T100500
+SUMMARY:зчО.Проектирование услуг на предпри
+ ятиях сервиса
+LOCATION:К-201
+DESCRIPTION:1 пара · Лазарева Н.В. · группы: О-Сж-
+ 231\, О-Сп-231\, О-Ст-231
+END:VEVENT
+BEGIN:VEVENT
+UID:d5ae0b8c13bd0c4af1e0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T101500
+DTEND;TZID=Europe/Moscow:20261222T115000
+SUMMARY:зач.Основы брендинга и мерчандайзин
+ га
+LOCATION:К-204
+DESCRIPTION:2 пара · Лазарева Н.В. · группы: О-Ки-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:934fa479b32e53cb8acf@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T173500
+DTEND;TZID=Europe/Moscow:20261222T191000
+SUMMARY:зач.Энергосбережение и энергоаудит 
+ предприятий и организаций
+LOCATION:К-122
+DESCRIPTION:6 пара · Лазарева Н.В. · группы: О-МС
+ Э-261
+END:VEVENT
+BEGIN:VEVENT
+UID:9e9b411f8649710fceaf@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T173500
+DTEND;TZID=Europe/Moscow:20261223T191000
+SUMMARY:зач.Управление проектами
+LOCATION:К-201
+DESCRIPTION:6 пара · Лазарева Н.В. · группы: О-МС
+ Т-261
+END:VEVENT
 END:VCALENDAR
