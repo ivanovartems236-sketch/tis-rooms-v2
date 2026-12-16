@@ -17,17 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6c5d4c0e1dc9770a03a0@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261130T083000
-DTEND;TZID=Europe/Moscow:20261130T100500
-SUMMARY:ПП.01 Производственная практика "Разр
- аботка модулей программного обеспечени
- я для компьютерных систем"
-LOCATION:
-DESCRIPTION:1 пара ·  · группы: О-Исп-11-241
-END:VEVENT
-BEGIN:VEVENT
 UID:30fa8c920ecac841fb8e@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261207T083000

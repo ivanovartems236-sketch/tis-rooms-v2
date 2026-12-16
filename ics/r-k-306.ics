@@ -17,68 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bb9c93abd9aa5b63c300@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261201T083000
-DTEND;TZID=Europe/Moscow:20261201T100500
-SUMMARY:Элементы высшей математики (Лекция)
-LOCATION:К-306
-DESCRIPTION:1 пара · Хачатурян Р.Е. · группы: О-И
- сп-9-251
-END:VEVENT
-BEGIN:VEVENT
-UID:03d198b7ffc439f5d0ef@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261201T122000
-DTEND;TZID=Europe/Moscow:20261201T135500
-SUMMARY:зач.Особенности проектирования одеж
- ды по индивидуальным заказам
-LOCATION:К-306
-DESCRIPTION:3 пара · Приходченко О.В. · группы: З
- -Ки-231
-END:VEVENT
-BEGIN:VEVENT
-UID:bbe11d2fff453829c81f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261201T173500
-DTEND;TZID=Europe/Moscow:20261201T191000
-SUMMARY:Профессиональная коммуникация на ин
- остранном языке (Практика)
-LOCATION:К-306
-DESCRIPTION:6 пара · Кудашина В.Л. · группы: О-МС
- Т-261\, О-МСЭ-261
-END:VEVENT
-BEGIN:VEVENT
-UID:99f1a73fde8417cfc59d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261202T101500
-DTEND;TZID=Europe/Moscow:20261202T115000
-SUMMARY:Деловая культура (Практика)
-LOCATION:К-306
-DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
- Дп-11-261\, О-Тэис-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:f50d2396921ef03208ac@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261202T122000
-DTEND;TZID=Europe/Moscow:20261202T135500
-SUMMARY:Элементы высшей математики (Лекция)
-LOCATION:К-306
-DESCRIPTION:3 пара · Хачатурян Р.Е. · группы: О-И
- сп-9-251
-END:VEVENT
-BEGIN:VEVENT
-UID:299c47d4323fa141a9fa@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261203T101500
-DTEND;TZID=Europe/Moscow:20261203T115000
-SUMMARY:Психология общения (Лекция)
-LOCATION:К-306
-DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
- Исп-9-251
-END:VEVENT
-BEGIN:VEVENT
 UID:4a7c40fb7c2c999dee19@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261207T101500
