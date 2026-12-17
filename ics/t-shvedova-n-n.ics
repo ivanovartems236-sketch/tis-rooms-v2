@@ -117,8 +117,19 @@ DTSTART;TZID=Europe/Moscow:20261218T101500
 DTEND;TZID=Europe/Moscow:20261218T115000
 SUMMARY:Стратегический менеджмент (Лекция)
 LOCATION:К-107
-DESCRIPTION:2 пара · Шведова Н.Н. · группы: ОЗ-М-24
- 2
+DESCRIPTION:2 пара · Шведова Н.Н. · группы: ОЗ-М-23
+ 1\, ОЗ-М-242
+END:VEVENT
+BEGIN:VEVENT
+UID:20957327e1813699f3d8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T083000
+DTEND;TZID=Europe/Moscow:20261222T100500
+SUMMARY:зчО.Документирование управленческо
+ й деятельности
+LOCATION:К-217
+DESCRIPTION:1 пара · Шведова Н.Н. · группы: ОЗ-М-25
+ 1
 END:VEVENT
 BEGIN:VEVENT
 UID:5e944250f918c82d08de@tis-rooms
@@ -129,6 +140,36 @@ SUMMARY:зчО.Делопроизводство
 LOCATION:К-217
 DESCRIPTION:2 пара · Шведова Н.Н. · группы: О-Эбу-
  251
+END:VEVENT
+BEGIN:VEVENT
+UID:d5dcf9f40de9934136f5@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T101500
+DTEND;TZID=Europe/Moscow:20261223T115000
+SUMMARY:зчО.Делопроизводство
+LOCATION:К-107
+DESCRIPTION:2 пара · Шведова Н.Н. · группы: ОЗ-Эп
+ о-251
+END:VEVENT
+BEGIN:VEVENT
+UID:0e27a1bf132698ef55a5@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T122000
+DTEND;TZID=Europe/Moscow:20261223T135500
+SUMMARY:зчО.Основы проектной деятельности
+LOCATION:К-217
+DESCRIPTION:3 пара · Шведова Н.Н. · группы: ОЗ-М-26
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:b88a19af7ff979aae2fc@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T083000
+DTEND;TZID=Europe/Moscow:20261225T100500
+SUMMARY:зач.Налоги и налогообложение
+LOCATION:К-217
+DESCRIPTION:1 пара · Шведова Н.Н. · группы: ОЗ-Эб
+ у-242\, ОЗ-Эпо-242
 END:VEVENT
 BEGIN:VEVENT
 UID:d8701f9268c14ca845e9@tis-rooms
@@ -150,5 +191,15 @@ SUMMARY:зач.Теория экономического анализа
 LOCATION:К-107
 DESCRIPTION:3 пара · Шведова Н.Н. · группы: О-Эбу-
  251
+END:VEVENT
+BEGIN:VEVENT
+UID:20ad50f5b7c62732577b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T140500
+DTEND;TZID=Europe/Moscow:20261225T154000
+SUMMARY:зчО.Основы проектной деятельности
+LOCATION:К-217
+DESCRIPTION:4 пара · Шведова Н.Н. · группы: ОЗ-М-26
+ 1
 END:VEVENT
 END:VCALENDAR

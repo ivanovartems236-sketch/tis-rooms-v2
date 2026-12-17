@@ -36,7 +36,7 @@ DTEND;TZID=Europe/Moscow:20261208T154000
 SUMMARY:Барное дело (Лекция)
 LOCATION:К-201
 DESCRIPTION:4 пара · Чимонина И.В. · группы: О-Сп-
- 231
+ 231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:1408907e2cbe73840ed3@tis-rooms
@@ -48,7 +48,7 @@ SUMMARY:Безопасность\, санитария и гигиена п
  я)
 LOCATION:К-205
 DESCRIPTION:5 пара · Чимонина И.В. · группы: О-Сп-
- 231
+ 231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:f75d28d3bae4c03b56d9@tis-rooms
@@ -94,7 +94,7 @@ SUMMARY:Безопасность\, санитария и гигиена п
  ика)
 LOCATION:К-122
 DESCRIPTION:5 пара · Чимонина И.В. · группы: О-Сп-
- 231
+ 231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:17f54f32c595ca79d137@tis-rooms
@@ -115,7 +115,7 @@ DTEND;TZID=Europe/Moscow:20261210T115000
 SUMMARY:Барное дело (Практика)
 LOCATION:К-205
 DESCRIPTION:2 пара · Ядыкина Н.Д. / Чимонина И.В. 
- · группы: О-Сп-231
+ · группы: О-Сп-231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:d19b2d1df656a9ecbeba@tis-rooms
@@ -201,7 +201,7 @@ SUMMARY:Организация и технология специальны
  х видов питания (Лекция)
 LOCATION:К-201
 DESCRIPTION:4 пара · Чимонина И.В. · группы: О-Сп-
- 231
+ 231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:51297ed011e790257a93@tis-rooms
@@ -224,7 +224,7 @@ SUMMARY:Безопасность\, санитария и гигиена п
  я)
 LOCATION:К-208
 DESCRIPTION:2 пара · Чимонина И.В. · группы: О-Сп-
- 231
+ 231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:48d0759a2d252a9fcb05@tis-rooms
@@ -236,7 +236,7 @@ SUMMARY:Безопасность\, санитария и гигиена п
  ика)
 LOCATION:К-208
 DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Сп-
- 231
+ 231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:41e853c7d62b0a0cf2f3@tis-rooms
@@ -280,7 +280,7 @@ SUMMARY:Организация и технология специальны
  х видов питания (Практика)
 LOCATION:К-210
 DESCRIPTION:3 пара · Ядыкина Н.Д. / Чимонина И.В. 
- · группы: О-Сп-231
+ · группы: О-Сп-231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:22b860bc418d12aa91ed@tis-rooms
@@ -401,7 +401,7 @@ DTEND;TZID=Europe/Moscow:20261223T115000
 SUMMARY:зач.Барное дело
 LOCATION:К-201
 DESCRIPTION:2 пара · Чимонина И.В. · группы: О-Сп-
- 231
+ 231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:3d592c1d132fcc4f2b67@tis-rooms

@@ -116,4 +116,94 @@ SUMMARY:Организация предпринимательской де
 LOCATION:К-217
 DESCRIPTION:3 пара · Ионова А.Ч. · группы: ОЗ-М-252
 END:VEVENT
+BEGIN:VEVENT
+UID:007caa01ac83dd3ea787@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T101500
+DTEND;TZID=Europe/Moscow:20261221T115000
+SUMMARY:зчО.Организационное поведение
+LOCATION:В-301
+DESCRIPTION:2 пара · Зайченко И.А. · группы: ОЗ-М-
+ 252
+END:VEVENT
+BEGIN:VEVENT
+UID:e35ec7c0e9c13f9001a4@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T122000
+DTEND;TZID=Europe/Moscow:20261221T135500
+SUMMARY:зач.Мировая экономика и международн
+ ые экономические отношения
+LOCATION:В-301
+DESCRIPTION:3 пара · Ионова А.Ч. · группы: ОЗ-М-252
+END:VEVENT
+BEGIN:VEVENT
+UID:76956374b8f6267a2fbf@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T155000
+DTEND;TZID=Europe/Moscow:20261222T172500
+SUMMARY:зач.Этика профессиональной деятельн
+ ости
+LOCATION:К-210
+DESCRIPTION:5 пара · Зайченко И.А. · группы: ОЗ-М-
+ 252
+END:VEVENT
+BEGIN:VEVENT
+UID:ab39834a75ef7d080c00@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T101500
+DTEND;TZID=Europe/Moscow:20261223T115000
+SUMMARY:зач.Организация предпринимательско
+ й деятельности
+LOCATION:К-217
+DESCRIPTION:2 пара · Ионова А.Ч. · группы: ОЗ-М-252
+END:VEVENT
+BEGIN:VEVENT
+UID:d5d9fb2fad61fa281518@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T122000
+DTEND;TZID=Europe/Moscow:20261223T135500
+SUMMARY:зач.Общая физическая подготовка
+LOCATION:СЗ
+DESCRIPTION:3 пара · Петров О.П. · группы: ОЗ-М-252
+END:VEVENT
+BEGIN:VEVENT
+UID:9f84d1a8937f3f6a9e2f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T083000
+DTEND;TZID=Europe/Moscow:20261224T100500
+SUMMARY:Философия (Практика)
+LOCATION:К-504
+DESCRIPTION:1 пара · Герман Р.Э. · группы: ОЗ-М-252
+END:VEVENT
+BEGIN:VEVENT
+UID:08683502cacfdaeb1a93@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T101500
+DTEND;TZID=Europe/Moscow:20261225T115000
+SUMMARY:зчО.Статистика: теория статистики
+LOCATION:К-210
+DESCRIPTION:2 пара · Зайченко И.А. · группы: ОЗ-М-
+ 252
+END:VEVENT
+BEGIN:VEVENT
+UID:bafbf9f4c56ae8ec5428@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T122000
+DTEND;TZID=Europe/Moscow:20261225T135500
+SUMMARY:зач.Корпоративная социальная ответс
+ твенность
+LOCATION:К-210
+DESCRIPTION:3 пара · Зайченко И.А. · группы: ОЗ-М-
+ 252
+END:VEVENT
+BEGIN:VEVENT
+UID:01b31657252608fc1f2f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T140500
+DTEND;TZID=Europe/Moscow:20261225T154000
+SUMMARY:зач.Конфликтология
+LOCATION:К-210
+DESCRIPTION:4 пара · Зайченко И.А. · группы: ОЗ-М-
+ 252
+END:VEVENT
 END:VCALENDAR

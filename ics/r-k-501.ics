@@ -152,6 +152,39 @@ DESCRIPTION:2 пара · Черепов П.В. · группы: З-Икс
  Э-231
 END:VEVENT
 BEGIN:VEVENT
+UID:8e7e8070e91466b20d7b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T192000
+DTEND;TZID=Europe/Moscow:20261214T205500
+SUMMARY:Компьютерные технологии в науке (Лаб
+ .)
+LOCATION:К-501
+DESCRIPTION:7 пара · Черепов П.В. · группы: О-МЭ-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:7de1a9aafe5de182060e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T083000
+DTEND;TZID=Europe/Moscow:20261215T100500
+SUMMARY:зач.Модели и методы проектирования и
+ нформационных систем
+LOCATION:К-501
+DESCRIPTION:1 пара · Черепов П.В. · группы: О-МИС
+ Т-261\, ОЗ-МИСТ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:381ad384b3cc3ecb9550@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T140500
+DTEND;TZID=Europe/Moscow:20261215T154000
+SUMMARY:Математические модели информационн
+ ых процессов (Лаб.)
+LOCATION:К-501
+DESCRIPTION:4 пара · Янковец Ю.Г. / Саиег Т.Х. · гр
+ уппы: О-МИСТ-261
+END:VEVENT
+BEGIN:VEVENT
 UID:6a380d949ef37866c48e@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T155000
@@ -160,6 +193,16 @@ SUMMARY:Системная инженерия (Практика)
 LOCATION:К-501
 DESCRIPTION:5 пара · Шепеть И.П. · группы: ОЗ-МИС
  Т-251
+END:VEVENT
+BEGIN:VEVENT
+UID:d6f89225b4788e3cbefe@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T101500
+DTEND;TZID=Europe/Moscow:20261216T115000
+SUMMARY:зач.Управление проектами
+LOCATION:К-501
+DESCRIPTION:2 пара · Черепов П.В. · группы: О-МИС
+ Т-261\, ОЗ-МИСТ-261
 END:VEVENT
 BEGIN:VEVENT
 UID:3003bc29c009dcc81af5@tis-rooms
@@ -173,6 +216,17 @@ DESCRIPTION:3 пара · Черепов П.В. · группы: О-Ист
  Т-261\, ОЗ-ИстТ-261
 END:VEVENT
 BEGIN:VEVENT
+UID:296dc82da5baee919c2b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T173500
+DTEND;TZID=Europe/Moscow:20261216T191000
+SUMMARY:зач.Цифровые технологии в профессио
+ нальной деятельности
+LOCATION:К-501
+DESCRIPTION:6 пара · Черепов П.В. · группы: О-МЭ-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
 UID:b8fd1bfa6ea286c36451@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261218T140500
@@ -181,6 +235,16 @@ SUMMARY:Информационные технологии (Лекция)
 LOCATION:К-501
 DESCRIPTION:4 пара · Черепов П.В. · группы: О-Исп-
  9-251
+END:VEVENT
+BEGIN:VEVENT
+UID:c4cda59fc728dbbb1d8f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T101500
+DTEND;TZID=Europe/Moscow:20261221T115000
+SUMMARY:зач.Информатика
+LOCATION:К-501
+DESCRIPTION:2 пара · Саиег Т.Х. · группы: ОЗ-ИстТ-
+ 261
 END:VEVENT
 BEGIN:VEVENT
 UID:0bc50bdf5b5ba3a41a52@tis-rooms
@@ -201,7 +265,7 @@ DTEND;TZID=Europe/Moscow:20261221T135500
 SUMMARY:зчО.Основы проектной деятельности
 LOCATION:К-501
 DESCRIPTION:3 пара · Черепов П.В. · группы: О-Ист
- Т-261
+ Т-261\, ОЗ-ИстТ-261
 END:VEVENT
 BEGIN:VEVENT
 UID:68f1cc254a36732a0283@tis-rooms
@@ -223,7 +287,18 @@ SUMMARY:зач.Системы искусственного интеллек
  та
 LOCATION:К-501
 DESCRIPTION:2 пара · Черепов П.В. · группы: О-Икс
- М-231\, О-ИстТ-231\, О-Рт-231
+ М-231\, О-ИстТ-231\, О-Рт-231\, ОЗ-Рт-231
+END:VEVENT
+BEGIN:VEVENT
+UID:fec4f963ec0e173e0543@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T101500
+DTEND;TZID=Europe/Moscow:20261224T115000
+SUMMARY:зач.Теория информационных процессов
+  и систем
+LOCATION:К-501
+DESCRIPTION:2 пара · Черепов П.В. · группы: ОЗ-Ис
+ тТ-241
 END:VEVENT
 BEGIN:VEVENT
 UID:fd4494cf4eaffc407d17@tis-rooms

@@ -243,4 +243,108 @@ LOCATION:СЗ
 DESCRIPTION:2 пара · Петров О.П. · группы: ОЗ-Ист
  Т-261
 END:VEVENT
+BEGIN:VEVENT
+UID:71e444da0347ebdb3421@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T083000
+DTEND;TZID=Europe/Moscow:20261221T100500
+SUMMARY:Основы проектной деятельности (Прак
+ тика)
+LOCATION:К-406
+DESCRIPTION:1 пара · Колосова О.Ю. / Черепов П.В. 
+ · группы: ОЗ-ИстТ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:586a918aa26ca36393c9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T101500
+DTEND;TZID=Europe/Moscow:20261221T115000
+SUMMARY:зач.Информатика
+LOCATION:К-501
+DESCRIPTION:2 пара · Саиег Т.Х. · группы: ОЗ-ИстТ-
+ 261
+END:VEVENT
+BEGIN:VEVENT
+UID:47678647625ed06c9a85@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T122000
+DTEND;TZID=Europe/Moscow:20261221T135500
+SUMMARY:зчО.Основы проектной деятельности
+LOCATION:К-501
+DESCRIPTION:3 пара · Черепов П.В. · группы: ОЗ-Ис
+ тТ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:92cf0496974d605dc68a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T083000
+DTEND;TZID=Europe/Moscow:20261222T100500
+SUMMARY:Основы российской государственност
+ и (Лекция)
+LOCATION:К-121
+DESCRIPTION:1 пара · Герман Р.Э. · группы: ОЗ-Ист
+ Т-261
+END:VEVENT
+BEGIN:VEVENT
+UID:d1b8faa83c8a617ffd13@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T101500
+DTEND;TZID=Europe/Moscow:20261222T115000
+SUMMARY:Основы российской государственност
+ и (Практика)
+LOCATION:К-121
+DESCRIPTION:2 пара · Герман Р.Э. · группы: ОЗ-Ист
+ Т-261
+END:VEVENT
+BEGIN:VEVENT
+UID:e7c4fe562d233bbfbdfe@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T122000
+DTEND;TZID=Europe/Moscow:20261222T135500
+SUMMARY:зач.История России
+LOCATION:К-504
+DESCRIPTION:3 пара · Смирнова Н.Г. · группы: ОЗ-И
+ стТ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:dcc79b7cc273df7a3be3@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T083000
+DTEND;TZID=Europe/Moscow:20261223T100500
+SUMMARY:зач.Общая физическая подготовка
+LOCATION:СЗ
+DESCRIPTION:1 пара · Петров О.П. · группы: ОЗ-Ист
+ Т-261
+END:VEVENT
+BEGIN:VEVENT
+UID:c40de23340029ab41cf2@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T101500
+DTEND;TZID=Europe/Moscow:20261223T115000
+SUMMARY:зчО.Высшая математика
+LOCATION:К-121
+DESCRIPTION:2 пара · Хачатурян Р.Е. · группы: ОЗ-
+ ИстТ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:e2f7fb2c3371b95635e8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T101500
+DTEND;TZID=Europe/Moscow:20261224T115000
+SUMMARY:Основы российской государственност
+ и (Практика)
+LOCATION:К-121
+DESCRIPTION:2 пара · Герман Р.Э. · группы: ОЗ-Ист
+ Т-261
+END:VEVENT
+BEGIN:VEVENT
+UID:a527cbd14ec70d75e3f9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T122000
+DTEND;TZID=Europe/Moscow:20261224T135500
+SUMMARY:зач.Введение в профессию
+LOCATION:К-502
+DESCRIPTION:3 пара · Черепов П.В. · группы: ОЗ-Ис
+ тТ-261
+END:VEVENT
 END:VCALENDAR

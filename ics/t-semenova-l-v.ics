@@ -305,7 +305,19 @@ DTEND;TZID=Europe/Moscow:20261221T115000
 SUMMARY:зач.Маркетинг
 LOCATION:К-210
 DESCRIPTION:2 пара · Семенова Л.В. · группы: О-Эб
- у-251
+ у-251\, ОЗ-Эбу-252\, ОЗ-Эпо-251\, ОЗ-Эпо-252\, ОЗ-Эфк
+ -252
+END:VEVENT
+BEGIN:VEVENT
+UID:866ba011c586fb95bbda@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T101500
+DTEND;TZID=Europe/Moscow:20261222T115000
+SUMMARY:зач.Менеджмент и маркетинг на предпр
+ иятиях легкой промышленности
+LOCATION:К-201
+DESCRIPTION:2 пара · Семенова Л.В. · группы: ОЗ-К
+ и-241
 END:VEVENT
 BEGIN:VEVENT
 UID:ed2fd873497ccd71f1f1@tis-rooms

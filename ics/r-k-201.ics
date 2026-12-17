@@ -80,7 +80,7 @@ DTEND;TZID=Europe/Moscow:20261208T154000
 SUMMARY:Барное дело (Лекция)
 LOCATION:К-201
 DESCRIPTION:4 пара · Чимонина И.В. · группы: О-Сп-
- 231
+ 231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:091ff38b2462daa52413@tis-rooms
@@ -342,7 +342,7 @@ SUMMARY:Экономический анализ деятельности с
  ервисного предприятия (Практика)
 LOCATION:К-201
 DESCRIPTION:3 пара · Лазарева Н.В. · группы: О-Сж-
- 231\, О-Сп-231\, О-Ст-231
+ 231\, О-Сп-231\, О-Ст-231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:c6a5afbcea2ec9d4bf42@tis-rooms
@@ -418,18 +418,7 @@ SUMMARY:Организация и технология специальны
  х видов питания (Лекция)
 LOCATION:К-201
 DESCRIPTION:4 пара · Чимонина И.В. · группы: О-Сп-
- 231
-END:VEVENT
-BEGIN:VEVENT
-UID:208ecfb5294e4feb20e3@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261215T192000
-DTEND;TZID=Europe/Moscow:20261215T205500
-SUMMARY:Методология научных исследований (П
- рактика)
-LOCATION:К-201
-DESCRIPTION:7 пара · Колосова О.Ю. / Фурсов В.А. · 
- группы: О-МИСТ-261
+ 231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:74316c9bc8db7d79ec84@tis-rooms
@@ -464,6 +453,17 @@ SUMMARY:Принятие управленческих решений в с
 LOCATION:К-201
 DESCRIPTION:3 пара · Ламанов С.Г. / Семенова Л.В. 
  · группы: О-Сж-241\, О-Сп-241\, О-Ст-241
+END:VEVENT
+BEGIN:VEVENT
+UID:99ff34342ac8fdeeced5@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T140500
+DTEND;TZID=Europe/Moscow:20261216T154000
+SUMMARY:зач.Методология научных исследовани
+ й
+LOCATION:К-201
+DESCRIPTION:4 пара · Фурсов В.А. · группы: О-МИСТ-
+ 261\, ОЗ-МИСТ-261
 END:VEVENT
 BEGIN:VEVENT
 UID:79fc5e4c012bd3c992ef@tis-rooms
@@ -633,6 +633,17 @@ DESCRIPTION:1 пара · Лазарева Н.В. · группы: О-Сж-
  231\, О-Сп-231\, О-Ст-231
 END:VEVENT
 BEGIN:VEVENT
+UID:6bb8ae72672e872204b2@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T101500
+DTEND;TZID=Europe/Moscow:20261222T115000
+SUMMARY:зач.Менеджмент и маркетинг на предпр
+ иятиях легкой промышленности
+LOCATION:К-201
+DESCRIPTION:2 пара · Семенова Л.В. · группы: ОЗ-К
+ и-241
+END:VEVENT
+BEGIN:VEVENT
 UID:d7ab7931edeb42ba43f4@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261222T122000
@@ -652,7 +663,7 @@ DTEND;TZID=Europe/Moscow:20261223T115000
 SUMMARY:зач.Барное дело
 LOCATION:К-201
 DESCRIPTION:2 пара · Чимонина И.В. · группы: О-Сп-
- 231
+ 231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:eafd1652d7c8f3f72202@tis-rooms

@@ -50,6 +50,17 @@ DESCRIPTION:2 пара · Хачатурян Р.Е. · группы: О-Т
  эис-11-261
 END:VEVENT
 BEGIN:VEVENT
+UID:eb02d094c2c08eb50413@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T122000
+DTEND;TZID=Europe/Moscow:20261214T135500
+SUMMARY:Профессиональная коммуникация на ин
+ остранном языке (Практика)
+LOCATION:К-306
+DESCRIPTION:3 пара · Смирнова Н.Г. · группы: О-МИ
+ СТ-261
+END:VEVENT
+BEGIN:VEVENT
 UID:0d1275ce2b55b987cc8b@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T173500

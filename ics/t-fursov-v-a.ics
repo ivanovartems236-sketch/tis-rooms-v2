@@ -35,7 +35,7 @@ DTEND;TZID=Europe/Moscow:20261207T154000
 SUMMARY:Инновации в сервисе (Лекция)
 LOCATION:К-208
 DESCRIPTION:4 пара · Фурсов В.А. · группы: О-Сж-231\
- , О-Сп-231\, О-Ст-231
+ , О-Сп-231\, О-Ст-231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:58be58612be50f062a22@tis-rooms
@@ -241,17 +241,6 @@ DESCRIPTION:3 пара · Фурсов В.А. · группы: О-Сж-241\
  , О-Сп-241\, О-Ст-241
 END:VEVENT
 BEGIN:VEVENT
-UID:f2096c6bf73a714b124c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T140500
-DTEND;TZID=Europe/Moscow:20261214T154000
-SUMMARY:Методология научных исследований (Л
- екция)
-LOCATION:К-204
-DESCRIPTION:4 пара · Фурсов В.А. · группы: О-МИСТ-
- 261\, ОЗ-МИСТ-261
-END:VEVENT
-BEGIN:VEVENT
 UID:02970d7abd5f064d46c9@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261214T155000
@@ -298,6 +287,17 @@ DESCRIPTION:7 пара · Фурсов В.А. · группы: ОЗ-МИС
  Т-261
 END:VEVENT
 BEGIN:VEVENT
+UID:37fa54dbaf3b867a134b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T122000
+DTEND;TZID=Europe/Moscow:20261215T135500
+SUMMARY:Методология научных исследований (П
+ рактика)
+LOCATION:К-204
+DESCRIPTION:3 пара · Колосова О.Ю. / Фурсов В.А. · 
+ группы: О-МИСТ-261
+END:VEVENT
+BEGIN:VEVENT
 UID:4d2a59c541f3bf715479@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T122000
@@ -309,15 +309,26 @@ DESCRIPTION:3 пара · Ламанов С.Г. / Фурсов В.А. · г
  руппы: О-Сж-241\, О-Сп-241\, О-Ст-241
 END:VEVENT
 BEGIN:VEVENT
-UID:8e0ef0d5a5aa9a6c2715@tis-rooms
+UID:6684e060c252ecacab7f@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261215T192000
-DTEND;TZID=Europe/Moscow:20261215T205500
-SUMMARY:Методология научных исследований (П
- рактика)
+DTSTART;TZID=Europe/Moscow:20261216T122000
+DTEND;TZID=Europe/Moscow:20261216T135500
+SUMMARY:Методология научных исследований (Л
+ екция)
+LOCATION:К-205
+DESCRIPTION:3 пара · Фурсов В.А. · группы: О-МИСТ-
+ 261\, ОЗ-МИСТ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:3d8770d483133c1ed03e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T140500
+DTEND;TZID=Europe/Moscow:20261216T154000
+SUMMARY:зач.Методология научных исследовани
+ й
 LOCATION:К-201
-DESCRIPTION:7 пара · Колосова О.Ю. / Фурсов В.А. · 
- группы: О-МИСТ-261
+DESCRIPTION:4 пара · Фурсов В.А. · группы: О-МИСТ-
+ 261\, ОЗ-МИСТ-261
 END:VEVENT
 BEGIN:VEVENT
 UID:a0dd1bf0b972dc61233d@tis-rooms

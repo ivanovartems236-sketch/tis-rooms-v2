@@ -74,7 +74,7 @@ DTEND;TZID=Europe/Moscow:20261211T135500
 SUMMARY:Деловые коммуникации (Практика)
 LOCATION:К-107
 DESCRIPTION:3 пара · Ионова А.Ч. · группы: ОЗ-Эбу-
- 242\, ОЗ-Эпо-242
+ 231\, ОЗ-Эбу-242\, ОЗ-Эпо-231\, ОЗ-Эпо-242
 END:VEVENT
 BEGIN:VEVENT
 UID:69eb2a7eb695f50a37b0@tis-rooms
@@ -84,7 +84,8 @@ DTEND;TZID=Europe/Moscow:20261211T154000
 SUMMARY:Производственный менеджмент (Практи
  ка)
 LOCATION:К-217
-DESCRIPTION:4 пара · Ионова А.Ч. · группы: ОЗ-М-242
+DESCRIPTION:4 пара · Ионова А.Ч. · группы: ОЗ-М-231\
+ , ОЗ-М-242\, ОЗ-Эпо-231
 END:VEVENT
 BEGIN:VEVENT
 UID:c4a8a6f59d1199ae2a71@tis-rooms
@@ -106,12 +107,11 @@ LOCATION:К-217
 DESCRIPTION:7 пара · Ионова А.Ч. · группы: О-МЭ-261
 END:VEVENT
 BEGIN:VEVENT
-UID:0ef54635664b079006be@tis-rooms
+UID:8e30015c67504d34acd8@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261214T155000
 DTEND;TZID=Europe/Moscow:20261214T172500
-SUMMARY:Деловые и научные коммуникации (Лекц
- ия)
+SUMMARY:зач.Управление проектами
 LOCATION:К-217
 DESCRIPTION:5 пара · Ионова А.Ч. · группы: О-МЭ-261
 END:VEVENT
@@ -137,6 +137,26 @@ DESCRIPTION:5 пара · Ионова А.Ч. · группы: ОЗ-Эбу-
  252\, ОЗ-Эпо-252\, ОЗ-Эфк-252
 END:VEVENT
 BEGIN:VEVENT
+UID:6decc56f3b605278f8c1@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T122000
+DTEND;TZID=Europe/Moscow:20261216T135500
+SUMMARY:Деловые и научные коммуникации (Лекц
+ ия)
+LOCATION:К-106
+DESCRIPTION:3 пара · Ионова А.Ч. · группы: О-МЭ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:1b91c1b11628d7060ccc@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T140500
+DTEND;TZID=Europe/Moscow:20261216T154000
+SUMMARY:зач.Теория решения изобретательских
+  задач
+LOCATION:К-217
+DESCRIPTION:4 пара · Ионова А.Ч. · группы: О-МЭ-261
+END:VEVENT
+BEGIN:VEVENT
 UID:b576b476b86952f46813@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261217T083000
@@ -158,6 +178,17 @@ DESCRIPTION:3 пара · Ионова А.Ч. · группы: ОЗ-М-251\
  , ОЗ-М-252
 END:VEVENT
 BEGIN:VEVENT
+UID:5ef7f35c7d40743de768@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T140500
+DTEND;TZID=Europe/Moscow:20261217T154000
+SUMMARY:Теоретические основы прогнозирован
+ ия (Лекция)
+LOCATION:К-107
+DESCRIPTION:4 пара · Колосова О.Ю. / Ионова А.Ч. · 
+ группы: ОЗ-М-231
+END:VEVENT
+BEGIN:VEVENT
 UID:6362dbcd796e29a6c478@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261218T122000
@@ -169,6 +200,70 @@ DESCRIPTION:3 пара · Ионова А.Ч. · группы: ОЗ-Эпо-
  251
 END:VEVENT
 BEGIN:VEVENT
+UID:fcf79505047c453d6fa1@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T083000
+DTEND;TZID=Europe/Moscow:20261221T100500
+SUMMARY:зач.Государственные и муниципальные
+  финансы
+LOCATION:К-210
+DESCRIPTION:1 пара · Ионова А.Ч. · группы: ОЗ-Эфк-
+ 252
+END:VEVENT
+BEGIN:VEVENT
+UID:10fe0ac49b504fbb0851@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T101500
+DTEND;TZID=Europe/Moscow:20261221T115000
+SUMMARY:зач.Бизнес-планирование
+LOCATION:К-217
+DESCRIPTION:2 пара · Ионова А.Ч. · группы: ОЗ-М-231\
+ , ОЗ-М-242\, ОЗ-Эбу-231\, ОЗ-Эбу-242\, ОЗ-Эпо-231\, ОЗ
+ -Эпо-242
+END:VEVENT
+BEGIN:VEVENT
+UID:c83add667499ac02f535@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T122000
+DTEND;TZID=Europe/Moscow:20261221T135500
+SUMMARY:зач.Мировая экономика и международн
+ ые экономические отношения
+LOCATION:В-301
+DESCRIPTION:3 пара · Ионова А.Ч. · группы: ОЗ-М-252\
+ , ОЗ-Эбу-252\, ОЗ-Эпо-241\, ОЗ-Эпо-252\, ОЗ-Эфк-252
+END:VEVENT
+BEGIN:VEVENT
+UID:9097a9c6e1e8d058e26f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T083000
+DTEND;TZID=Europe/Moscow:20261223T100500
+SUMMARY:зач.Экономика отрасли
+LOCATION:К-217
+DESCRIPTION:1 пара · Ионова А.Ч. · группы: ОЗ-Эпо-
+ 252
+END:VEVENT
+BEGIN:VEVENT
+UID:9d85e72d1062fa22b0d4@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T101500
+DTEND;TZID=Europe/Moscow:20261223T115000
+SUMMARY:зач.Организация предпринимательско
+ й деятельности
+LOCATION:К-217
+DESCRIPTION:2 пара · Ионова А.Ч. · группы: ОЗ-М-251\
+ , ОЗ-М-252\, ОЗ-Эпо-252\, ОЗ-Эфк-252
+END:VEVENT
+BEGIN:VEVENT
+UID:5615af55c7fa28193854@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T122000
+DTEND;TZID=Europe/Moscow:20261223T135500
+SUMMARY:зчО.Эконометрика
+LOCATION:К-106
+DESCRIPTION:3 пара · Ионова А.Ч. · группы: ОЗ-М-242\
+ , ОЗ-Эбу-242\, ОЗ-Эпо-241\, ОЗ-Эпо-242
+END:VEVENT
+BEGIN:VEVENT
 UID:36b667863216411beb29@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261224T101500
@@ -176,7 +271,17 @@ DTEND;TZID=Europe/Moscow:20261224T115000
 SUMMARY:Менеджмент (Практика)
 LOCATION:К-107
 DESCRIPTION:2 пара · Ионова А.Ч. · группы: О-Эбу-25
- 1
+ 1\, ОЗ-Эбу-252\, ОЗ-Эпо-251\, ОЗ-Эпо-252\, ОЗ-Эфк-252
+END:VEVENT
+BEGIN:VEVENT
+UID:72e057cfa58b22c466ad@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T122000
+DTEND;TZID=Europe/Moscow:20261224T135500
+SUMMARY:зчО.Деловые коммуникации
+LOCATION:К-210
+DESCRIPTION:3 пара · Ионова А.Ч. · группы: ОЗ-Эбу-
+ 231\, ОЗ-Эбу-242\, ОЗ-Эпо-231\, ОЗ-Эпо-242
 END:VEVENT
 BEGIN:VEVENT
 UID:5d345205dd1657d741c4@tis-rooms
@@ -187,5 +292,36 @@ SUMMARY:зач.Инновационный менеджмент
 LOCATION:К-217
 DESCRIPTION:4 пара · Ионова А.Ч. · группы: О-МКИ-26
  1
+END:VEVENT
+BEGIN:VEVENT
+UID:9524900d758df5e60843@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T083000
+DTEND;TZID=Europe/Moscow:20261225T100500
+SUMMARY:зач.Организация предпринимательско
+ й деятельности
+LOCATION:К-210
+DESCRIPTION:1 пара · Ионова А.Ч. · группы: ОЗ-Эпо-
+ 251
+END:VEVENT
+BEGIN:VEVENT
+UID:1e4509b1ea2a754a1293@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T101500
+DTEND;TZID=Europe/Moscow:20261225T115000
+SUMMARY:зач.Теоретические основы прогнозиро
+ вания
+LOCATION:К-217
+DESCRIPTION:2 пара · Ионова А.Ч. · группы: ОЗ-М-231
+END:VEVENT
+BEGIN:VEVENT
+UID:ddb7d5481982500dd97f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T122000
+DTEND;TZID=Europe/Moscow:20261225T135500
+SUMMARY:зач.Производственный менеджмент
+LOCATION:К-217
+DESCRIPTION:3 пара · Ионова А.Ч. · группы: ОЗ-Эпо-
+ 231
 END:VEVENT
 END:VCALENDAR

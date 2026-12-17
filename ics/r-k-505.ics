@@ -286,6 +286,17 @@ DESCRIPTION:2 пара · Шаяхметов О.Х. · группы: О-И
  ксМ-231
 END:VEVENT
 BEGIN:VEVENT
+UID:5bbd46897a2edc5ce2a2@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T122000
+DTEND;TZID=Europe/Moscow:20261215T135500
+SUMMARY:Устройства генерирования и формиров
+ ания сигналов (Лекция)
+LOCATION:К-505
+DESCRIPTION:3 пара · Сагдеев К.М. · группы: ОЗ-Рт-
+ 231
+END:VEVENT
+BEGIN:VEVENT
 UID:1b5144854a608b40ca19@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261216T101500
@@ -339,6 +350,17 @@ SUMMARY:Цифровые устройства и микропроцессо
 LOCATION:К-505
 DESCRIPTION:2 пара · Шаяхметов О.Х. · группы: О-Р
  т-241
+END:VEVENT
+BEGIN:VEVENT
+UID:868b07d49f5bfba92041@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T122000
+DTEND;TZID=Europe/Moscow:20261218T135500
+SUMMARY:Устройства сверхвысоких частот и ан
+ тенны (Практика)
+LOCATION:К-505
+DESCRIPTION:3 пара · Шаяхметов О.Х. · группы: ОЗ-
+ Рт-231
 END:VEVENT
 BEGIN:VEVENT
 UID:c28e8c527b5118df4525@tis-rooms

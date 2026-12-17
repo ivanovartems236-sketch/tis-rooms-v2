@@ -398,6 +398,17 @@ DESCRIPTION:2 пара · Саиег Т.Х. · группы: О-ИстТ-25
  1
 END:VEVENT
 BEGIN:VEVENT
+UID:d68c02fa1cfb72859e85@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T101500
+DTEND;TZID=Europe/Moscow:20261224T115000
+SUMMARY:зач.Математическая логика и теория а
+ лгоритмов
+LOCATION:К-401
+DESCRIPTION:2 пара · Саиег Т.Х. · группы: ОЗ-ИстТ-
+ 251
+END:VEVENT
+BEGIN:VEVENT
 UID:e70013a4ef5c93c0b6d2@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261225T101500

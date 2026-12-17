@@ -84,15 +84,26 @@ DESCRIPTION:6 пара · Смирнова Н.Г. · группы: О-МИ
  СТ-261
 END:VEVENT
 BEGIN:VEVENT
-UID:6093a2d38598d93678b8@tis-rooms
+UID:7d56c189e3f77494816b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T122000
+DTEND;TZID=Europe/Moscow:20261214T135500
+SUMMARY:Профессиональная коммуникация на ин
+ остранном языке (Практика)
+LOCATION:К-306
+DESCRIPTION:3 пара · Смирнова Н.Г. · группы: О-МИ
+ СТ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:41514746518529b447ff@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T173500
 DTEND;TZID=Europe/Moscow:20261215T191000
-SUMMARY:Профессиональная коммуникация на ин
- остранном языке (Практика)
+SUMMARY:зач.Профессиональная коммуникация н
+ а иностранном языке
 LOCATION:К-301
 DESCRIPTION:6 пара · Смирнова Н.Г. · группы: О-МИ
- СТ-261
+ СТ-261\, ОЗ-МИСТ-261
 END:VEVENT
 BEGIN:VEVENT
 UID:7639ae801c388c216c0e@tis-rooms
@@ -137,7 +148,8 @@ SUMMARY:зач.История России
 LOCATION:К-504
 DESCRIPTION:3 пара · Смирнова Н.Г. · группы: О-Ик
  сМ-261\, О-ИстТ-261\, О-Ки-261\, О-Рт-261\, О-Ст-261\, О-
- Тб-261\, О-Тм-261
+ Тб-261\, О-Тм-261\, ОЗ-ИстТ-261\, ОЗ-Ки-261\, ОЗ-М-261\,
+  ОЗ-М-262
 END:VEVENT
 BEGIN:VEVENT
 UID:41931b3458bfd5e5cfbd@tis-rooms

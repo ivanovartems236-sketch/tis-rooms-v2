@@ -101,12 +101,11 @@ LOCATION:К-217
 DESCRIPTION:7 пара · Ионова А.Ч. · группы: О-МЭ-261
 END:VEVENT
 BEGIN:VEVENT
-UID:fc9f8408b95f885e5231@tis-rooms
+UID:bc9d930c83783ea0ee15@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261214T155000
 DTEND;TZID=Europe/Moscow:20261214T172500
-SUMMARY:Деловые и научные коммуникации (Лекц
- ия)
+SUMMARY:зач.Управление проектами
 LOCATION:К-217
 DESCRIPTION:5 пара · Ионова А.Ч. · группы: О-МЭ-261
 END:VEVENT
@@ -121,37 +120,111 @@ LOCATION:К-217
 DESCRIPTION:6 пара · Ионова А.Ч. · группы: О-МЭ-261
 END:VEVENT
 BEGIN:VEVENT
-UID:fa35e361bf7669d199a5@tis-rooms
+UID:f66f3bf6ee8fd5296148@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T192000
+DTEND;TZID=Europe/Moscow:20261214T205500
+SUMMARY:Компьютерные технологии в науке (Лаб
+ .)
+LOCATION:К-501
+DESCRIPTION:7 пара · Черепов П.В. · группы: О-МЭ-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:ac74aa0db331975ef11e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T122000
+DTEND;TZID=Europe/Moscow:20261215T135500
+SUMMARY:Профессиональная коммуникация на ин
+ остранном языке (Практика)
+LOCATION:К-301
+DESCRIPTION:3 пара · Кудашина В.Л. · группы: О-МЭ-
+ 261
+END:VEVENT
+BEGIN:VEVENT
+UID:bec0ee344a2d9d911a62@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T140500
+DTEND;TZID=Europe/Moscow:20261215T154000
+SUMMARY:зчО.Организация командной деятельно
+ сти
+LOCATION:К-217
+DESCRIPTION:4 пара · Зайченко И.А. · группы: О-МЭ-
+ 261
+END:VEVENT
+BEGIN:VEVENT
+UID:10a0297dcfc98e67198e@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T155000
 DTEND;TZID=Europe/Moscow:20261215T172500
-SUMMARY:Профессиональная коммуникация на ин
- остранном языке (Практика)
+SUMMARY:зач.Профессиональная коммуникация н
+ а иностранном языке
 LOCATION:К-301
 DESCRIPTION:5 пара · Кудашина В.Л. · группы: О-МЭ-
  261
 END:VEVENT
 BEGIN:VEVENT
-UID:39d397ab30ffc8ab4579@tis-rooms
+UID:3aaeca9775d8eaded2c8@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T173500
 DTEND;TZID=Europe/Moscow:20261215T191000
-SUMMARY:Цифровые технологии в профессиональ
- ной деятельности (Лаб.)
-LOCATION:В-202
+SUMMARY:Компьютерные технологии в науке (Лек
+ ция)
+LOCATION:К-217
 DESCRIPTION:6 пара · Черепов П.В. · группы: О-МЭ-26
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:2f978821897f7db8265f@tis-rooms
+UID:f9f122e818fee44403ee@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T192000
 DTEND;TZID=Europe/Moscow:20261215T205500
-SUMMARY:Компьютерные технологии в науке (Лаб
- .)
+SUMMARY:Цифровые технологии в профессиональ
+ ной деятельности (Лаб.)
 LOCATION:В-202
 DESCRIPTION:7 пара · Черепов П.В. · группы: О-МЭ-26
  1
+END:VEVENT
+BEGIN:VEVENT
+UID:4039f5a09188c6e63fc7@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T083000
+DTEND;TZID=Europe/Moscow:20261216T100500
+SUMMARY:зач.Компьютерные технологии в науке
+LOCATION:В-202
+DESCRIPTION:1 пара · Черепов П.В. · группы: О-МЭ-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:8eda8e33c06862a8fb2e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T101500
+DTEND;TZID=Europe/Moscow:20261216T115000
+SUMMARY:Микроэкономика (продвинутый уровень
+ ) (Лекция)
+LOCATION:К-106
+DESCRIPTION:2 пара · Семенова Н.В. · группы: О-МЭ-
+ 261
+END:VEVENT
+BEGIN:VEVENT
+UID:77584aa7d913bc981beb@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T122000
+DTEND;TZID=Europe/Moscow:20261216T135500
+SUMMARY:Деловые и научные коммуникации (Лекц
+ ия)
+LOCATION:К-106
+DESCRIPTION:3 пара · Ионова А.Ч. · группы: О-МЭ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:80606d089108424ff9f2@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T140500
+DTEND;TZID=Europe/Moscow:20261216T154000
+SUMMARY:зач.Теория решения изобретательских
+  задач
+LOCATION:К-217
+DESCRIPTION:4 пара · Ионова А.Ч. · группы: О-МЭ-261
 END:VEVENT
 BEGIN:VEVENT
 UID:8ef14928bcc74719cf64@tis-rooms
@@ -165,26 +238,33 @@ DESCRIPTION:5 пара · Семенова Н.В. · группы: О-МЭ-
  261
 END:VEVENT
 BEGIN:VEVENT
-UID:22a5c838dbdba9065138@tis-rooms
+UID:11d2e9570ea2e4018465@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261216T173500
 DTEND;TZID=Europe/Moscow:20261216T191000
-SUMMARY:Компьютерные технологии в науке (Лек
- ция)
-LOCATION:К-217
+SUMMARY:зач.Цифровые технологии в профессио
+ нальной деятельности
+LOCATION:К-501
 DESCRIPTION:6 пара · Черепов П.В. · группы: О-МЭ-26
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:de6a12bf11149e70f9d8@tis-rooms
+UID:bcfed3f148da55031735@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T192000
-DTEND;TZID=Europe/Moscow:20261216T205500
-SUMMARY:Микроэкономика (продвинутый уровень
- ) (Лекция)
-LOCATION:К-217
-DESCRIPTION:7 пара · Семенова Н.В. · группы: О-МЭ-
- 261
+DTSTART;TZID=Europe/Moscow:20261217T083000
+DTEND;TZID=Europe/Moscow:20261217T100500
+SUMMARY:ПРАКТИКА
+LOCATION:
+DESCRIPTION:1 пара ·  · группы: О-МЭ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:b4dade9f2a0de6176448@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261218T083000
+DTEND;TZID=Europe/Moscow:20261218T100500
+SUMMARY:ПРАКТИКА
+LOCATION:
+DESCRIPTION:1 пара ·  · группы: О-МЭ-261
 END:VEVENT
 BEGIN:VEVENT
 UID:4782a69b1e6de4b9c3e0@tis-rooms

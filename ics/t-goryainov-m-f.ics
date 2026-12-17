@@ -50,6 +50,30 @@ DESCRIPTION:2 пара · Горяинов М.Ф. · группы: О-Рт-
  241
 END:VEVENT
 BEGIN:VEVENT
+UID:75bf4a2c695a893eceb0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261212T122000
+DTEND;TZID=Europe/Moscow:20261212T135500
+SUMMARY:Диагностика и обслуживание радиоэле
+ ктронных средств бытового назначения (Л
+ екция)
+LOCATION:К-413
+DESCRIPTION:3 пара · Горяинов М.Ф. · группы: ОЗ-Р
+ т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:444294e44b7c97038cbd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261212T140500
+DTEND;TZID=Europe/Moscow:20261212T154000
+SUMMARY:Диагностика и обслуживание радиоэле
+ ктронных средств бытового назначения (П
+ рактика)
+LOCATION:К-413
+DESCRIPTION:4 пара · Горяинов М.Ф. · группы: ОЗ-Р
+ т-231
+END:VEVENT
+BEGIN:VEVENT
 UID:3198ece743b4fe453a3d@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261219T083000
@@ -122,5 +146,28 @@ SUMMARY:зач.Основы автомобильной электроник
 LOCATION:К-413
 DESCRIPTION:2 пара · Горяинов М.Ф. · группы: О-Рт-
  241
+END:VEVENT
+BEGIN:VEVENT
+UID:04f48eb858b47751bdc0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261226T122000
+DTEND;TZID=Europe/Moscow:20261226T135500
+SUMMARY:зач.Диагностика и обслуживание ради
+ оэлектронных средств бытового назначен
+ ия
+LOCATION:К-413
+DESCRIPTION:3 пара · Горяинов М.Ф. · группы: ОЗ-Р
+ т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:d2a02d50b86414c336ef@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261226T140500
+DTEND;TZID=Europe/Moscow:20261226T154000
+SUMMARY:зач.Основы автомобильной электроник
+ и
+LOCATION:К-413
+DESCRIPTION:4 пара · Горяинов М.Ф. · группы: ОЗ-Р
+ т-231
 END:VEVENT
 END:VCALENDAR

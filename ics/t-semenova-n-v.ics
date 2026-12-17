@@ -59,6 +59,27 @@ DESCRIPTION:7 пара · Семенова Н.В. · группы: О-МЭ-
  261
 END:VEVENT
 BEGIN:VEVENT
+UID:da30f6bff61aeb898ccd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T155000
+DTEND;TZID=Europe/Moscow:20261211T172500
+SUMMARY:Логистика (Практика)
+LOCATION:К-210
+DESCRIPTION:5 пара · Семенова Н.В. · группы: ОЗ-М-
+ 231\, ОЗ-Эпо-231
+END:VEVENT
+BEGIN:VEVENT
+UID:6edd2f4d796d92221474@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T101500
+DTEND;TZID=Europe/Moscow:20261216T115000
+SUMMARY:Микроэкономика (продвинутый уровень
+ ) (Лекция)
+LOCATION:К-106
+DESCRIPTION:2 пара · Семенова Н.В. · группы: О-МЭ-
+ 261
+END:VEVENT
+BEGIN:VEVENT
 UID:1fe32f23ec3bae977cbd@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261216T155000
@@ -70,17 +91,6 @@ DESCRIPTION:5 пара · Семенова Н.В. · группы: О-МЭ-
  261
 END:VEVENT
 BEGIN:VEVENT
-UID:04332bcfbc703f122b6a@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T192000
-DTEND;TZID=Europe/Moscow:20261216T205500
-SUMMARY:Микроэкономика (продвинутый уровень
- ) (Лекция)
-LOCATION:К-217
-DESCRIPTION:7 пара · Семенова Н.В. · группы: О-МЭ-
- 261
-END:VEVENT
-BEGIN:VEVENT
 UID:8702c382253fa1f7617e@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261218T122000
@@ -89,5 +99,66 @@ SUMMARY:Экономика предприятия (Практика)
 LOCATION:К-107
 DESCRIPTION:3 пара · Семенова Н.В. · группы: ОЗ-Э
  по-241
+END:VEVENT
+BEGIN:VEVENT
+UID:5d374c22de08773660fb@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T101500
+DTEND;TZID=Europe/Moscow:20261221T115000
+SUMMARY:зчО.Теория организации
+LOCATION:К-106
+DESCRIPTION:2 пара · Семенова Н.В. · группы: ОЗ-М-
+ 261
+END:VEVENT
+BEGIN:VEVENT
+UID:ef9c9bb25b3379b8c8e6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T122000
+DTEND;TZID=Europe/Moscow:20261221T135500
+SUMMARY:зчО.История предпринимательства
+LOCATION:К-217
+DESCRIPTION:3 пара · Семенова Н.В. · группы: ОЗ-М-
+ 262
+END:VEVENT
+BEGIN:VEVENT
+UID:475f663d4bfc9948b2e0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T101500
+DTEND;TZID=Europe/Moscow:20261223T115000
+SUMMARY:зчО.Инвестиционный менеджмент
+LOCATION:К-106
+DESCRIPTION:2 пара · Семенова Н.В. · группы: ОЗ-М-
+ 231\, ОЗ-М-242
+END:VEVENT
+BEGIN:VEVENT
+UID:af2672d94bf8bc9cd3ea@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T122000
+DTEND;TZID=Europe/Moscow:20261223T135500
+SUMMARY:зчО.История предпринимательства
+LOCATION:К-107
+DESCRIPTION:3 пара · Семенова Н.В. · группы: ОЗ-М-
+ 261
+END:VEVENT
+BEGIN:VEVENT
+UID:c86fdbddec8a97174662@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T140500
+DTEND;TZID=Europe/Moscow:20261223T154000
+SUMMARY:зчО.Теория организации
+LOCATION:К-217
+DESCRIPTION:4 пара · Семенова Н.В. · группы: ОЗ-М-
+ 262
+END:VEVENT
+BEGIN:VEVENT
+UID:cd22775309bb553951e4@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T101500
+DTEND;TZID=Europe/Moscow:20261224T115000
+SUMMARY:зач.Государственное регулирование э
+ кономики
+LOCATION:К-210
+DESCRIPTION:2 пара · Семенова Н.В. · группы: ОЗ-Э
+ бу-242\, ОЗ-Эпо-242
 END:VEVENT
 END:VCALENDAR

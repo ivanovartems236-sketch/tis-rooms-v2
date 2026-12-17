@@ -242,6 +242,16 @@ DESCRIPTION:4 пара · Левшенков В.Н. · группы: О-И
  ксМ-261\, О-Рт-261
 END:VEVENT
 BEGIN:VEVENT
+UID:b7a165d4970047076c8c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T101500
+DTEND;TZID=Europe/Moscow:20261215T115000
+SUMMARY:зач.Специальные главы математики
+LOCATION:К-301
+DESCRIPTION:2 пара · Левшенков В.Н. · группы: О-М
+ ИСТ-261\, ОЗ-МИСТ-261
+END:VEVENT
+BEGIN:VEVENT
 UID:87c5c10733943f4968a2@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T122000
@@ -396,6 +406,16 @@ DESCRIPTION:5 пара · Левшенков В.Н. · группы: О-И
  ксМ-261\, О-ИстТ-261\, О-Рт-261
 END:VEVENT
 BEGIN:VEVENT
+UID:4e18fcea4c4a377adf56@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T140500
+DTEND;TZID=Europe/Moscow:20261223T154000
+SUMMARY:зач.Химия
+LOCATION:К-301
+DESCRIPTION:4 пара · Левшенков В.Н. · группы: ОЗ-
+ Ки-261
+END:VEVENT
+BEGIN:VEVENT
 UID:63c730e5586be18363da@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261224T083000
@@ -414,7 +434,7 @@ SUMMARY:Теория вероятностей и математическа
  я статистика (Практика)
 LOCATION:В-103
 DESCRIPTION:3 пара · Левшенков В.Н. · группы: О-И
- ксМ-251\, О-ИстТ-251\, О-Рт-251
+ ксМ-251\, О-ИстТ-251\, О-Рт-251\, ОЗ-ИстТ-251
 END:VEVENT
 BEGIN:VEVENT
 UID:5a9e50d39b29bba9c873@tis-rooms

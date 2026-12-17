@@ -261,4 +261,97 @@ LOCATION:В-103
 DESCRIPTION:4 пара · Левшенков В.Н. · группы: ОЗ-
  Ки-261
 END:VEVENT
+BEGIN:VEVENT
+UID:fb86927da43bbb360725@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T122000
+DTEND;TZID=Europe/Moscow:20261221T135500
+SUMMARY:зач.Введение в профессию
+LOCATION:К-313
+DESCRIPTION:3 пара · Приходченко О.В. · группы: О
+ З-Ки-261
+END:VEVENT
+BEGIN:VEVENT
+UID:8839feed72225399b59d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T083000
+DTEND;TZID=Europe/Moscow:20261222T100500
+SUMMARY:Основы российской государственност
+ и (Лекция)
+LOCATION:К-121
+DESCRIPTION:1 пара · Герман Р.Э. · группы: ОЗ-Ки-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:1a1b4f79a654254ae20a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T101500
+DTEND;TZID=Europe/Moscow:20261222T115000
+SUMMARY:Основы российской государственност
+ и (Практика)
+LOCATION:К-121
+DESCRIPTION:2 пара · Герман Р.Э. · группы: ОЗ-Ки-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:78f626ff3ef880c016e6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T122000
+DTEND;TZID=Europe/Moscow:20261222T135500
+SUMMARY:зач.История России
+LOCATION:К-504
+DESCRIPTION:3 пара · Смирнова Н.Г. · группы: ОЗ-К
+ и-261
+END:VEVENT
+BEGIN:VEVENT
+UID:5a21d9dd0ea498e5a09c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T083000
+DTEND;TZID=Europe/Moscow:20261223T100500
+SUMMARY:зач.Общая физическая подготовка
+LOCATION:СЗ
+DESCRIPTION:1 пара · Петров О.П. · группы: ОЗ-Ки-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:240952c58be9da8a447f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T101500
+DTEND;TZID=Europe/Moscow:20261223T115000
+SUMMARY:зчО.Высшая математика
+LOCATION:К-121
+DESCRIPTION:2 пара · Хачатурян Р.Е. · группы: ОЗ-
+ Ки-261
+END:VEVENT
+BEGIN:VEVENT
+UID:088743bbc8473d2ebe8a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T122000
+DTEND;TZID=Europe/Moscow:20261223T135500
+SUMMARY:зчО.Основы проектной деятельности
+LOCATION:К-504
+DESCRIPTION:3 пара · Приходченко О.В. · группы: О
+ З-Ки-261
+END:VEVENT
+BEGIN:VEVENT
+UID:2089b146de3c89ea9376@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T140500
+DTEND;TZID=Europe/Moscow:20261223T154000
+SUMMARY:зач.Химия
+LOCATION:К-301
+DESCRIPTION:4 пара · Левшенков В.Н. · группы: ОЗ-
+ Ки-261
+END:VEVENT
+BEGIN:VEVENT
+UID:c746a14aeab2ca78652a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T101500
+DTEND;TZID=Europe/Moscow:20261224T115000
+SUMMARY:Основы российской государственност
+ и (Практика)
+LOCATION:К-121
+DESCRIPTION:2 пара · Герман Р.Э. · группы: ОЗ-Ки-26
+ 1
+END:VEVENT
 END:VCALENDAR

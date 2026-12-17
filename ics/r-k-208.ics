@@ -46,7 +46,7 @@ DTEND;TZID=Europe/Moscow:20261207T154000
 SUMMARY:Инновации в сервисе (Лекция)
 LOCATION:К-208
 DESCRIPTION:4 пара · Фурсов В.А. · группы: О-Сж-231\
- , О-Сп-231\, О-Ст-231
+ , О-Сп-231\, О-Ст-231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:c1b8debbf32f5ca72d9f@tis-rooms
@@ -56,7 +56,7 @@ DTEND;TZID=Europe/Moscow:20261207T172500
 SUMMARY:Инновации в сервисе (Практика)
 LOCATION:К-208
 DESCRIPTION:5 пара · Ториков А.В. · группы: О-Сж-23
- 1\, О-Сп-231\, О-Ст-231
+ 1\, О-Сп-231\, О-Ст-231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:feac863cc06fd178f511@tis-rooms
@@ -243,7 +243,7 @@ SUMMARY:Экономический анализ деятельности с
  ервисного предприятия (Лекция)
 LOCATION:К-208
 DESCRIPTION:2 пара · Лазарева Н.В. · группы: О-Сж-
- 231\, О-Сп-231\, О-Ст-231
+ 231\, О-Сп-231\, О-Ст-231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:6f032f0842c3adcad8eb@tis-rooms
@@ -300,7 +300,7 @@ SUMMARY:Безопасность\, санитария и гигиена п
  я)
 LOCATION:К-208
 DESCRIPTION:2 пара · Чимонина И.В. · группы: О-Сп-
- 231
+ 231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:9e7d31e8c23832966584@tis-rooms
@@ -312,7 +312,7 @@ SUMMARY:Безопасность\, санитария и гигиена п
  ика)
 LOCATION:К-208
 DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Сп-
- 231
+ 231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:46471537a18488053d00@tis-rooms
@@ -370,7 +370,7 @@ SUMMARY:Проектирование услуг на предприятия
  х сервиса (Практика)
 LOCATION:К-208
 DESCRIPTION:2 пара · Лазарева Н.В. · группы: О-Сж-
- 231\, О-Сп-231\, О-Ст-231
+ 231\, О-Сп-231\, О-Ст-231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:c78ac48d28bb99612317@tis-rooms
@@ -448,6 +448,17 @@ SUMMARY:зач.Автоэксплуатационные материалы
 LOCATION:К-208
 DESCRIPTION:2 пара · Ториков А.В. · группы: О-Ст-24
  1
+END:VEVENT
+BEGIN:VEVENT
+UID:0c50ed010ad73f14aed7@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T122000
+DTEND;TZID=Europe/Moscow:20261222T135500
+SUMMARY:зчО.Проектирование услуг на предпри
+ ятиях сервиса
+LOCATION:К-208
+DESCRIPTION:3 пара · Лазарева Н.В. · группы: ОЗ-С
+ п-231
 END:VEVENT
 BEGIN:VEVENT
 UID:a5777813cd89971124fd@tis-rooms

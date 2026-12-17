@@ -17,6 +17,16 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:34dc3a0da1dadf6ca154@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261208T101500
+DTEND;TZID=Europe/Moscow:20261208T115000
+SUMMARY:Электропреобразовательные устройст
+ ва радиоэлектронных систем (Практика)
+LOCATION:К-107
+DESCRIPTION:2 пара · Дюдюн Д.Е. · группы: ОЗ-Рт-231
+END:VEVENT
+BEGIN:VEVENT
 UID:eda34b15d174c4158891@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261208T155000
@@ -97,7 +107,7 @@ DTEND;TZID=Europe/Moscow:20261211T135500
 SUMMARY:Деловые коммуникации (Практика)
 LOCATION:К-107
 DESCRIPTION:3 пара · Ионова А.Ч. · группы: ОЗ-Эбу-
- 242\, ОЗ-Эпо-242
+ 231\, ОЗ-Эбу-242\, ОЗ-Эпо-231\, ОЗ-Эпо-242
 END:VEVENT
 BEGIN:VEVENT
 UID:940c3e46e2ebe28b80e2@tis-rooms
@@ -107,7 +117,7 @@ DTEND;TZID=Europe/Moscow:20261211T154000
 SUMMARY:Учет ВЭД (Практика)
 LOCATION:К-107
 DESCRIPTION:4 пара · Зайченко И.А. · группы: ОЗ-Э
- бу-242
+ бу-231\, ОЗ-Эбу-242
 END:VEVENT
 BEGIN:VEVENT
 UID:6171b909e530c19a27fa@tis-rooms
@@ -162,7 +172,7 @@ SUMMARY:Экономическая оценка инвестиций (Ле
  кция)
 LOCATION:К-107
 DESCRIPTION:2 пара · Зайченко И.А. · группы: ОЗ-Э
- по-242
+ по-231\, ОЗ-Эпо-242
 END:VEVENT
 BEGIN:VEVENT
 UID:aeed00226fd66eabd7ba@tis-rooms
@@ -173,7 +183,18 @@ SUMMARY:Экономическая оценка инвестиций (Пр
  актика)
 LOCATION:К-107
 DESCRIPTION:3 пара · Зайченко И.А. · группы: ОЗ-Э
- по-242
+ по-231\, ОЗ-Эпо-242
+END:VEVENT
+BEGIN:VEVENT
+UID:d16c2daf74b519ea82b2@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261217T140500
+DTEND;TZID=Europe/Moscow:20261217T154000
+SUMMARY:Теоретические основы прогнозирован
+ ия (Лекция)
+LOCATION:К-107
+DESCRIPTION:4 пара · Колосова О.Ю. / Ионова А.Ч. · 
+ группы: ОЗ-М-231
 END:VEVENT
 BEGIN:VEVENT
 UID:63b3497f23fff6efad4a@tis-rooms
@@ -182,8 +203,8 @@ DTSTART;TZID=Europe/Moscow:20261218T101500
 DTEND;TZID=Europe/Moscow:20261218T115000
 SUMMARY:Стратегический менеджмент (Лекция)
 LOCATION:К-107
-DESCRIPTION:2 пара · Шведова Н.Н. · группы: ОЗ-М-24
- 2
+DESCRIPTION:2 пара · Шведова Н.Н. · группы: ОЗ-М-23
+ 1\, ОЗ-М-242
 END:VEVENT
 BEGIN:VEVENT
 UID:6838f65a4cb2e0a94cb4@tis-rooms
@@ -206,6 +227,26 @@ DESCRIPTION:1 пара · Аверченко С.В. · группы: О-Д
  п-11-261
 END:VEVENT
 BEGIN:VEVENT
+UID:f48971e5c948175e6dd1@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T101500
+DTEND;TZID=Europe/Moscow:20261223T115000
+SUMMARY:зчО.Делопроизводство
+LOCATION:К-107
+DESCRIPTION:2 пара · Шведова Н.Н. · группы: ОЗ-Эп
+ о-251
+END:VEVENT
+BEGIN:VEVENT
+UID:f6dd6e11760e2e033fc8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T122000
+DTEND;TZID=Europe/Moscow:20261223T135500
+SUMMARY:зчО.История предпринимательства
+LOCATION:К-107
+DESCRIPTION:3 пара · Семенова Н.В. · группы: ОЗ-М-
+ 261
+END:VEVENT
+BEGIN:VEVENT
 UID:db1ce6469ffa7f62fe4f@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261224T101500
@@ -213,7 +254,18 @@ DTEND;TZID=Europe/Moscow:20261224T115000
 SUMMARY:Менеджмент (Практика)
 LOCATION:К-107
 DESCRIPTION:2 пара · Ионова А.Ч. · группы: О-Эбу-25
- 1
+ 1\, ОЗ-Эбу-252\, ОЗ-Эпо-251\, ОЗ-Эпо-252\, ОЗ-Эфк-252
+END:VEVENT
+BEGIN:VEVENT
+UID:e53950f01dbc7c3b39e5@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T083000
+DTEND;TZID=Europe/Moscow:20261225T100500
+SUMMARY:зач.Статистика: социально-экономиче
+ ская статистика
+LOCATION:К-107
+DESCRIPTION:1 пара · Зайченко И.А. · группы: ОЗ-Э
+ бу-252\, ОЗ-Эпо-252\, ОЗ-Эфк-252
 END:VEVENT
 BEGIN:VEVENT
 UID:3209fe71b713db92840a@tis-rooms

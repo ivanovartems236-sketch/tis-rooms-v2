@@ -151,7 +151,8 @@ DTEND;TZID=Europe/Moscow:20261211T154000
 SUMMARY:Производственный менеджмент (Практи
  ка)
 LOCATION:К-217
-DESCRIPTION:4 пара · Ионова А.Ч. · группы: ОЗ-М-242
+DESCRIPTION:4 пара · Ионова А.Ч. · группы: ОЗ-М-231\
+ , ОЗ-М-242\, ОЗ-Эпо-231
 END:VEVENT
 BEGIN:VEVENT
 UID:02fe72fc217f1b696aba@tis-rooms
@@ -205,12 +206,11 @@ DESCRIPTION:3 пара · Зайченко И.А. · группы: О-Эб
  у-251
 END:VEVENT
 BEGIN:VEVENT
-UID:73322e8156c53f03fef5@tis-rooms
+UID:55b5c14b501b7a69d103@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261214T155000
 DTEND;TZID=Europe/Moscow:20261214T172500
-SUMMARY:Деловые и научные коммуникации (Лекц
- ия)
+SUMMARY:зач.Управление проектами
 LOCATION:К-217
 DESCRIPTION:5 пара · Ионова А.Ч. · группы: О-МЭ-261
 END:VEVENT
@@ -246,6 +246,28 @@ DESCRIPTION:3 пара · Зайченко И.А. · группы: ОЗ-М-
  251\, ОЗ-М-252
 END:VEVENT
 BEGIN:VEVENT
+UID:1d940d820b39ad32a8b6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T140500
+DTEND;TZID=Europe/Moscow:20261215T154000
+SUMMARY:зчО.Организация командной деятельно
+ сти
+LOCATION:К-217
+DESCRIPTION:4 пара · Зайченко И.А. · группы: О-МЭ-
+ 261
+END:VEVENT
+BEGIN:VEVENT
+UID:7d108cfef44e9ae52a30@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T173500
+DTEND;TZID=Europe/Moscow:20261215T191000
+SUMMARY:Компьютерные технологии в науке (Лек
+ ция)
+LOCATION:К-217
+DESCRIPTION:6 пара · Черепов П.В. · группы: О-МЭ-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
 UID:094ce009e854b23a4bcd@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261216T122000
@@ -256,6 +278,16 @@ DESCRIPTION:3 пара · Зайченко И.А. · группы: ОЗ-М-
  251
 END:VEVENT
 BEGIN:VEVENT
+UID:d30db32af0b8aa055fe0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T140500
+DTEND;TZID=Europe/Moscow:20261216T154000
+SUMMARY:зач.Теория решения изобретательских
+  задач
+LOCATION:К-217
+DESCRIPTION:4 пара · Ионова А.Ч. · группы: О-МЭ-261
+END:VEVENT
+BEGIN:VEVENT
 UID:2064029cfc07f975f12d@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261216T155000
@@ -264,28 +296,6 @@ SUMMARY:Микроэкономика (продвинутый уровень
  ) (Практика)
 LOCATION:К-217
 DESCRIPTION:5 пара · Семенова Н.В. · группы: О-МЭ-
- 261
-END:VEVENT
-BEGIN:VEVENT
-UID:f7b41490631d64b51161@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T173500
-DTEND;TZID=Europe/Moscow:20261216T191000
-SUMMARY:Компьютерные технологии в науке (Лек
- ция)
-LOCATION:К-217
-DESCRIPTION:6 пара · Черепов П.В. · группы: О-МЭ-26
- 1
-END:VEVENT
-BEGIN:VEVENT
-UID:48442eed525accc83b59@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T192000
-DTEND;TZID=Europe/Moscow:20261216T205500
-SUMMARY:Микроэкономика (продвинутый уровень
- ) (Лекция)
-LOCATION:К-217
-DESCRIPTION:7 пара · Семенова Н.В. · группы: О-МЭ-
  261
 END:VEVENT
 BEGIN:VEVENT
@@ -333,6 +343,49 @@ DESCRIPTION:3 пара · Ионова А.Ч. · группы: ОЗ-Эпо-
  251
 END:VEVENT
 BEGIN:VEVENT
+UID:c0c3e5886ea739c6c12d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T083000
+DTEND;TZID=Europe/Moscow:20261221T100500
+SUMMARY:зач.Бухгалтерская финансовая отчетн
+ ость
+LOCATION:К-217
+DESCRIPTION:1 пара · Зайченко И.А. · группы: ОЗ-Э
+ бу-252
+END:VEVENT
+BEGIN:VEVENT
+UID:fbd2d398cabf0032b10a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T101500
+DTEND;TZID=Europe/Moscow:20261221T115000
+SUMMARY:зач.Бизнес-планирование
+LOCATION:К-217
+DESCRIPTION:2 пара · Ионова А.Ч. · группы: ОЗ-М-231\
+ , ОЗ-М-242\, ОЗ-Эбу-231\, ОЗ-Эбу-242\, ОЗ-Эпо-231\, ОЗ
+ -Эпо-242
+END:VEVENT
+BEGIN:VEVENT
+UID:a39c7c782b9d4ffc1a0d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T122000
+DTEND;TZID=Europe/Moscow:20261221T135500
+SUMMARY:зчО.История предпринимательства
+LOCATION:К-217
+DESCRIPTION:3 пара · Семенова Н.В. · группы: ОЗ-М-
+ 262
+END:VEVENT
+BEGIN:VEVENT
+UID:cfaad41a9ed28942b83c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T083000
+DTEND;TZID=Europe/Moscow:20261222T100500
+SUMMARY:зчО.Документирование управленческо
+ й деятельности
+LOCATION:К-217
+DESCRIPTION:1 пара · Шведова Н.Н. · группы: ОЗ-М-25
+ 1
+END:VEVENT
+BEGIN:VEVENT
 UID:c9b96141f9815447057b@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261222T101500
@@ -364,6 +417,78 @@ DESCRIPTION:4 пара · Зайченко И.А. · группы: О-Эб
  у-251
 END:VEVENT
 BEGIN:VEVENT
+UID:f0786c066e45ea1fd00a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T173500
+DTEND;TZID=Europe/Moscow:20261222T191000
+SUMMARY:зач.Статистика: социально-экономиче
+ ская статистика
+LOCATION:К-217
+DESCRIPTION:6 пара · Зайченко И.А. · группы: ОЗ-Э
+ по-251
+END:VEVENT
+BEGIN:VEVENT
+UID:91f6d6acccfc809a1352@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T192000
+DTEND;TZID=Europe/Moscow:20261222T205500
+SUMMARY:зчО.Самоменеджмент
+LOCATION:К-217
+DESCRIPTION:7 пара · Зайченко И.А. · группы: ОЗ-Э
+ по-251
+END:VEVENT
+BEGIN:VEVENT
+UID:c5260152fa9fa77a3819@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T083000
+DTEND;TZID=Europe/Moscow:20261223T100500
+SUMMARY:зач.Экономика отрасли
+LOCATION:К-217
+DESCRIPTION:1 пара · Ионова А.Ч. · группы: ОЗ-Эпо-
+ 252
+END:VEVENT
+BEGIN:VEVENT
+UID:6dbc62b6c347906b1eda@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T101500
+DTEND;TZID=Europe/Moscow:20261223T115000
+SUMMARY:зач.Организация предпринимательско
+ й деятельности
+LOCATION:К-217
+DESCRIPTION:2 пара · Ионова А.Ч. · группы: ОЗ-М-251\
+ , ОЗ-М-252\, ОЗ-Эпо-252\, ОЗ-Эфк-252
+END:VEVENT
+BEGIN:VEVENT
+UID:a4cc68a2d9049dea8026@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T122000
+DTEND;TZID=Europe/Moscow:20261223T135500
+SUMMARY:зчО.Основы проектной деятельности
+LOCATION:К-217
+DESCRIPTION:3 пара · Шведова Н.Н. · группы: ОЗ-М-26
+ 2
+END:VEVENT
+BEGIN:VEVENT
+UID:4f86fed01f6a1ecc867b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T140500
+DTEND;TZID=Europe/Moscow:20261223T154000
+SUMMARY:зчО.Теория организации
+LOCATION:К-217
+DESCRIPTION:4 пара · Семенова Н.В. · группы: ОЗ-М-
+ 262
+END:VEVENT
+BEGIN:VEVENT
+UID:fd9cef555d443ca71a31@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T101500
+DTEND;TZID=Europe/Moscow:20261224T115000
+SUMMARY:зач.Региональная экономика
+LOCATION:К-217
+DESCRIPTION:2 пара · Зайченко И.А. · группы: ОЗ-Э
+ по-241
+END:VEVENT
+BEGIN:VEVENT
 UID:5fa9eff184979638d49e@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261224T122000
@@ -382,6 +507,46 @@ DTEND;TZID=Europe/Moscow:20261224T154000
 SUMMARY:зач.Инновационный менеджмент
 LOCATION:К-217
 DESCRIPTION:4 пара · Ионова А.Ч. · группы: О-МКИ-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:fcfc4708b4d6b462b8ab@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T083000
+DTEND;TZID=Europe/Moscow:20261225T100500
+SUMMARY:зач.Налоги и налогообложение
+LOCATION:К-217
+DESCRIPTION:1 пара · Шведова Н.Н. · группы: ОЗ-Эб
+ у-242\, ОЗ-Эпо-242
+END:VEVENT
+BEGIN:VEVENT
+UID:9b359f837eb7ec56c372@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T101500
+DTEND;TZID=Europe/Moscow:20261225T115000
+SUMMARY:зач.Теоретические основы прогнозиро
+ вания
+LOCATION:К-217
+DESCRIPTION:2 пара · Ионова А.Ч. · группы: ОЗ-М-231
+END:VEVENT
+BEGIN:VEVENT
+UID:ac7f389c6ff5f23ce1e2@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T122000
+DTEND;TZID=Europe/Moscow:20261225T135500
+SUMMARY:зач.Производственный менеджмент
+LOCATION:К-217
+DESCRIPTION:3 пара · Ионова А.Ч. · группы: ОЗ-Эпо-
+ 231
+END:VEVENT
+BEGIN:VEVENT
+UID:fcf012cb99210340312e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T140500
+DTEND;TZID=Europe/Moscow:20261225T154000
+SUMMARY:зчО.Основы проектной деятельности
+LOCATION:К-217
+DESCRIPTION:4 пара · Шведова Н.Н. · группы: ОЗ-М-26
  1
 END:VEVENT
 END:VCALENDAR

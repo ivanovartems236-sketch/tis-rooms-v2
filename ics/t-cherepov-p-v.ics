@@ -304,7 +304,7 @@ SUMMARY:Системы искусственного интеллекта (
  Лекция)
 LOCATION:В-201
 DESCRIPTION:1 пара · Черепов П.В. · группы: О-Икс
- М-231\, О-ИстТ-231\, О-Рт-231
+ М-231\, О-ИстТ-231\, О-Рт-231\, ОЗ-Рт-231
 END:VEVENT
 BEGIN:VEVENT
 UID:2c4486d4164719f1fbbf@tis-rooms
@@ -326,7 +326,7 @@ SUMMARY:Системы искусственного интеллекта (
  Практика)
 LOCATION:К-408
 DESCRIPTION:2 пара · Черепов П.В. · группы: О-Икс
- М-231\, О-ИстТ-231\, О-Рт-231
+ М-231\, О-ИстТ-231\, О-Рт-231\, ОЗ-Рт-231
 END:VEVENT
 BEGIN:VEVENT
 UID:b1a47bc02472cc47ddd6@tis-rooms
@@ -340,6 +340,17 @@ DESCRIPTION:3 пара · Черепов П.В. · группы: ОЗ-Ис
  тТ-241
 END:VEVENT
 BEGIN:VEVENT
+UID:a69253135f40eaab6d3e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T140500
+DTEND;TZID=Europe/Moscow:20261214T154000
+SUMMARY:Модели и методы проектирования инфо
+ рмационных систем (Лаб.)
+LOCATION:В-202
+DESCRIPTION:4 пара · Черепов П.В. · группы: О-МИС
+ Т-261
+END:VEVENT
+BEGIN:VEVENT
 UID:9f9077b782c9c0e80a92@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261214T155000
@@ -351,15 +362,26 @@ DESCRIPTION:5 пара · Черепов П.В. · группы: О-МИС
  Т-261\, ОЗ-МИСТ-261
 END:VEVENT
 BEGIN:VEVENT
-UID:9e05ddc29410cb9dec2e@tis-rooms
+UID:aa1e2fe3a2bffe340eb9@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261214T192000
 DTEND;TZID=Europe/Moscow:20261214T205500
-SUMMARY:Модели и методы проектирования инфо
- рмационных систем (Лаб.)
-LOCATION:В-202
-DESCRIPTION:7 пара · Черепов П.В. · группы: О-МИС
- Т-261
+SUMMARY:Компьютерные технологии в науке (Лаб
+ .)
+LOCATION:К-501
+DESCRIPTION:7 пара · Черепов П.В. · группы: О-МЭ-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:f1625237e99a29807735@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T083000
+DTEND;TZID=Europe/Moscow:20261215T100500
+SUMMARY:зач.Модели и методы проектирования и
+ нформационных систем
+LOCATION:К-501
+DESCRIPTION:1 пара · Черепов П.В. · группы: О-МИС
+ Т-261\, ОЗ-МИСТ-261
 END:VEVENT
 BEGIN:VEVENT
 UID:fe7fcbaa41add556ae52@tis-rooms
@@ -395,26 +417,46 @@ DESCRIPTION:5 пара · Черепов П.В. · группы: О-МИС
  Т-261\, ОЗ-МИСТ-261
 END:VEVENT
 BEGIN:VEVENT
-UID:6e47c1cf1f08ef99eb73@tis-rooms
+UID:6e1602e3b3e8fd3e2b53@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T173500
 DTEND;TZID=Europe/Moscow:20261215T191000
-SUMMARY:Цифровые технологии в профессиональ
- ной деятельности (Лаб.)
-LOCATION:В-202
+SUMMARY:Компьютерные технологии в науке (Лек
+ ция)
+LOCATION:К-217
 DESCRIPTION:6 пара · Черепов П.В. · группы: О-МЭ-26
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:908f612e35b440cc4def@tis-rooms
+UID:120d82342b577ac20213@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T192000
 DTEND;TZID=Europe/Moscow:20261215T205500
-SUMMARY:Компьютерные технологии в науке (Лаб
- .)
+SUMMARY:Цифровые технологии в профессиональ
+ ной деятельности (Лаб.)
 LOCATION:В-202
 DESCRIPTION:7 пара · Черепов П.В. · группы: О-МЭ-26
  1
+END:VEVENT
+BEGIN:VEVENT
+UID:dda1b88d0a34bc038d98@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T083000
+DTEND;TZID=Europe/Moscow:20261216T100500
+SUMMARY:зач.Компьютерные технологии в науке
+LOCATION:В-202
+DESCRIPTION:1 пара · Черепов П.В. · группы: О-МЭ-26
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:50628331a6a1fa5a26fc@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T101500
+DTEND;TZID=Europe/Moscow:20261216T115000
+SUMMARY:зач.Управление проектами
+LOCATION:К-501
+DESCRIPTION:2 пара · Черепов П.В. · группы: О-МИС
+ Т-261\, ОЗ-МИСТ-261
 END:VEVENT
 BEGIN:VEVENT
 UID:ed52dd288bc2e55bdfdd@tis-rooms
@@ -438,26 +480,26 @@ DESCRIPTION:4 пара · Черепов П.В. · группы: О-Ист
  Т-261
 END:VEVENT
 BEGIN:VEVENT
-UID:3d6b3685307fa3d95a1f@tis-rooms
+UID:0c18babcace671c7e64e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T155000
+DTEND;TZID=Europe/Moscow:20261216T172500
+SUMMARY:Современные проблемы науки и произв
+ одства (информационные системы) (Лаб.)
+LOCATION:К-406
+DESCRIPTION:5 пара · Черепов П.В. · группы: О-МИС
+ Т-261
+END:VEVENT
+BEGIN:VEVENT
+UID:b02a8e08f2f05fdd8761@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261216T173500
 DTEND;TZID=Europe/Moscow:20261216T191000
-SUMMARY:Компьютерные технологии в науке (Лек
- ция)
-LOCATION:К-217
+SUMMARY:зач.Цифровые технологии в профессио
+ нальной деятельности
+LOCATION:К-501
 DESCRIPTION:6 пара · Черепов П.В. · группы: О-МЭ-26
  1
-END:VEVENT
-BEGIN:VEVENT
-UID:e5415da28e08d7763e97@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T192000
-DTEND;TZID=Europe/Moscow:20261216T205500
-SUMMARY:Современные проблемы науки и произв
- одства (информационные системы) (Лаб.)
-LOCATION:В-202
-DESCRIPTION:7 пара · Черепов П.В. · группы: О-МИС
- Т-261
 END:VEVENT
 BEGIN:VEVENT
 UID:4b6983d1b12861f4af37@tis-rooms
@@ -543,7 +585,7 @@ SUMMARY:Основы проектной деятельности (Прак
  тика)
 LOCATION:К-406
 DESCRIPTION:1 пара · Колосова О.Ю. / Черепов П.В. 
- · группы: О-ИстТ-261
+ · группы: О-ИстТ-261\, ОЗ-ИстТ-261
 END:VEVENT
 BEGIN:VEVENT
 UID:c8b4f4cc0337ff0dc545@tis-rooms
@@ -563,7 +605,7 @@ DTEND;TZID=Europe/Moscow:20261221T135500
 SUMMARY:зчО.Основы проектной деятельности
 LOCATION:К-501
 DESCRIPTION:3 пара · Черепов П.В. · группы: О-Ист
- Т-261
+ Т-261\, ОЗ-ИстТ-261
 END:VEVENT
 BEGIN:VEVENT
 UID:e2332d323be50287c4db@tis-rooms
@@ -585,7 +627,7 @@ SUMMARY:зач.Системы искусственного интеллек
  та
 LOCATION:К-501
 DESCRIPTION:2 пара · Черепов П.В. · группы: О-Икс
- М-231\, О-ИстТ-231\, О-Рт-231
+ М-231\, О-ИстТ-231\, О-Рт-231\, ОЗ-Рт-231
 END:VEVENT
 BEGIN:VEVENT
 UID:7734d90e8e282067f8c1@tis-rooms
@@ -598,6 +640,17 @@ DESCRIPTION:1 пара · Черепов П.В. · группы: О-Ист
  Т-261
 END:VEVENT
 BEGIN:VEVENT
+UID:aa52444096ec1f7a7f75@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T101500
+DTEND;TZID=Europe/Moscow:20261224T115000
+SUMMARY:зач.Теория информационных процессов
+  и систем
+LOCATION:К-501
+DESCRIPTION:2 пара · Черепов П.В. · группы: ОЗ-Ис
+ тТ-241
+END:VEVENT
+BEGIN:VEVENT
 UID:590a564f5d836099e4e9@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261224T122000
@@ -605,7 +658,7 @@ DTEND;TZID=Europe/Moscow:20261224T135500
 SUMMARY:зач.Введение в профессию
 LOCATION:К-502
 DESCRIPTION:3 пара · Черепов П.В. · группы: О-Ист
- Т-261
+ Т-261\, ОЗ-ИстТ-261
 END:VEVENT
 BEGIN:VEVENT
 UID:b6c26e4ca7d4ff11f6bf@tis-rooms

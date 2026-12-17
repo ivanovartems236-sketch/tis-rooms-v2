@@ -165,7 +165,7 @@ SUMMARY:Системы искусственного интеллекта (
  Лекция)
 LOCATION:В-201
 DESCRIPTION:1 пара · Черепов П.В. · группы: О-Икс
- М-231\, О-ИстТ-231\, О-Рт-231
+ М-231\, О-ИстТ-231\, О-Рт-231\, ОЗ-Рт-231
 END:VEVENT
 BEGIN:VEVENT
 UID:95ad5b54e73fa6e41589@tis-rooms
@@ -233,17 +233,6 @@ DESCRIPTION:4 пара · Архипов В.В. · группы: О-Исп-
  9-251
 END:VEVENT
 BEGIN:VEVENT
-UID:2a2618e714b5673442c8@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T155000
-DTEND;TZID=Europe/Moscow:20261216T172500
-SUMMARY:Математические модели информационн
- ых процессов (Практика)
-LOCATION:В-201
-DESCRIPTION:5 пара · Янковец Ю.Г. / Саиег Т.Х. · гр
- уппы: О-МИСТ-261
-END:VEVENT
-BEGIN:VEVENT
 UID:e4238387760260762724@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261217T101500
@@ -276,6 +265,39 @@ DESCRIPTION:2 пара · Черепов П.В. · группы: О-Ист
  Т-231
 END:VEVENT
 BEGIN:VEVENT
+UID:3c04eea04491daea1dcc@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T083000
+DTEND;TZID=Europe/Moscow:20261222T100500
+SUMMARY:зчО.Электротехника и электроника
+LOCATION:В-201
+DESCRIPTION:1 пара · Шепеть И.П. · группы: ОЗ-Ист
+ Т-251
+END:VEVENT
+BEGIN:VEVENT
+UID:55b752f706e33318dbe1@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T101500
+DTEND;TZID=Europe/Moscow:20261222T115000
+SUMMARY:зач.Стандартизация\, сертификация и 
+ контроль качества информационных систе
+ м
+LOCATION:В-201
+DESCRIPTION:2 пара · Следский А.А. · группы: ОЗ-И
+ стТ-251
+END:VEVENT
+BEGIN:VEVENT
+UID:30a2389c52fe708538f9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T122000
+DTEND;TZID=Europe/Moscow:20261222T135500
+SUMMARY:зач.Системы компьютерного моделиров
+ ания
+LOCATION:В-201
+DESCRIPTION:3 пара · Литвин Д.Б. · группы: ОЗ-Ист
+ Т-251
+END:VEVENT
+BEGIN:VEVENT
 UID:76ea2f72a8fcbf7ed5e4@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261223T083000
@@ -285,5 +307,16 @@ SUMMARY:Системы искусственного интеллекта (
 LOCATION:В-201
 DESCRIPTION:1 пара · Черепов П.В. · группы: О-Икс
  М-231\, О-ИстТ-231\, О-Рт-231
+END:VEVENT
+BEGIN:VEVENT
+UID:2dd4c2f9a02c377d22c5@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T101500
+DTEND;TZID=Europe/Moscow:20261223T115000
+SUMMARY:зач.Инфокоммуникационные системы и 
+ сети
+LOCATION:В-201
+DESCRIPTION:2 пара · Шепеть И.П. · группы: ОЗ-Ист
+ Т-241
 END:VEVENT
 END:VCALENDAR

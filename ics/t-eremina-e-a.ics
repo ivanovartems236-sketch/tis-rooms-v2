@@ -227,6 +227,17 @@ DESCRIPTION:1 пара · Еремина Е.А. · группы: О-Ки-24
  1
 END:VEVENT
 BEGIN:VEVENT
+UID:122a3c0ad6eac900f6e8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T101500
+DTEND;TZID=Europe/Moscow:20261221T115000
+SUMMARY:зач.Сертификация изделий легкой про
+ мышленности
+LOCATION:К-612
+DESCRIPTION:2 пара · Еремина Е.А. · группы: ОЗ-Ки-
+ 241
+END:VEVENT
+BEGIN:VEVENT
 UID:9592d3b19294d8539eac@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261221T122000

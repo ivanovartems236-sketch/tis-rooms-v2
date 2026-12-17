@@ -151,4 +151,108 @@ LOCATION:К-504
 DESCRIPTION:2 пара · Герман Р.Э. · группы: ОЗ-Эпо-
  252
 END:VEVENT
+BEGIN:VEVENT
+UID:0536a4a2829397826245@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T101500
+DTEND;TZID=Europe/Moscow:20261221T115000
+SUMMARY:зач.Маркетинг
+LOCATION:К-210
+DESCRIPTION:2 пара · Семенова Л.В. · группы: ОЗ-Э
+ по-252
+END:VEVENT
+BEGIN:VEVENT
+UID:11bd6c12af02d22bdf12@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261221T122000
+DTEND;TZID=Europe/Moscow:20261221T135500
+SUMMARY:зач.Мировая экономика и международн
+ ые экономические отношения
+LOCATION:В-301
+DESCRIPTION:3 пара · Ионова А.Ч. · группы: ОЗ-Эпо-
+ 252
+END:VEVENT
+BEGIN:VEVENT
+UID:2abcf2dac1885b075f9e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T155000
+DTEND;TZID=Europe/Moscow:20261222T172500
+SUMMARY:зач.Этика профессиональной деятельн
+ ости
+LOCATION:К-210
+DESCRIPTION:5 пара · Зайченко И.А. · группы: ОЗ-Э
+ по-252
+END:VEVENT
+BEGIN:VEVENT
+UID:f189ac4acf24017c6654@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T083000
+DTEND;TZID=Europe/Moscow:20261223T100500
+SUMMARY:зач.Экономика отрасли
+LOCATION:К-217
+DESCRIPTION:1 пара · Ионова А.Ч. · группы: ОЗ-Эпо-
+ 252
+END:VEVENT
+BEGIN:VEVENT
+UID:70176c7994802ba7cf44@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T101500
+DTEND;TZID=Europe/Moscow:20261223T115000
+SUMMARY:зач.Организация предпринимательско
+ й деятельности
+LOCATION:К-217
+DESCRIPTION:2 пара · Ионова А.Ч. · группы: ОЗ-Эпо-
+ 252
+END:VEVENT
+BEGIN:VEVENT
+UID:a3d0515dad3415dbd6a6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T122000
+DTEND;TZID=Europe/Moscow:20261223T135500
+SUMMARY:зач.Общая физическая подготовка
+LOCATION:СЗ
+DESCRIPTION:3 пара · Петров О.П. · группы: ОЗ-Эпо-
+ 252
+END:VEVENT
+BEGIN:VEVENT
+UID:820fa4eebdd1b4a11386@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T083000
+DTEND;TZID=Europe/Moscow:20261224T100500
+SUMMARY:Философия (Практика)
+LOCATION:К-504
+DESCRIPTION:1 пара · Герман Р.Э. · группы: ОЗ-Эпо-
+ 252
+END:VEVENT
+BEGIN:VEVENT
+UID:83ed83a639323f35c9b1@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261224T101500
+DTEND;TZID=Europe/Moscow:20261224T115000
+SUMMARY:Менеджмент (Практика)
+LOCATION:К-107
+DESCRIPTION:2 пара · Ионова А.Ч. · группы: ОЗ-Эпо-
+ 252
+END:VEVENT
+BEGIN:VEVENT
+UID:cc069eec5e53e528d64d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T083000
+DTEND;TZID=Europe/Moscow:20261225T100500
+SUMMARY:зач.Статистика: социально-экономиче
+ ская статистика
+LOCATION:К-107
+DESCRIPTION:1 пара · Зайченко И.А. · группы: ОЗ-Э
+ по-252
+END:VEVENT
+BEGIN:VEVENT
+UID:e950ced07301d2a6f8dd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261225T101500
+DTEND;TZID=Europe/Moscow:20261225T115000
+SUMMARY:зчО.Статистика: теория статистики
+LOCATION:К-210
+DESCRIPTION:2 пара · Зайченко И.А. · группы: ОЗ-Э
+ по-252
+END:VEVENT
 END:VCALENDAR

@@ -290,6 +290,17 @@ DESCRIPTION:6 пара · Шепеть И.П. · группы: О-МИСТ-
  261
 END:VEVENT
 BEGIN:VEVENT
+UID:dd81ff56efde8a937ec9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T192000
+DTEND;TZID=Europe/Moscow:20261214T205500
+SUMMARY:зач.Теория решения изобретательских
+  задач
+LOCATION:В-202
+DESCRIPTION:7 пара · Шепеть И.П. · группы: О-МИСТ-
+ 261
+END:VEVENT
+BEGIN:VEVENT
 UID:fd96dc3469bc101cdc3b@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T155000
@@ -383,6 +394,16 @@ LOCATION:К-401
 DESCRIPTION:2 пара · Шепеть И.П. · группы: О-Рт-251
 END:VEVENT
 BEGIN:VEVENT
+UID:e3c6a57d88689516954e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T083000
+DTEND;TZID=Europe/Moscow:20261222T100500
+SUMMARY:зчО.Электротехника и электроника
+LOCATION:В-201
+DESCRIPTION:1 пара · Шепеть И.П. · группы: ОЗ-Ист
+ Т-251
+END:VEVENT
+BEGIN:VEVENT
 UID:933d83c522eeee8fc81c@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261222T101500
@@ -402,6 +423,17 @@ SUMMARY:зчО.Электротехника и электроника
 LOCATION:К-401
 DESCRIPTION:1 пара · Шепеть И.П. · группы: О-ИстТ-
  251
+END:VEVENT
+BEGIN:VEVENT
+UID:a319623f8d9a41070421@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T101500
+DTEND;TZID=Europe/Moscow:20261223T115000
+SUMMARY:зач.Инфокоммуникационные системы и 
+ сети
+LOCATION:В-201
+DESCRIPTION:2 пара · Шепеть И.П. · группы: ОЗ-Ист
+ Т-241
 END:VEVENT
 BEGIN:VEVENT
 UID:66d1b58f93d0a35190e5@tis-rooms

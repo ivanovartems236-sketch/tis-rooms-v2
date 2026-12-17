@@ -70,6 +70,16 @@ DESCRIPTION:5 пара · Солчатов М.Э. · группы: З-Ик
  сМ-231\, З-ИксЭ-231
 END:VEVENT
 BEGIN:VEVENT
+UID:0d37b53dbc17a1a3c530@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261208T083000
+DTEND;TZID=Europe/Moscow:20261208T100500
+SUMMARY:Электропреобразовательные устройст
+ ва радиоэлектронных систем (Лекция)
+LOCATION:К-413
+DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: ОЗ-Рт-231
+END:VEVENT
+BEGIN:VEVENT
 UID:15c513e985037d5f8e97@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261208T101500
@@ -221,6 +231,18 @@ DESCRIPTION:3 пара · Шаяхметов О.Х. · группы: О-Р
  т-241
 END:VEVENT
 BEGIN:VEVENT
+UID:ac71f774dd9f3ba465df@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261211T140500
+DTEND;TZID=Europe/Moscow:20261211T154000
+SUMMARY:Программно-аппаратные средства муль
+ тимедиа и компьютерной графики (Практик
+ а)
+LOCATION:К-413
+DESCRIPTION:4 пара · Братченко Н.Ю. · группы: ОЗ-
+ Рт-231
+END:VEVENT
+BEGIN:VEVENT
 UID:226a7dc1c15910ab7f97@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261211T173500
@@ -242,6 +264,30 @@ LOCATION:К-413
 DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: З-Рт-231
 END:VEVENT
 BEGIN:VEVENT
+UID:c7d9493b403af73fc39f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261212T122000
+DTEND;TZID=Europe/Moscow:20261212T135500
+SUMMARY:Диагностика и обслуживание радиоэле
+ ктронных средств бытового назначения (Л
+ екция)
+LOCATION:К-413
+DESCRIPTION:3 пара · Горяинов М.Ф. · группы: ОЗ-Р
+ т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:6cb13679bc4ec3e21101@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261212T140500
+DTEND;TZID=Europe/Moscow:20261212T154000
+SUMMARY:Диагностика и обслуживание радиоэле
+ ктронных средств бытового назначения (П
+ рактика)
+LOCATION:К-413
+DESCRIPTION:4 пара · Горяинов М.Ф. · группы: ОЗ-Р
+ т-231
+END:VEVENT
+BEGIN:VEVENT
 UID:a1cbb2c2b8df077c244d@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261214T122000
@@ -261,6 +307,16 @@ SUMMARY:Общая теория связи (Лекция)
 LOCATION:К-413
 DESCRIPTION:4 пара · Сагдеев К.М. · группы: О-Икс
  М-241
+END:VEVENT
+BEGIN:VEVENT
+UID:abfe34249805f6c0f7c0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T101500
+DTEND;TZID=Europe/Moscow:20261215T115000
+SUMMARY:Электропреобразовательные устройст
+ ва радиоэлектронных систем (Лекция)
+LOCATION:К-413
+DESCRIPTION:2 пара · Дюдюн Д.Е. · группы: ОЗ-Рт-231
 END:VEVENT
 BEGIN:VEVENT
 UID:ae3c0494c2ead96d13d4@tis-rooms
@@ -578,5 +634,28 @@ SUMMARY:зач.Основы автомобильной электроник
 LOCATION:К-413
 DESCRIPTION:2 пара · Горяинов М.Ф. · группы: О-Рт-
  241
+END:VEVENT
+BEGIN:VEVENT
+UID:f3e1d5046f27d36aeb3b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261226T122000
+DTEND;TZID=Europe/Moscow:20261226T135500
+SUMMARY:зач.Диагностика и обслуживание ради
+ оэлектронных средств бытового назначен
+ ия
+LOCATION:К-413
+DESCRIPTION:3 пара · Горяинов М.Ф. · группы: ОЗ-Р
+ т-231
+END:VEVENT
+BEGIN:VEVENT
+UID:56d9e83ec151ed70ac95@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261226T140500
+DTEND;TZID=Europe/Moscow:20261226T154000
+SUMMARY:зач.Основы автомобильной электроник
+ и
+LOCATION:К-413
+DESCRIPTION:4 пара · Горяинов М.Ф. · группы: ОЗ-Р
+ т-231
 END:VEVENT
 END:VCALENDAR

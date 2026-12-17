@@ -318,6 +318,16 @@ LOCATION:К-506
 DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: О-Рт-231
 END:VEVENT
 BEGIN:VEVENT
+UID:f22052f0a23a2f9a91c6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T101500
+DTEND;TZID=Europe/Moscow:20261222T115000
+SUMMARY:зач.Электропреобразовательные устр
+ ойства радиоэлектронных систем
+LOCATION:К-506
+DESCRIPTION:2 пара · Дюдюн Д.Е. · группы: ОЗ-Рт-231
+END:VEVENT
+BEGIN:VEVENT
 UID:8c9007db8cfa06b4ae84@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261223T122000

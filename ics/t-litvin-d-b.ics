@@ -220,6 +220,17 @@ DESCRIPTION:2 пара · Литвин Д.Б. · группы: О-ИксМ-
  251\, О-ИстТ-251\, О-Рт-251
 END:VEVENT
 BEGIN:VEVENT
+UID:cefa845b6859c5d8ac09@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T122000
+DTEND;TZID=Europe/Moscow:20261222T135500
+SUMMARY:зач.Системы компьютерного моделиров
+ ания
+LOCATION:В-201
+DESCRIPTION:3 пара · Литвин Д.Б. · группы: ОЗ-Ист
+ Т-251
+END:VEVENT
+BEGIN:VEVENT
 UID:f516c17031a249b8a79d@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261222T140500

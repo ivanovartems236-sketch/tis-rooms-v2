@@ -241,26 +241,47 @@ DESCRIPTION:1 пара · Кудашина В.Л. · группы: ОЗ-И
  стТ-261\, ОЗ-Ки-261\, ОЗ-М-261\, ОЗ-М-262
 END:VEVENT
 BEGIN:VEVENT
-UID:41eaad1444aef116845e@tis-rooms
+UID:8cdbc8fc49e268083706@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T101500
+DTEND;TZID=Europe/Moscow:20261215T115000
+SUMMARY:зач.Специальные главы математики
+LOCATION:К-301
+DESCRIPTION:2 пара · Левшенков В.Н. · группы: О-М
+ ИСТ-261\, ОЗ-МИСТ-261
+END:VEVENT
+BEGIN:VEVENT
+UID:ace62345c6fe135d9cdd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T122000
+DTEND;TZID=Europe/Moscow:20261215T135500
+SUMMARY:Профессиональная коммуникация на ин
+ остранном языке (Практика)
+LOCATION:К-301
+DESCRIPTION:3 пара · Кудашина В.Л. · группы: О-МЭ-
+ 261
+END:VEVENT
+BEGIN:VEVENT
+UID:050f0c0d8c8fe4fc333d@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T155000
 DTEND;TZID=Europe/Moscow:20261215T172500
-SUMMARY:Профессиональная коммуникация на ин
- остранном языке (Практика)
+SUMMARY:зач.Профессиональная коммуникация н
+ а иностранном языке
 LOCATION:К-301
 DESCRIPTION:5 пара · Кудашина В.Л. · группы: О-МЭ-
  261
 END:VEVENT
 BEGIN:VEVENT
-UID:66125ef57a00bb88581d@tis-rooms
+UID:95470ffdc9f0f6c4a56d@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T173500
 DTEND;TZID=Europe/Moscow:20261215T191000
-SUMMARY:Профессиональная коммуникация на ин
- остранном языке (Практика)
+SUMMARY:зач.Профессиональная коммуникация н
+ а иностранном языке
 LOCATION:К-301
 DESCRIPTION:6 пара · Смирнова Н.Г. · группы: О-МИ
- СТ-261
+ СТ-261\, ОЗ-МИСТ-261
 END:VEVENT
 BEGIN:VEVENT
 UID:49e46b30e70d45d65cc0@tis-rooms
@@ -413,6 +434,16 @@ SUMMARY:Деловая культура (Практика)
 LOCATION:К-301
 DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
  Дп-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:5e3191efb7c85edbc3af@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261223T140500
+DTEND;TZID=Europe/Moscow:20261223T154000
+SUMMARY:зач.Химия
+LOCATION:К-301
+DESCRIPTION:4 пара · Левшенков В.Н. · группы: ОЗ-
+ Ки-261
 END:VEVENT
 BEGIN:VEVENT
 UID:0473d784dfb357995ee4@tis-rooms

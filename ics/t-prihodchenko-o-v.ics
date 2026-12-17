@@ -347,7 +347,7 @@ DTEND;TZID=Europe/Moscow:20261221T135500
 SUMMARY:зач.Введение в профессию
 LOCATION:К-313
 DESCRIPTION:3 пара · Приходченко О.В. · группы: О
- -Ки-261
+ -Ки-261\, ОЗ-Ки-261
 END:VEVENT
 BEGIN:VEVENT
 UID:6b4111c3f2b1bb3b3669@tis-rooms
@@ -421,7 +421,7 @@ DTEND;TZID=Europe/Moscow:20261223T135500
 SUMMARY:зчО.Основы проектной деятельности
 LOCATION:К-504
 DESCRIPTION:3 пара · Приходченко О.В. · группы: О
- -Ки-261\, О-Тб-261\, О-Тм-261
+ -Ки-261\, О-Тб-261\, О-Тм-261\, ОЗ-Ки-261
 END:VEVENT
 BEGIN:VEVENT
 UID:6a800b270570e2ca340f@tis-rooms

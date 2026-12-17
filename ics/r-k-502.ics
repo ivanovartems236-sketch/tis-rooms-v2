@@ -249,6 +249,17 @@ DESCRIPTION:4 пара · Левшенков В.Н. · группы: ОЗ-
  Ки-261
 END:VEVENT
 BEGIN:VEVENT
+UID:e3f00a2bf9856d8b7823@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T173500
+DTEND;TZID=Europe/Moscow:20261216T191000
+SUMMARY:зач.Математические модели информаци
+ онных процессов
+LOCATION:К-502
+DESCRIPTION:6 пара · Саиег Т.Х. · группы: О-МИСТ-26
+ 1\, ОЗ-МИСТ-261
+END:VEVENT
+BEGIN:VEVENT
 UID:9120d501505c3b48b944@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261217T083000
@@ -415,7 +426,7 @@ DTEND;TZID=Europe/Moscow:20261224T135500
 SUMMARY:зач.Введение в профессию
 LOCATION:К-502
 DESCRIPTION:3 пара · Черепов П.В. · группы: О-Ист
- Т-261
+ Т-261\, ОЗ-ИстТ-261
 END:VEVENT
 BEGIN:VEVENT
 UID:f9412951faeda78a6d5e@tis-rooms

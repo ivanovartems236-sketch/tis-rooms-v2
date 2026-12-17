@@ -253,6 +253,17 @@ DESCRIPTION:2 пара · Саиег Т.Х. · группы: З-ИстТ-23
  1\, З-ИстУ-231
 END:VEVENT
 BEGIN:VEVENT
+UID:102a0aacba43f5119ad6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261214T101500
+DTEND;TZID=Europe/Moscow:20261214T115000
+SUMMARY:Математические модели информационн
+ ых процессов (Практика)
+LOCATION:К-406
+DESCRIPTION:2 пара · Янковец Ю.Г. / Саиег Т.Х. · гр
+ уппы: О-МИСТ-261
+END:VEVENT
+BEGIN:VEVENT
 UID:e29eae080fb6fbb2b1f6@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261214T122000
@@ -339,6 +350,17 @@ LOCATION:К-406
 DESCRIPTION:3 пара · Саиег Т.Х. · группы: О-Рт-251
 END:VEVENT
 BEGIN:VEVENT
+UID:c4b604e65a7cd1fede53@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T155000
+DTEND;TZID=Europe/Moscow:20261216T172500
+SUMMARY:Современные проблемы науки и произв
+ одства (информационные системы) (Лаб.)
+LOCATION:К-406
+DESCRIPTION:5 пара · Черепов П.В. · группы: О-МИС
+ Т-261
+END:VEVENT
+BEGIN:VEVENT
 UID:b7d03e05adfa6c5646b0@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261217T083000
@@ -379,7 +401,7 @@ SUMMARY:Основы проектной деятельности (Прак
  тика)
 LOCATION:К-406
 DESCRIPTION:1 пара · Колосова О.Ю. / Черепов П.В. 
- · группы: О-ИстТ-261
+ · группы: О-ИстТ-261\, ОЗ-ИстТ-261
 END:VEVENT
 BEGIN:VEVENT
 UID:3366012074ddcda074da@tis-rooms

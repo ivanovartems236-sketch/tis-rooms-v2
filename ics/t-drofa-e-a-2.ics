@@ -433,7 +433,8 @@ DTEND;TZID=Europe/Moscow:20261223T135500
 SUMMARY:зач.Конструктивное моделирование од
  ежды
 LOCATION:В-301
-DESCRIPTION:3 пара · Дрофа Е.А. · группы: О-Ки-241
+DESCRIPTION:3 пара · Дрофа Е.А. · группы: О-Ки-241\, 
+ ОЗ-Ки-241
 END:VEVENT
 BEGIN:VEVENT
 UID:259051c99aec328d8b84@tis-rooms

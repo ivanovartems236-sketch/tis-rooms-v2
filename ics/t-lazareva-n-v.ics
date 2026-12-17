@@ -93,7 +93,7 @@ SUMMARY:Проектирование услуг на предприятия
  х сервиса (Практика)
 LOCATION:К-204
 DESCRIPTION:3 пара · Лазарева Н.В. · группы: О-Сж-
- 231\, О-Сп-231\, О-Ст-231
+ 231\, О-Сп-231\, О-Ст-231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:f9fde4715cc9adae69c2@tis-rooms
@@ -104,7 +104,7 @@ SUMMARY:Экономический анализ деятельности с
  ервисного предприятия (Лекция)
 LOCATION:К-204
 DESCRIPTION:4 пара · Лазарева Н.В. · группы: О-Сж-
- 231\, О-Сп-231\, О-Ст-231
+ 231\, О-Сп-231\, О-Ст-231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:36eaf9d52826a60e3226@tis-rooms
@@ -115,7 +115,7 @@ SUMMARY:Экономический анализ деятельности с
  ервисного предприятия (Практика)
 LOCATION:К-204
 DESCRIPTION:5 пара · Лазарева Н.В. · группы: О-Сж-
- 231\, О-Сп-231\, О-Ст-231
+ 231\, О-Сп-231\, О-Ст-231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:dfdd5ed5362a66571454@tis-rooms
@@ -180,7 +180,7 @@ SUMMARY:Экономический анализ деятельности с
  ервисного предприятия (Лекция)
 LOCATION:К-208
 DESCRIPTION:2 пара · Лазарева Н.В. · группы: О-Сж-
- 231\, О-Сп-231\, О-Ст-231
+ 231\, О-Сп-231\, О-Ст-231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:a5af86a0fc233d1aab65@tis-rooms
@@ -191,7 +191,7 @@ SUMMARY:Экономический анализ деятельности с
  ервисного предприятия (Практика)
 LOCATION:К-201
 DESCRIPTION:3 пара · Лазарева Н.В. · группы: О-Сж-
- 231\, О-Сп-231\, О-Ст-231
+ 231\, О-Сп-231\, О-Ст-231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:1505907b2a7ca66e1e05@tis-rooms
@@ -214,6 +214,17 @@ DESCRIPTION:1 пара · Лазарева Н.В. · группы: О-Ст-
  261
 END:VEVENT
 BEGIN:VEVENT
+UID:0fcaadf3d014b637f30f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T122000
+DTEND;TZID=Europe/Moscow:20261215T135500
+SUMMARY:Проектирование услуг на предприятия
+ х сервиса (Лекция)
+LOCATION:К-106
+DESCRIPTION:3 пара · Лазарева Н.В. · группы: ОЗ-С
+ п-231
+END:VEVENT
+BEGIN:VEVENT
 UID:7d70f7a25c1798df69a4@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261216T083000
@@ -232,7 +243,7 @@ SUMMARY:Проектирование услуг на предприятия
  х сервиса (Практика)
 LOCATION:К-208
 DESCRIPTION:2 пара · Лазарева Н.В. · группы: О-Сж-
- 231\, О-Сп-231\, О-Ст-231
+ 231\, О-Сп-231\, О-Ст-231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:bcc24ba035745a9c41c5@tis-rooms
@@ -310,6 +321,17 @@ SUMMARY:зач.Основы брендинга и мерчандайзин
 LOCATION:К-204
 DESCRIPTION:2 пара · Лазарева Н.В. · группы: О-Ки-
  231
+END:VEVENT
+BEGIN:VEVENT
+UID:72b44c257e999a2ae864@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261222T122000
+DTEND;TZID=Europe/Moscow:20261222T135500
+SUMMARY:зчО.Проектирование услуг на предпри
+ ятиях сервиса
+LOCATION:К-208
+DESCRIPTION:3 пара · Лазарева Н.В. · группы: ОЗ-С
+ п-231
 END:VEVENT
 BEGIN:VEVENT
 UID:934fa479b32e53cb8acf@tis-rooms

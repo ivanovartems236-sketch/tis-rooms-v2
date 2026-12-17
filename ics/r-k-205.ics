@@ -104,7 +104,7 @@ SUMMARY:Безопасность\, санитария и гигиена п
  я)
 LOCATION:К-205
 DESCRIPTION:5 пара · Чимонина И.В. · группы: О-Сп-
- 231
+ 231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:3f3a5b27598882508482@tis-rooms
@@ -182,7 +182,7 @@ DTEND;TZID=Europe/Moscow:20261210T115000
 SUMMARY:Барное дело (Практика)
 LOCATION:К-205
 DESCRIPTION:2 пара · Ядыкина Н.Д. / Чимонина И.В. 
- · группы: О-Сп-231
+ · группы: О-Сп-231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
 UID:1cc58f0d140a27821831@tis-rooms
@@ -373,6 +373,17 @@ SUMMARY:Эксплуатация и обслуживание многокв
 LOCATION:К-205
 DESCRIPTION:1 пара · Макеенко И.П. · группы: О-Сж-
  231
+END:VEVENT
+BEGIN:VEVENT
+UID:b997bf6bbd0c4c7697d7@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261216T122000
+DTEND;TZID=Europe/Moscow:20261216T135500
+SUMMARY:Методология научных исследований (Л
+ екция)
+LOCATION:К-205
+DESCRIPTION:3 пара · Фурсов В.А. · группы: О-МИСТ-
+ 261\, ОЗ-МИСТ-261
 END:VEVENT
 BEGIN:VEVENT
 UID:8d2b50f03bff249cb1d9@tis-rooms

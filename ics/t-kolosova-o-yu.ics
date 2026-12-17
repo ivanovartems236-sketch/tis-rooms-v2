@@ -50,6 +50,17 @@ DESCRIPTION:6 пара · Колосова О.Ю. / Дрофа Е.А. · г
  руппы: О-МКИ-251
 END:VEVENT
 BEGIN:VEVENT
+UID:b957598dd1f77280ee7b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T122000
+DTEND;TZID=Europe/Moscow:20261215T135500
+SUMMARY:Методология научных исследований (П
+ рактика)
+LOCATION:К-204
+DESCRIPTION:3 пара · Колосова О.Ю. / Фурсов В.А. · 
+ группы: О-МИСТ-261
+END:VEVENT
+BEGIN:VEVENT
 UID:7265f0601d3a697130cf@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T140500
@@ -72,15 +83,15 @@ DESCRIPTION:5 пара · Колосова О.Ю. / Дрофа Е.А. · г
  руппы: О-МКИ-251
 END:VEVENT
 BEGIN:VEVENT
-UID:7e7a15d6751ff90f8a04@tis-rooms
+UID:2b3bc310c72d9cf69f94@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261215T192000
-DTEND;TZID=Europe/Moscow:20261215T205500
-SUMMARY:Методология научных исследований (П
- рактика)
-LOCATION:К-201
-DESCRIPTION:7 пара · Колосова О.Ю. / Фурсов В.А. · 
- группы: О-МИСТ-261
+DTSTART;TZID=Europe/Moscow:20261217T140500
+DTEND;TZID=Europe/Moscow:20261217T154000
+SUMMARY:Теоретические основы прогнозирован
+ ия (Лекция)
+LOCATION:К-107
+DESCRIPTION:4 пара · Колосова О.Ю. / Ионова А.Ч. · 
+ группы: ОЗ-М-231
 END:VEVENT
 BEGIN:VEVENT
 UID:9d0dc6fe8d4ca49004e6@tis-rooms
@@ -91,6 +102,6 @@ SUMMARY:Основы проектной деятельности (Прак
  тика)
 LOCATION:К-406
 DESCRIPTION:1 пара · Колосова О.Ю. / Черепов П.В. 
- · группы: О-ИстТ-261
+ · группы: О-ИстТ-261\, ОЗ-ИстТ-261
 END:VEVENT
 END:VCALENDAR

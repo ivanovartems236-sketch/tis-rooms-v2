@@ -172,7 +172,7 @@ SUMMARY:Системы искусственного интеллекта (
  Практика)
 LOCATION:К-408
 DESCRIPTION:2 пара · Черепов П.В. · группы: О-Икс
- М-231\, О-ИстТ-231\, О-Рт-231
+ М-231\, О-ИстТ-231\, О-Рт-231\, ОЗ-Рт-231
 END:VEVENT
 BEGIN:VEVENT
 UID:821a483c3de1ad3b5a6f@tis-rooms
@@ -184,6 +184,17 @@ SUMMARY:Технологии обработки информации (Пр
 LOCATION:К-408
 DESCRIPTION:3 пара · Черепов П.В. · группы: ОЗ-Ис
  тТ-241
+END:VEVENT
+BEGIN:VEVENT
+UID:3727da87375d91989d5f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T083000
+DTEND;TZID=Europe/Moscow:20261215T100500
+SUMMARY:Основы конструирования и технологии
+  производства радиоэлектронных средств 
+ (Практика)
+LOCATION:К-408
+DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: ОЗ-Рт-231
 END:VEVENT
 BEGIN:VEVENT
 UID:149a6a49b43aa1e0590d@tis-rooms

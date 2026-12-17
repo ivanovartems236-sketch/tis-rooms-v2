@@ -81,6 +81,17 @@ DESCRIPTION:2 пара · Перлик В.А. / Сагдеев К.М. · г
  руппы: О-Рт-231
 END:VEVENT
 BEGIN:VEVENT
+UID:0e0689b65deb810dbf49@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261208T122000
+DTEND;TZID=Europe/Moscow:20261208T135500
+SUMMARY:Устройства генерирования и формиров
+ ания сигналов (Практика)
+LOCATION:К-121
+DESCRIPTION:3 пара · Сагдеев К.М. · группы: ОЗ-Рт-
+ 231
+END:VEVENT
+BEGIN:VEVENT
 UID:5dc3dff5f787d0704dec@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261208T140500
@@ -206,6 +217,17 @@ SUMMARY:Общая теория связи (Лекция)
 LOCATION:К-413
 DESCRIPTION:4 пара · Сагдеев К.М. · группы: О-Икс
  М-241
+END:VEVENT
+BEGIN:VEVENT
+UID:0316a50b6100c43f2278@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20261215T122000
+DTEND;TZID=Europe/Moscow:20261215T135500
+SUMMARY:Устройства генерирования и формиров
+ ания сигналов (Лекция)
+LOCATION:К-505
+DESCRIPTION:3 пара · Сагдеев К.М. · группы: ОЗ-Рт-
+ 231
 END:VEVENT
 BEGIN:VEVENT
 UID:b38beaf670b6c9a04514@tis-rooms
