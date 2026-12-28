@@ -27,4 +27,15 @@ LOCATION:К-609
 DESCRIPTION:1 пара · Малсугенов А.В. · группы: О-
  Тм-261
 END:VEVENT
+BEGIN:VEVENT
+UID:4a15c036387f83fb0426@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270116T122000
+DTEND;TZID=Europe/Moscow:20270116T135500
+SUMMARY:Введение в профессиональную деятель
+ ность (Лекция)
+LOCATION:К-602
+DESCRIPTION:3 пара · Малсугенов А.В. · группы: З-
+ Тм-261\, З-Тм-262
+END:VEVENT
 END:VCALENDAR

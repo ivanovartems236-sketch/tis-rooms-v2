@@ -80,4 +80,25 @@ LOCATION:В-301
 DESCRIPTION:3 пара · Смирнова М.Ю. · группы: О-Ки-
  251
 END:VEVENT
+BEGIN:VEVENT
+UID:dd7cc7691d012108d066@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T101500
+DTEND;TZID=Europe/Moscow:20270114T115000
+SUMMARY:Рисунок (Лаб.)
+LOCATION:В-301
+DESCRIPTION:2 пара · Смирнова М.Ю. · группы: З-Ки-
+ 261\, З-Ки-262
+END:VEVENT
+BEGIN:VEVENT
+UID:1fb3d6d9e7d6893bce6f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T083000
+DTEND;TZID=Europe/Moscow:20270115T100500
+SUMMARY:Рисунок и основы композиции (Практик
+ а)
+LOCATION:В-301
+DESCRIPTION:1 пара · Смирнова М.Ю. · группы: З-Ти-
+ 261
+END:VEVENT
 END:VCALENDAR

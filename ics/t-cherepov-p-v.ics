@@ -402,4 +402,56 @@ LOCATION:К-502
 DESCRIPTION:1 пара · Черепов П.В. · группы: О-Исп-
  9-251
 END:VEVENT
+BEGIN:VEVENT
+UID:5f7e9fef7b35c6c502bd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270111T155000
+DTEND;TZID=Europe/Moscow:20270111T172500
+SUMMARY:Информационные технологии (Лекция)
+LOCATION:К-406
+DESCRIPTION:5 пара · Черепов П.В. · группы: З-Ист
+ Т-261\, З-ИстТ-262
+END:VEVENT
+BEGIN:VEVENT
+UID:1931921c5ddaecbef675@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T083000
+DTEND;TZID=Europe/Moscow:20270114T100500
+SUMMARY:Введение в профессию (Лекция)
+LOCATION:К-406
+DESCRIPTION:1 пара · Черепов П.В. · группы: З-Ист
+ Т-261\, З-ИстТ-262
+END:VEVENT
+BEGIN:VEVENT
+UID:70e173daaa13eaaa66ee@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T101500
+DTEND;TZID=Europe/Moscow:20270114T115000
+SUMMARY:Основы проектной деятельности (Лекц
+ ия)
+LOCATION:К-406
+DESCRIPTION:2 пара · Черепов П.В. · группы: З-Ист
+ Т-261\, З-ИстТ-262
+END:VEVENT
+BEGIN:VEVENT
+UID:993f348e7a540e91b218@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T122000
+DTEND;TZID=Europe/Moscow:20270114T135500
+SUMMARY:Основы проектной деятельности (Прак
+ тика)
+LOCATION:К-406
+DESCRIPTION:3 пара · Гончаров В.Н. / Черепов П.В. 
+ · группы: З-ИстТ-261\, З-ИстТ-262
+END:VEVENT
+BEGIN:VEVENT
+UID:aabd95c684cc34c07ba8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T122000
+DTEND;TZID=Europe/Moscow:20270115T135500
+SUMMARY:Введение в профессию (Практика)
+LOCATION:К-401
+DESCRIPTION:3 пара · Гончаров В.Н. / Черепов П.В. 
+ · группы: З-ИстТ-261\, З-ИстТ-262
+END:VEVENT
 END:VCALENDAR

@@ -140,4 +140,39 @@ LOCATION:К-301
 DESCRIPTION:5 пара · Кудашина В.Л. · группы: О-МС
  Э-261
 END:VEVENT
+BEGIN:VEVENT
+UID:67d2715bb647a0e0a41f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270111T083000
+DTEND;TZID=Europe/Moscow:20270111T100500
+SUMMARY:Иностранный язык (Практика)
+LOCATION:К-121
+DESCRIPTION:1 пара · Кудашина В.Л. · группы: З-Ки-
+ 261\, З-Ки-262\, З-Сп-261\, З-Сп-262\, З-Ст-261\, З-Ст-262\
+ , З-Сэ-261\, З-Сэ-262\, З-Т-261\, З-Т-262\, З-Тб-261\, З-Т
+ б-262\, З-Ти-261\, З-Тм-261\, З-Тм-262
+END:VEVENT
+BEGIN:VEVENT
+UID:d06c7e5c24551374f478@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T083000
+DTEND;TZID=Europe/Moscow:20270112T100500
+SUMMARY:Иностранный язык (Практика)
+LOCATION:К-504
+DESCRIPTION:1 пара · Кудашина В.Л. · группы: З-Ик
+ сМ-261\, З-ИксМ-262\, З-ИстТ-261\, З-ИстТ-262\, З-Рт-2
+ 61\, З-Рт-262
+END:VEVENT
+BEGIN:VEVENT
+UID:d848bfd9247fec03f49b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T101500
+DTEND;TZID=Europe/Moscow:20270113T115000
+SUMMARY:Иностранный язык (Практика)
+LOCATION:К-121
+DESCRIPTION:2 пара · Кудашина В.Л. · группы: З-Ки-
+ 261\, З-Ки-262\, З-Сп-261\, З-Сп-262\, З-Ст-261\, З-Ст-262\
+ , З-Сэ-261\, З-Сэ-262\, З-Т-261\, З-Т-262\, З-Тб-261\, З-Т
+ б-262\, З-Ти-261\, З-Тм-261\, З-Тм-262
+END:VEVENT
 END:VCALENDAR

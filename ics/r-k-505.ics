@@ -207,4 +207,55 @@ LOCATION:К-505
 DESCRIPTION:3 пара · Сапилкина В.И. · группы: О-И
  ксМ-261\, О-Рт-261
 END:VEVENT
+BEGIN:VEVENT
+UID:cdfe502fae410b8b542e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T140500
+DTEND;TZID=Europe/Moscow:20270112T154000
+SUMMARY:Вычислительные системы (Лекция)
+LOCATION:К-505
+DESCRIPTION:4 пара · Сапилкина В.И. · группы: З-И
+ ксМ-261\, З-ИксМ-262\, З-Рт-261\, З-Рт-262
+END:VEVENT
+BEGIN:VEVENT
+UID:0acdecfa0e9b1eab6a8b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T101500
+DTEND;TZID=Europe/Moscow:20270113T115000
+SUMMARY:Введение в профессию (Лекция)
+LOCATION:К-505
+DESCRIPTION:2 пара · Сапилкина В.И. · группы: З-И
+ ксМ-261\, З-ИксМ-262\, З-Рт-261\, З-Рт-262
+END:VEVENT
+BEGIN:VEVENT
+UID:deb5cb95a53e591a4f9d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T140500
+DTEND;TZID=Europe/Moscow:20270113T154000
+SUMMARY:Основы проектной деятельности (Лекц
+ ия)
+LOCATION:К-505
+DESCRIPTION:4 пара · Сапилкина В.И. · группы: З-И
+ ксМ-261\, З-ИксМ-262\, З-Рт-261\, З-Рт-262
+END:VEVENT
+BEGIN:VEVENT
+UID:4fff8428dcdaa55550a0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T101500
+DTEND;TZID=Europe/Moscow:20270114T115000
+SUMMARY:Введение в профессию (Практика)
+LOCATION:К-505
+DESCRIPTION:2 пара · Сапилкина В.И. · группы: З-И
+ ксМ-261\, З-ИксМ-262\, З-Рт-261\, З-Рт-262
+END:VEVENT
+BEGIN:VEVENT
+UID:46e36b2ce6dd3f93c310@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T122000
+DTEND;TZID=Europe/Moscow:20270114T135500
+SUMMARY:Вычислительные системы (Практика)
+LOCATION:К-505
+DESCRIPTION:3 пара · Сапилкина В.И. · группы: З-И
+ ксМ-261\, З-ИксМ-262\, З-Рт-261\, З-Рт-262
+END:VEVENT
 END:VCALENDAR

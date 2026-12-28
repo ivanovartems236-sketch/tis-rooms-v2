@@ -313,4 +313,26 @@ LOCATION:К-201
 DESCRIPTION:5 пара · Фурсов В.А. · группы: О-МСТ-26
  1
 END:VEVENT
+BEGIN:VEVENT
+UID:7e8807888c7bf7ee7bfb@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T083000
+DTEND;TZID=Europe/Moscow:20270112T100500
+SUMMARY:Основы научных исследований (Лекция)
+LOCATION:К-204
+DESCRIPTION:1 пара · Фурсов В.А. · группы: З-Сп-261\
+ , З-Сп-262\, З-Ст-261\, З-Ст-262\, З-Сэ-261\, З-Сэ-262\, З
+ -Т-261\, З-Т-262
+END:VEVENT
+BEGIN:VEVENT
+UID:4aaaff08365cc038f007@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T083000
+DTEND;TZID=Europe/Moscow:20270115T100500
+SUMMARY:Инфраструктура предприятий сервиса 
+ (Лекция)
+LOCATION:К-201
+DESCRIPTION:1 пара · Фурсов В.А. · группы: З-Сп-262\
+ , З-Ст-262\, З-Сэ-262
+END:VEVENT
 END:VCALENDAR

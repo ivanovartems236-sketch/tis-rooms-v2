@@ -150,4 +150,25 @@ SUMMARY:зач.Проектирование одежды на основе
 LOCATION:В-301
 DESCRIPTION:4 пара · Дрофа Е.А. · группы: О-МКИ-251
 END:VEVENT
+BEGIN:VEVENT
+UID:08946f8c964bb513fa81@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T101500
+DTEND;TZID=Europe/Moscow:20270114T115000
+SUMMARY:Рисунок (Лаб.)
+LOCATION:В-301
+DESCRIPTION:2 пара · Смирнова М.Ю. · группы: З-Ки-
+ 261\, З-Ки-262
+END:VEVENT
+BEGIN:VEVENT
+UID:0fce03e01acf3eb77bf9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T083000
+DTEND;TZID=Europe/Moscow:20270115T100500
+SUMMARY:Рисунок и основы композиции (Практик
+ а)
+LOCATION:В-301
+DESCRIPTION:1 пара · Смирнова М.Ю. · группы: З-Ти-
+ 261
+END:VEVENT
 END:VCALENDAR

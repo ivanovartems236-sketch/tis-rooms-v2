@@ -323,4 +323,70 @@ LOCATION:К-204
 DESCRIPTION:2 пара · Семенова Л.В. · группы: О-Сж-
  231\, О-Сп-231\, О-Ст-231
 END:VEVENT
+BEGIN:VEVENT
+UID:f8d4c0baab2750bfd357@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270111T101500
+DTEND;TZID=Europe/Moscow:20270111T115000
+SUMMARY:Основы предпринимательской деятель
+ ности (Лекция)
+LOCATION:К-204
+DESCRIPTION:2 пара · Ториков А.В. · группы: З-Сп-26
+ 1\, З-Сп-262\, З-Ст-261\, З-Ст-262\, З-Сэ-261\, З-Сэ-262\, 
+ З-Т-261\, З-Т-262
+END:VEVENT
+BEGIN:VEVENT
+UID:cd2c7526b09c74674bc5@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270111T122000
+DTEND;TZID=Europe/Moscow:20270111T135500
+SUMMARY:Естественнонаучные основы сервиса (
+ Лекция)
+LOCATION:К-204
+DESCRIPTION:3 пара · Ториков А.В. · группы: З-Сп-26
+ 1\, З-Сп-262\, З-Ст-261\, З-Ст-262\, З-Сэ-261\, З-Сэ-262
+END:VEVENT
+BEGIN:VEVENT
+UID:ad21f7a5acf7a13cf7c0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T083000
+DTEND;TZID=Europe/Moscow:20270112T100500
+SUMMARY:Основы научных исследований (Лекция)
+LOCATION:К-204
+DESCRIPTION:1 пара · Фурсов В.А. · группы: З-Сп-261\
+ , З-Сп-262\, З-Ст-261\, З-Ст-262\, З-Сэ-261\, З-Сэ-262\, З
+ -Т-261\, З-Т-262
+END:VEVENT
+BEGIN:VEVENT
+UID:636529d7c44c0ad2dae7@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T101500
+DTEND;TZID=Europe/Moscow:20270114T115000
+SUMMARY:Основы проектной деятельности (Лекц
+ ия)
+LOCATION:К-204
+DESCRIPTION:2 пара · Макеенко И.П. · группы: З-Сп-
+ 261\, З-Сп-262\, З-Ст-261\, З-Ст-262\, З-Сэ-261\, З-Сэ-262\
+ , З-Т-261\, З-Т-262
+END:VEVENT
+BEGIN:VEVENT
+UID:a9456bc5c185f3a5b86e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T122000
+DTEND;TZID=Europe/Moscow:20270114T135500
+SUMMARY:Сервисология (Лекция)
+LOCATION:К-204
+DESCRIPTION:3 пара · Лазарева Н.В. · группы: З-Сп-
+ 261\, З-Сп-262\, З-Ст-261\, З-Ст-262\, З-Сэ-261\, З-Сэ-262
+END:VEVENT
+BEGIN:VEVENT
+UID:a35a93f3329a233721ea@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T083000
+DTEND;TZID=Europe/Moscow:20270115T100500
+SUMMARY:Профессиональная этика и этикет (Лек
+ ция)
+LOCATION:К-204
+DESCRIPTION:1 пара · Ториков А.В. · группы: З-Т-262
+END:VEVENT
 END:VCALENDAR

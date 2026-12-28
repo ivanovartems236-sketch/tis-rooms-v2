@@ -67,4 +67,15 @@ LOCATION:В-301
 DESCRIPTION:2 пара · Еремина Ю.В. · группы: О-Ки-25
  1
 END:VEVENT
+BEGIN:VEVENT
+UID:011134c4015dcf7f66f3@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T140500
+DTEND;TZID=Europe/Moscow:20270112T154000
+SUMMARY:Основы инженерного творчества (Лекц
+ ия)
+LOCATION:К-308
+DESCRIPTION:4 пара · Еремина Ю.В. · группы: З-Тм-26
+ 1\, З-Тм-262
+END:VEVENT
 END:VCALENDAR

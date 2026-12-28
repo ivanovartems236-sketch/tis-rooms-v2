@@ -263,4 +263,64 @@ LOCATION:К-301
 DESCRIPTION:2 пара · Левшенков В.Н. · группы: О-С
  т-261
 END:VEVENT
+BEGIN:VEVENT
+UID:37236784eca3b9bebce7@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270111T101500
+DTEND;TZID=Europe/Moscow:20270111T115000
+SUMMARY:Физика (Лекция)
+LOCATION:К-121
+DESCRIPTION:2 пара · Левшенков В.Н. · группы: З-И
+ ксМ-261\, З-ИксМ-262\, З-ИстТ-261\, З-ИстТ-262\, З-Ки
+ -261\, З-Ки-262\, З-Рт-261\, З-Рт-262\, З-Тб-261\, З-Тб-262
+ \, З-Ти-261\, З-Тм-261\, З-Тм-262
+END:VEVENT
+BEGIN:VEVENT
+UID:58eb56bf6f96b9882ce0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270111T122000
+DTEND;TZID=Europe/Moscow:20270111T135500
+SUMMARY:Химия (Лекция)
+LOCATION:К-121
+DESCRIPTION:3 пара · Левшенков В.Н. · группы: З-И
+ ксМ-261\, З-ИксМ-262\, З-Ки-261\, З-Ки-262\, З-Рт-261\, 
+ З-Рт-262\, З-Тб-261\, З-Тб-262\, З-Ти-261\, З-Тм-261\, З-
+ Тм-262
+END:VEVENT
+BEGIN:VEVENT
+UID:beaa2455dc2006d7425a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T083000
+DTEND;TZID=Europe/Moscow:20270114T100500
+SUMMARY:Концепции современного естествозна
+ ния (Лекция)
+LOCATION:К-308
+DESCRIPTION:1 пара · Левшенков В.Н. · группы: З-С
+ п-261\, З-Сп-262\, З-Ст-261\, З-Ст-262\, З-Сэ-261\, З-Сэ-2
+ 62\, З-Т-261\, З-Т-262
+END:VEVENT
+BEGIN:VEVENT
+UID:4c4b788b54dcf8222bae@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T122000
+DTEND;TZID=Europe/Moscow:20270115T135500
+SUMMARY:Химия (Лекция)
+LOCATION:К-121
+DESCRIPTION:3 пара · Левшенков В.Н. · группы: З-И
+ ксМ-261\, З-ИксМ-262\, З-Ки-261\, З-Ки-262\, З-Рт-261\, 
+ З-Рт-262\, З-Тб-261\, З-Тб-262\, З-Ти-261\, З-Тм-261\, З-
+ Тм-262
+END:VEVENT
+BEGIN:VEVENT
+UID:3de8768187fda2048a85@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T140500
+DTEND;TZID=Europe/Moscow:20270115T154000
+SUMMARY:Физика (Лекция)
+LOCATION:К-121
+DESCRIPTION:4 пара · Левшенков В.Н. · группы: З-И
+ ксМ-261\, З-ИксМ-262\, З-ИстТ-261\, З-ИстТ-262\, З-Ки
+ -261\, З-Ки-262\, З-Рт-261\, З-Рт-262\, З-Тб-261\, З-Тб-262
+ \, З-Ти-261\, З-Тм-261\, З-Тм-262
+END:VEVENT
 END:VCALENDAR

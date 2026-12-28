@@ -278,4 +278,15 @@ LOCATION:К-502
 DESCRIPTION:1 пара · Черепов П.В. · группы: О-Исп-
  9-251
 END:VEVENT
+BEGIN:VEVENT
+UID:4a49b059000da11c231b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T122000
+DTEND;TZID=Europe/Moscow:20270114T135500
+SUMMARY:Основы черчения и компьютерного про
+ ектирования (Практика)
+LOCATION:К-502
+DESCRIPTION:3 пара · Калинина А.С. · группы: З-Тм-
+ 262
+END:VEVENT
 END:VCALENDAR

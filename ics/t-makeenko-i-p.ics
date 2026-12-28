@@ -229,4 +229,16 @@ LOCATION:К-201
 DESCRIPTION:1 пара · Макеенко И.П. · группы: О-Ст-
  231
 END:VEVENT
+BEGIN:VEVENT
+UID:780976bee47263037fac@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T101500
+DTEND;TZID=Europe/Moscow:20270114T115000
+SUMMARY:Основы проектной деятельности (Лекц
+ ия)
+LOCATION:К-204
+DESCRIPTION:2 пара · Макеенко И.П. · группы: З-Сп-
+ 261\, З-Сп-262\, З-Ст-261\, З-Ст-262\, З-Сэ-261\, З-Сэ-262\
+ , З-Т-261\, З-Т-262
+END:VEVENT
 END:VCALENDAR

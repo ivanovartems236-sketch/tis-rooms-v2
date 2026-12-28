@@ -302,4 +302,14 @@ LOCATION:К-201
 DESCRIPTION:5 пара · Чимонина И.В. · группы: О-МС
  Т-261
 END:VEVENT
+BEGIN:VEVENT
+UID:c6cd9c766cd6bee663ba@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270111T122000
+DTEND;TZID=Europe/Moscow:20270111T135500
+SUMMARY:Человек и его потребности (Лекция)
+LOCATION:К-201
+DESCRIPTION:3 пара · Чимонина И.В. · группы: З-Т-26
+ 1\, З-Т-262
+END:VEVENT
 END:VCALENDAR

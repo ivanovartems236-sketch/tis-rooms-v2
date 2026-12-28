@@ -58,4 +58,25 @@ LOCATION:К-401
 DESCRIPTION:3 пара · Гончаров В.Н. / Черепов П.В. 
  · группы: ОЗ-ИстТ-261
 END:VEVENT
+BEGIN:VEVENT
+UID:05642e4d9b0eaf342203@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T122000
+DTEND;TZID=Europe/Moscow:20270114T135500
+SUMMARY:Основы проектной деятельности (Прак
+ тика)
+LOCATION:К-406
+DESCRIPTION:3 пара · Гончаров В.Н. / Черепов П.В. 
+ · группы: З-ИстТ-261\, З-ИстТ-262
+END:VEVENT
+BEGIN:VEVENT
+UID:d79c741f7a5f9adbfc16@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T122000
+DTEND;TZID=Europe/Moscow:20270115T135500
+SUMMARY:Введение в профессию (Практика)
+LOCATION:К-401
+DESCRIPTION:3 пара · Гончаров В.Н. / Черепов П.В. 
+ · группы: З-ИстТ-261\, З-ИстТ-262
+END:VEVENT
 END:VCALENDAR

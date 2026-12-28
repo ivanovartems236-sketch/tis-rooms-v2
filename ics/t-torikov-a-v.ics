@@ -206,4 +206,47 @@ LOCATION:К-204
 DESCRIPTION:3 пара · Ториков А.В. · группы: О-Ст-26
  1
 END:VEVENT
+BEGIN:VEVENT
+UID:e8a2070b7051eac91e71@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270111T101500
+DTEND;TZID=Europe/Moscow:20270111T115000
+SUMMARY:Основы предпринимательской деятель
+ ности (Лекция)
+LOCATION:К-204
+DESCRIPTION:2 пара · Ториков А.В. · группы: З-Сп-26
+ 1\, З-Сп-262\, З-Ст-261\, З-Ст-262\, З-Сэ-261\, З-Сэ-262\, 
+ З-Т-261\, З-Т-262
+END:VEVENT
+BEGIN:VEVENT
+UID:3a73fc8ee615627fcc26@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270111T122000
+DTEND;TZID=Europe/Moscow:20270111T135500
+SUMMARY:Естественнонаучные основы сервиса (
+ Лекция)
+LOCATION:К-204
+DESCRIPTION:3 пара · Ториков А.В. · группы: З-Сп-26
+ 1\, З-Сп-262\, З-Ст-261\, З-Ст-262\, З-Сэ-261\, З-Сэ-262
+END:VEVENT
+BEGIN:VEVENT
+UID:2e8c70fedd4daeaba1dd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T083000
+DTEND;TZID=Europe/Moscow:20270113T100500
+SUMMARY:Введение в профессию (Лекция)
+LOCATION:К-201
+DESCRIPTION:1 пара · Ториков А.В. · группы: З-Сп-26
+ 1\, З-Сп-262\, З-Ст-261\, З-Ст-262\, З-Сэ-261\, З-Сэ-262
+END:VEVENT
+BEGIN:VEVENT
+UID:ee7556ff7046e1ed3d52@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T083000
+DTEND;TZID=Europe/Moscow:20270115T100500
+SUMMARY:Профессиональная этика и этикет (Лек
+ ция)
+LOCATION:К-204
+DESCRIPTION:1 пара · Ториков А.В. · группы: З-Т-262
+END:VEVENT
 END:VCALENDAR

@@ -252,4 +252,79 @@ LOCATION:К-609
 DESCRIPTION:4 пара · Приходченко О.В. · группы: О
  -МКИ-261
 END:VEVENT
+BEGIN:VEVENT
+UID:31c0b27f2344ef066649@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T083000
+DTEND;TZID=Europe/Moscow:20270112T100500
+SUMMARY:Промышленные технологии и инновации
+  (Лекция)
+LOCATION:К-121
+DESCRIPTION:1 пара · Приходченко О.В. · группы: З
+ -Тб-262
+END:VEVENT
+BEGIN:VEVENT
+UID:09821992fdb7628fa9bb@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T140500
+DTEND;TZID=Europe/Moscow:20270112T154000
+SUMMARY:Введение в профессию (Лекция)
+LOCATION:К-503
+DESCRIPTION:4 пара · Приходченко О.В. · группы: З
+ -Ки-261\, З-Ки-262\, З-Ти-261
+END:VEVENT
+BEGIN:VEVENT
+UID:a1f38ea1e43955206137@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T083000
+DTEND;TZID=Europe/Moscow:20270113T100500
+SUMMARY:Промышленные технологии и инновации
+  (Практика)
+LOCATION:К-121
+DESCRIPTION:1 пара · Приходченко О.В. · группы: З
+ -Тб-262
+END:VEVENT
+BEGIN:VEVENT
+UID:5445b762c94642586156@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T140500
+DTEND;TZID=Europe/Moscow:20270113T154000
+SUMMARY:Основы проектной деятельности (Лекц
+ ия)
+LOCATION:К-121
+DESCRIPTION:4 пара · Приходченко О.В. · группы: З
+ -Ки-261\, З-Ки-262\, З-Тб-261\, З-Тб-262\, З-Ти-261\, З-Т
+ м-261\, З-Тм-262
+END:VEVENT
+BEGIN:VEVENT
+UID:0797cced3f9171ecdc88@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T101500
+DTEND;TZID=Europe/Moscow:20270114T115000
+SUMMARY:Производственное освещение (Лекция)
+LOCATION:К-504
+DESCRIPTION:2 пара · Погребной М.Н. / Приходченк
+ о О.В. · группы: З-Тб-262
+END:VEVENT
+BEGIN:VEVENT
+UID:514fecfbe4cfe8893888@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T122000
+DTEND;TZID=Europe/Moscow:20270114T135500
+SUMMARY:Введение в профессию (Практика)
+LOCATION:К-503
+DESCRIPTION:3 пара · Приходченко О.В. · группы: З
+ -Ки-261\, З-Ки-262\, З-Ти-261
+END:VEVENT
+BEGIN:VEVENT
+UID:e60d6e4b10d2f17e1543@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T083000
+DTEND;TZID=Europe/Moscow:20270115T100500
+SUMMARY:Профессиональная подготовка (Практи
+ ка)
+LOCATION:К-503
+DESCRIPTION:1 пара · Приходченко О.В. · группы: З
+ -Ки-262
+END:VEVENT
 END:VCALENDAR

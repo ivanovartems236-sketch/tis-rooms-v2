@@ -267,4 +267,24 @@ LOCATION:К-401
 DESCRIPTION:2 пара · Орлова А.Ю. · группы: ОЗ-МИС
  Т-251
 END:VEVENT
+BEGIN:VEVENT
+UID:88268893b58b2ddfea50@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T101500
+DTEND;TZID=Europe/Moscow:20270113T115000
+SUMMARY:Информатика (Лаб.)
+LOCATION:К-401
+DESCRIPTION:2 пара · Саиег Т.Х. · группы: З-ИстТ-26
+ 1\, З-ИстТ-262
+END:VEVENT
+BEGIN:VEVENT
+UID:2a927e7fdeaec5b0b1c8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T122000
+DTEND;TZID=Europe/Moscow:20270115T135500
+SUMMARY:Введение в профессию (Практика)
+LOCATION:К-401
+DESCRIPTION:3 пара · Гончаров В.Н. / Черепов П.В. 
+ · группы: З-ИстТ-261\, З-ИстТ-262
+END:VEVENT
 END:VCALENDAR
