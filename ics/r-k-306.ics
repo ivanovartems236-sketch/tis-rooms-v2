@@ -17,28 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:eb02d094c2c08eb50413@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T122000
-DTEND;TZID=Europe/Moscow:20261214T135500
-SUMMARY:Профессиональная коммуникация на ин
- остранном языке (Практика)
-LOCATION:К-306
-DESCRIPTION:3 пара · Смирнова Н.Г. · группы: О-МИ
- СТ-261
-END:VEVENT
-BEGIN:VEVENT
-UID:0d1275ce2b55b987cc8b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261215T173500
-DTEND;TZID=Europe/Moscow:20261215T191000
-SUMMARY:Профессиональная коммуникация на ин
- остранном языке (Практика)
-LOCATION:К-306
-DESCRIPTION:6 пара · Кудашина В.Л. · группы: О-МС
- Т-261\, О-МСЭ-261
-END:VEVENT
-BEGIN:VEVENT
 UID:51f74f266ce01e5f8c20@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261221T122000

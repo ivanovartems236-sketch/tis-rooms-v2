@@ -17,41 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e147e919c726c244edb7@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261218T083000
-DTEND;TZID=Europe/Moscow:20261218T100500
-SUMMARY:Основы научного эксперимента (Практ
- ика)
-LOCATION:К-505
-DESCRIPTION:1 пара · Братченко Н.Ю. · группы: О-Р
- т-241
-END:VEVENT
-BEGIN:VEVENT
-UID:0d1773d40a7a965cde43@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261218T101500
-DTEND;TZID=Europe/Moscow:20261218T115000
-SUMMARY:Стандартизация\, сертификация и упра
- вление качеством радиотехнических сист
- ем (Лекция)
-LOCATION:К-506
-DESCRIPTION:2 пара · Братченко Н.Ю. · группы: О-Р
- т-231
-END:VEVENT
-BEGIN:VEVENT
-UID:ced0a9d22ae58a6022b9@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261218T122000
-DTEND;TZID=Europe/Moscow:20261218T135500
-SUMMARY:Стандартизация\, сертификация и упра
- вление качеством радиотехнических сист
- ем (Практика)
-LOCATION:К-506
-DESCRIPTION:3 пара · Братченко Н.Ю. · группы: О-Р
- т-231
-END:VEVENT
-BEGIN:VEVENT
 UID:e41eeb9c403d97cb8b9b@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261225T083000
