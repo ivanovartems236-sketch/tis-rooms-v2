@@ -17,14 +17,25 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6f19881c9decdd6fda40@tis-rooms
+UID:0bf0b6cbb6e9f10db580@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T101500
-DTEND;TZID=Europe/Moscow:20261214T115000
+DTSTART;TZID=Europe/Moscow:20270113T083000
+DTEND;TZID=Europe/Moscow:20270113T100500
 SUMMARY:Иностранный язык в профессиональной
   деятельности (Практика)
 LOCATION:К-301
+DESCRIPTION:1 пара · Дерепасова О.В. · группы: О-
+ Дп-11-261\, О-Исп-9-251\, О-Тэис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:927067ab9b08ad5c2682@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T101500
+DTEND;TZID=Europe/Moscow:20270113T115000
+SUMMARY:Иностранный язык в профессиональной
+  деятельности. (Практика)
+LOCATION:К-301
 DESCRIPTION:2 пара · Дерепасова О.В. · группы: О-
- Дп-11-261
+ Исп-11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
 END:VEVENT
 END:VCALENDAR

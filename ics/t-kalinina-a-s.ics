@@ -27,6 +27,26 @@ DESCRIPTION:3 пара · Калинина А.С. · группы: О-Ки-
  251
 END:VEVENT
 BEGIN:VEVENT
+UID:e5c6e7e5b4dd671c17b9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T122000
+DTEND;TZID=Europe/Moscow:20270112T135500
+SUMMARY:Физика (Лекция)
+LOCATION:К-308
+DESCRIPTION:3 пара · Калинина А.С. · группы: О-Од
+ л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:718f4669670fd117e46b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T140500
+DTEND;TZID=Europe/Moscow:20270112T154000
+SUMMARY:Физика (Лекция)
+LOCATION:К-308
+DESCRIPTION:4 пара · Калинина А.С. · группы: О-Од
+ л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
 UID:2a7e8f58823a1e580372@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20270114T122000
@@ -36,5 +56,25 @@ SUMMARY:Основы черчения и компьютерного про
 LOCATION:К-502
 DESCRIPTION:3 пара · Калинина А.С. · группы: З-Тм-
  262
+END:VEVENT
+BEGIN:VEVENT
+UID:1407b42414b9a5f58556@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T101500
+DTEND;TZID=Europe/Moscow:20270115T115000
+SUMMARY:Физика (Лекция)
+LOCATION:К-308
+DESCRIPTION:2 пара · Калинина А.С. · группы: О-Од
+ л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:098e71023d46e62bc97f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T122000
+DTEND;TZID=Europe/Moscow:20270115T135500
+SUMMARY:Физика (Лекция)
+LOCATION:К-308
+DESCRIPTION:3 пара · Калинина А.С. · группы: О-Од
+ л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 END:VCALENDAR

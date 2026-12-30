@@ -17,160 +17,171 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7caeff495fc901371f3f@tis-rooms
+UID:5385e091c56aa79a0796@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T083000
-DTEND;TZID=Europe/Moscow:20261214T100500
-SUMMARY:ПП.01 Производственная практика "Разр
- аботка модулей программного обеспечени
- я для компьютерных систем"
-LOCATION:
-DESCRIPTION:1 пара ·  · группы: О-Исп-11-241
-END:VEVENT
-BEGIN:VEVENT
-UID:4a270a0dae9800b7c3ce@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261221T083000
-DTEND;TZID=Europe/Moscow:20261221T100500
-SUMMARY:экз."Экзамен по модулю ""Разработка м
- одулей программного обеспечения для ком
- пьютерных систем"""
-LOCATION:В-202
-DESCRIPTION:1 пара · Архипов В.В.\, Следский А.А. 
- · группы: О-Исп-11-241
-END:VEVENT
-BEGIN:VEVENT
-UID:727ddefec5aaac8fdc48@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T083000
-DTEND;TZID=Europe/Moscow:20261222T100500
-SUMMARY:Физическая культура (Практика)
+DTSTART;TZID=Europe/Moscow:20270112T083000
+DTEND;TZID=Europe/Moscow:20270112T100500
+SUMMARY:Физическая культура (Лекция)
 LOCATION:СЗ
 DESCRIPTION:1 пара · Петров О.П. · группы: О-Исп-11
  -241
 END:VEVENT
 BEGIN:VEVENT
-UID:9956491083d2d83e23bb@tis-rooms
+UID:2afecd0abe70af5e2922@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T101500
-DTEND;TZID=Europe/Moscow:20261222T115000
-SUMMARY:зач.Физическая культура
-LOCATION:СЗ
-DESCRIPTION:2 пара · Петров О.П. · группы: О-Исп-11
- -241
-END:VEVENT
-BEGIN:VEVENT
-UID:1cffc719b07c7e01704c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T122000
-DTEND;TZID=Europe/Moscow:20261222T135500
-SUMMARY:Безопасность жизнедеятельности (Лек
- ция)
-LOCATION:К-606
-DESCRIPTION:3 пара · Петров О.П. · группы: О-Исп-11
- -241
-END:VEVENT
-BEGIN:VEVENT
-UID:de550d0752e921ffe622@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T140500
-DTEND;TZID=Europe/Moscow:20261222T154000
-SUMMARY:Безопасность жизнедеятельности (Лек
- ция)
-LOCATION:К-606
-DESCRIPTION:4 пара · Петров О.П. · группы: О-Исп-11
- -241
-END:VEVENT
-BEGIN:VEVENT
-UID:2ef843c9f939620e9ded@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T155000
-DTEND;TZID=Europe/Moscow:20261222T172500
-SUMMARY:Веб - программирование (Практика)
+DTSTART;TZID=Europe/Moscow:20270112T101500
+DTEND;TZID=Europe/Moscow:20270112T115000
+SUMMARY:Программирование в 1-С (Практика)
 LOCATION:В-202
-DESCRIPTION:5 пара · Архипов В.В. · группы: О-Исп-
+DESCRIPTION:2 пара · Архипов В.В. · группы: О-Исп-
  11-241
 END:VEVENT
 BEGIN:VEVENT
-UID:d120ce66f421de24b4d2@tis-rooms
+UID:bcfaf03b475d96b9422b@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T101500
-DTEND;TZID=Europe/Moscow:20261223T115000
-SUMMARY:Безопасность жизнедеятельности (Лек
- ция)
-LOCATION:К-606
-DESCRIPTION:2 пара · Петров О.П. · группы: О-Исп-11
- -241
+DTSTART;TZID=Europe/Moscow:20270112T122000
+DTEND;TZID=Europe/Moscow:20270112T135500
+SUMMARY:Математическое моделирование (Лекци
+ я)
+LOCATION:К-406
+DESCRIPTION:3 пара · Сотников В.А. · группы: О-Ис
+ п-11-241
 END:VEVENT
 BEGIN:VEVENT
-UID:fbc7355c62022d8396a4@tis-rooms
+UID:7b1ec55a2207689bc282@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T122000
-DTEND;TZID=Europe/Moscow:20261223T135500
-SUMMARY:Веб - программирование (Лекция)
+DTSTART;TZID=Europe/Moscow:20270112T140500
+DTEND;TZID=Europe/Moscow:20270112T154000
+SUMMARY:Технология разработки программного 
+ обеспечения (Практика)
 LOCATION:В-202
-DESCRIPTION:3 пара · Архипов В.В. · группы: О-Исп-
+DESCRIPTION:4 пара · Архипов В.В. · группы: О-Исп-
  11-241
 END:VEVENT
 BEGIN:VEVENT
-UID:ae9c9d22e86d40a34092@tis-rooms
+UID:b0059fac1e537a2ca0eb@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T140500
-DTEND;TZID=Europe/Moscow:20261223T154000
-SUMMARY:Безопасность жизнедеятельности (Пра
- ктика)
-LOCATION:К-606
-DESCRIPTION:4 пара · Петров О.П. · группы: О-Исп-11
- -241
-END:VEVENT
-BEGIN:VEVENT
-UID:bd4b5eba17e877b2f82c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261224T083000
-DTEND;TZID=Europe/Moscow:20261224T100500
-SUMMARY:Веб - программирование (Лекция)
+DTSTART;TZID=Europe/Moscow:20270113T083000
+DTEND;TZID=Europe/Moscow:20270113T100500
+SUMMARY:Технология разработки программного 
+ обеспечения (Лекция)
 LOCATION:В-202
 DESCRIPTION:1 пара · Архипов В.В. · группы: О-Исп-
  11-241
 END:VEVENT
 BEGIN:VEVENT
-UID:a3c0970279dbe69aee3e@tis-rooms
+UID:02b7eb5462edab4e9494@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261224T101500
-DTEND;TZID=Europe/Moscow:20261224T115000
-SUMMARY:зчО.Безопасность жизнедеятельности
-LOCATION:К-606
-DESCRIPTION:2 пара · Петров О.П. · группы: О-Исп-11
- -241
+DTSTART;TZID=Europe/Moscow:20270113T101500
+DTEND;TZID=Europe/Moscow:20270113T115000
+SUMMARY:Иностранный язык в профессиональной
+  деятельности. (Практика)
+LOCATION:К-301
+DESCRIPTION:2 пара · Дерепасова О.В. · группы: О-
+ Исп-11-241
 END:VEVENT
 BEGIN:VEVENT
-UID:d5673aa3a702e3d42f70@tis-rooms
+UID:19be75ab75431883f0ab@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261224T122000
-DTEND;TZID=Europe/Moscow:20261224T135500
-SUMMARY:Веб - программирование (Лекция)
+DTSTART;TZID=Europe/Moscow:20270113T122000
+DTEND;TZID=Europe/Moscow:20270113T135500
+SUMMARY:Математическое моделирование (Лаб.)
+LOCATION:К-408
+DESCRIPTION:3 пара · Сотников В.А. · группы: О-Ис
+ п-11-241
+END:VEVENT
+BEGIN:VEVENT
+UID:f2152bcb55877e46f544@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T140500
+DTEND;TZID=Europe/Moscow:20270113T154000
+SUMMARY:Программирование в 1-С (Практика)
+LOCATION:В-202
+DESCRIPTION:4 пара · Архипов В.В. · группы: О-Исп-
+ 11-241
+END:VEVENT
+BEGIN:VEVENT
+UID:12f7979b078b2b77e55c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T083000
+DTEND;TZID=Europe/Moscow:20270114T100500
+SUMMARY:Инструментальные средства разработ
+ ки программного обеспечения (Лекция)
+LOCATION:К-408
+DESCRIPTION:1 пара · Баранова Т.М. · группы: О-Ис
+ п-11-241
+END:VEVENT
+BEGIN:VEVENT
+UID:f5b97bb9d9c27ef170e4@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T101500
+DTEND;TZID=Europe/Moscow:20270114T115000
+SUMMARY:Инструментальные средства разработ
+ ки программного обеспечения (Лаб.)
+LOCATION:К-408
+DESCRIPTION:2 пара · Баранова Т.М. · группы: О-Ис
+ п-11-241
+END:VEVENT
+BEGIN:VEVENT
+UID:0861fb87876f61c82a11@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T122000
+DTEND;TZID=Europe/Moscow:20270114T135500
+SUMMARY:Программирование в 1-С (Практика)
 LOCATION:В-202
 DESCRIPTION:3 пара · Архипов В.В. · группы: О-Исп-
  11-241
 END:VEVENT
 BEGIN:VEVENT
-UID:776038da32f984f28080@tis-rooms
+UID:792442be1e5f504d9051@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261224T140500
-DTEND;TZID=Europe/Moscow:20261224T154000
-SUMMARY:Веб - программирование (Практика)
+DTSTART;TZID=Europe/Moscow:20270114T140500
+DTEND;TZID=Europe/Moscow:20270114T154000
+SUMMARY:Математическое моделирование (Практ
+ ика)
+LOCATION:К-406
+DESCRIPTION:4 пара · Сотников В.А. · группы: О-Ис
+ п-11-241
+END:VEVENT
+BEGIN:VEVENT
+UID:cce86cf2eb1999cf8eda@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T101500
+DTEND;TZID=Europe/Moscow:20270115T115000
+SUMMARY:Программирование в 1-С (Практика)
 LOCATION:В-202
-DESCRIPTION:4 пара · Архипов В.В. · группы: О-Исп-
+DESCRIPTION:2 пара · Архипов В.В. · группы: О-Исп-
  11-241
 END:VEVENT
 BEGIN:VEVENT
-UID:8eceb5f9603daf6ebf27@tis-rooms
+UID:5659adb0713152a06aba@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261225T140500
-DTEND;TZID=Europe/Moscow:20261225T154000
-SUMMARY:экз.Веб - программирование
-LOCATION:В-202
-DESCRIPTION:4 пара · Архипов В.В. · группы: О-Исп-
- 11-241
+DTSTART;TZID=Europe/Moscow:20270115T122000
+DTEND;TZID=Europe/Moscow:20270115T135500
+SUMMARY:Инструментальные средства разработ
+ ки программного обеспечения (Лекция)
+LOCATION:К-408
+DESCRIPTION:3 пара · Баранова Т.М. · группы: О-Ис
+ п-11-241
+END:VEVENT
+BEGIN:VEVENT
+UID:bde9e12ae6c70a9cd4eb@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T140500
+DTEND;TZID=Europe/Moscow:20270115T154000
+SUMMARY:Математическое моделирование (Лаб.)
+LOCATION:К-408
+DESCRIPTION:4 пара · Сотников В.А. · группы: О-Ис
+ п-11-241
+END:VEVENT
+BEGIN:VEVENT
+UID:021dd4f53209df6e1556@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T155000
+DTEND;TZID=Europe/Moscow:20270115T172500
+SUMMARY:Физическая культура (Практика)
+LOCATION:СЗ
+DESCRIPTION:5 пара · Петров О.П. · группы: О-Исп-11
+ -241
 END:VEVENT
 END:VCALENDAR

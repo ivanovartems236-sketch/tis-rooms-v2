@@ -71,28 +71,6 @@ DESCRIPTION:7 пара · Литвин Д.Б. · группы: О-ИстТ-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:1f47c3b62a7a4e4f6448@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T101500
-DTEND;TZID=Europe/Moscow:20261216T115000
-SUMMARY:Основы проектирования баз данных (Пр
- актика)
-LOCATION:В-201
-DESCRIPTION:2 пара · Архипов В.В. · группы: О-Исп-
- 9-251
-END:VEVENT
-BEGIN:VEVENT
-UID:d728c7aaf58b0732fd94@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T140500
-DTEND;TZID=Europe/Moscow:20261216T154000
-SUMMARY:Основы проектирования баз данных (Ле
- кция)
-LOCATION:В-201
-DESCRIPTION:4 пара · Архипов В.В. · группы: О-Исп-
- 9-251
-END:VEVENT
-BEGIN:VEVENT
 UID:e4238387760260762724@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261217T101500

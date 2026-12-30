@@ -17,36 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:82c8faf1956bc7e2c0ff@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T083000
-DTEND;TZID=Europe/Moscow:20261214T100500
-SUMMARY:Математика (Лекция)
-LOCATION:К-308
-DESCRIPTION:1 пара · Тишук О.Ю. · группы: О-Одл-9-26
- 1\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:afaf2461e8b86887f8a0@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T101500
-DTEND;TZID=Europe/Moscow:20261214T115000
-SUMMARY:Русский язык (Лекция)
-LOCATION:К-308
-DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
- Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:aa756f6e4fb8cf8da70c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T122000
-DTEND;TZID=Europe/Moscow:20261214T135500
-SUMMARY:История России (Лекция)
-LOCATION:К-308
-DESCRIPTION:3 пара · Варавина А.В. · группы: О-Дп-
- 11-261\, О-Тэис-11-261
-END:VEVENT
-BEGIN:VEVENT
 UID:ca89f741e67bd3ef57c8@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261214T140500
@@ -67,66 +37,6 @@ DESCRIPTION:5 пара · Приходченко О.В. · группы: О
  -МКИ-251
 END:VEVENT
 BEGIN:VEVENT
-UID:a83c795ae113db23fd32@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261215T083000
-DTEND;TZID=Europe/Moscow:20261215T100500
-SUMMARY:Математика (Лекция)
-LOCATION:К-308
-DESCRIPTION:1 пара · Тишук О.Ю. · группы: О-Одл-9-26
- 1\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:48857f5fe1e803b98379@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261215T101500
-DTEND;TZID=Europe/Moscow:20261215T115000
-SUMMARY:Математика (Лекция)
-LOCATION:К-308
-DESCRIPTION:2 пара · Тишук О.Ю. · группы: О-Одл-9-26
- 1\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:3cff015ff8c6e24e155b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T083000
-DTEND;TZID=Europe/Moscow:20261216T100500
-SUMMARY:Русский язык (Лекция)
-LOCATION:К-308
-DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
- Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:099b5e72c21fc13a03be@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T122000
-DTEND;TZID=Europe/Moscow:20261216T135500
-SUMMARY:Литература (Лекция)
-LOCATION:К-308
-DESCRIPTION:3 пара · Красникова А.Р. · группы: О-
- Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:75112536ff5d87b15060@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T083000
-DTEND;TZID=Europe/Moscow:20261217T100500
-SUMMARY:Русский язык (Лекция)
-LOCATION:К-308
-DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
- Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:f4de0268dc57d11977ee@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T101500
-DTEND;TZID=Europe/Moscow:20261217T115000
-SUMMARY:Математика (Лекция)
-LOCATION:К-308
-DESCRIPTION:2 пара · Тишук О.Ю. · группы: О-Одл-9-26
- 1\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
 UID:1165d2f0a7f923fe05ad@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261217T140500
@@ -138,94 +48,24 @@ LOCATION:К-308
 DESCRIPTION:4 пара · Дрофа Е.А. · группы: О-МКИ-251
 END:VEVENT
 BEGIN:VEVENT
-UID:889d6e7cf9795739a8a7@tis-rooms
+UID:682b0e6d94c81a1ec4f7@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261218T083000
-DTEND;TZID=Europe/Moscow:20261218T100500
-SUMMARY:Русский язык (Лекция)
-LOCATION:К-308
-DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
- Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:dce4ab012a2b897c654b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261218T101500
-DTEND;TZID=Europe/Moscow:20261218T115000
-SUMMARY:Психология общения (Практика)
-LOCATION:К-308
-DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
- Исп-9-251
-END:VEVENT
-BEGIN:VEVENT
-UID:7e06393d12201f36dce8@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261221T083000
-DTEND;TZID=Europe/Moscow:20261221T100500
-SUMMARY:Русский язык (Лекция)
-LOCATION:К-308
-DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
- Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:72ecfdbc7791bda2add6@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261221T101500
-DTEND;TZID=Europe/Moscow:20261221T115000
-SUMMARY:Литература (Лекция)
-LOCATION:К-308
-DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
- Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:acb97881efa71d5a9bb1@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T083000
-DTEND;TZID=Europe/Moscow:20261222T100500
-SUMMARY:Математика (Лекция)
-LOCATION:К-308
-DESCRIPTION:1 пара · Тишук О.Ю. · группы: О-Одл-9-26
- 1\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:7bb383f7a9618d270568@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T083000
-DTEND;TZID=Europe/Moscow:20261223T100500
-SUMMARY:Литература (Лекция)
-LOCATION:К-308
-DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
- Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
-UID:e7adbd1df7145332e7a0@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T101500
-DTEND;TZID=Europe/Moscow:20261223T115000
+DTSTART;TZID=Europe/Moscow:20270112T101500
+DTEND;TZID=Europe/Moscow:20270112T115000
 SUMMARY:Математика (Лекция)
 LOCATION:К-308
 DESCRIPTION:2 пара · Тишук О.Ю. · группы: О-Одл-9-26
  1\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 BEGIN:VEVENT
-UID:e1c5cc45f7b14238bae5@tis-rooms
+UID:763fdef57223452b718c@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T122000
-DTEND;TZID=Europe/Moscow:20261223T135500
-SUMMARY:зчО.История России
+DTSTART;TZID=Europe/Moscow:20270112T122000
+DTEND;TZID=Europe/Moscow:20270112T135500
+SUMMARY:Физика (Лекция)
 LOCATION:К-308
-DESCRIPTION:3 пара · Варавина А.В. · группы: О-Дп-
- 11-261\, О-Тэис-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:d868d010195760166784@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261224T101500
-DTEND;TZID=Europe/Moscow:20261224T115000
-SUMMARY:Русский язык (Лекция)
-LOCATION:К-308
-DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
- Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+DESCRIPTION:3 пара · Калинина А.С. · группы: О-Од
+ л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 BEGIN:VEVENT
 UID:329869765dac1d1be50f@tis-rooms
@@ -239,6 +79,46 @@ DESCRIPTION:4 пара · Еремина Ю.В. · группы: З-Тм-26
  1\, З-Тм-262
 END:VEVENT
 BEGIN:VEVENT
+UID:78704f559ce88fddbb8a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T140500
+DTEND;TZID=Europe/Moscow:20270112T154000
+SUMMARY:Физика (Лекция)
+LOCATION:К-308
+DESCRIPTION:4 пара · Калинина А.С. · группы: О-Од
+ л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:ec9168aa7ec91db3e9bd@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T083000
+DTEND;TZID=Europe/Moscow:20270113T100500
+SUMMARY:История (Лекция)
+LOCATION:К-308
+DESCRIPTION:1 пара · Варавина А.В. · группы: О-Од
+ л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:c590bbc7a7aa32513a79@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T101500
+DTEND;TZID=Europe/Moscow:20270113T115000
+SUMMARY:История (Лекция)
+LOCATION:К-308
+DESCRIPTION:2 пара · Варавина А.В. · группы: О-Од
+ л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:d0f695600063e847aa4a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T122000
+DTEND;TZID=Europe/Moscow:20270113T135500
+SUMMARY:Обществознание (Лекция)
+LOCATION:К-308
+DESCRIPTION:3 пара · Варавина А.В. · группы: О-Од
+ л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
 UID:146aca1c5820ff810a45@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20270114T083000
@@ -249,5 +129,76 @@ LOCATION:К-308
 DESCRIPTION:1 пара · Левшенков В.Н. · группы: З-С
  п-261\, З-Сп-262\, З-Ст-261\, З-Ст-262\, З-Сэ-261\, З-Сэ-2
  62\, З-Т-261\, З-Т-262
+END:VEVENT
+BEGIN:VEVENT
+UID:0baa0fd4b8b56040c0d8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T083000
+DTEND;TZID=Europe/Moscow:20270114T100500
+SUMMARY:Родная литература (Лекция)
+LOCATION:К-308
+DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
+ Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:af299dd1c8d543890a58@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T101500
+DTEND;TZID=Europe/Moscow:20270114T115000
+SUMMARY:Литература (Лекция)
+LOCATION:К-308
+DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
+ Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:f799d3220dad2c9cb478@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T122000
+DTEND;TZID=Europe/Moscow:20270114T135500
+SUMMARY:Теория вероятностей и математическа
+ я статистика (Лекция)
+LOCATION:К-308
+DESCRIPTION:3 пара · Тишук О.Ю. · группы: О-Исп-9-25
+ 1
+END:VEVENT
+BEGIN:VEVENT
+UID:231bd3792e779a1f45ad@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T140500
+DTEND;TZID=Europe/Moscow:20270114T154000
+SUMMARY:Математика (Лекция)
+LOCATION:К-308
+DESCRIPTION:4 пара · Тишук О.Ю. · группы: О-Одл-9-26
+ 1\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:0447df8ea632447de27f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T083000
+DTEND;TZID=Europe/Moscow:20270115T100500
+SUMMARY:Литература (Лекция)
+LOCATION:К-308
+DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
+ Одл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:6e08159f533779efbd90@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T101500
+DTEND;TZID=Europe/Moscow:20270115T115000
+SUMMARY:Физика (Лекция)
+LOCATION:К-308
+DESCRIPTION:2 пара · Калинина А.С. · группы: О-Од
+ л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:94486623656a245535d6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T122000
+DTEND;TZID=Europe/Moscow:20270115T135500
+SUMMARY:Физика (Лекция)
+LOCATION:К-308
+DESCRIPTION:3 пара · Калинина А.С. · группы: О-Од
+ л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 END:VCALENDAR

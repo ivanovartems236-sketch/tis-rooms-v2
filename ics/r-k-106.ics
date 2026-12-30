@@ -17,57 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:69bb8acb268725dd60ad@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T083000
-DTEND;TZID=Europe/Moscow:20261214T100500
-SUMMARY:Психология общения (Лекция)
-LOCATION:К-106
-DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
- Исп-9-251
-END:VEVENT
-BEGIN:VEVENT
-UID:584c57c86a9d53dcc009@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T101500
-DTEND;TZID=Europe/Moscow:20261214T115000
-SUMMARY:История (Практика)
-LOCATION:К-106
-DESCRIPTION:2 пара · Варавина А.В. · группы: О-Ис
- п-9-251
-END:VEVENT
-BEGIN:VEVENT
-UID:509758a90e7f9882c81d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T122000
-DTEND;TZID=Europe/Moscow:20261214T135500
-SUMMARY:Психология общения (Практика)
-LOCATION:К-106
-DESCRIPTION:3 пара · Красникова А.Р. · группы: О-
- Исп-9-251
-END:VEVENT
-BEGIN:VEVENT
-UID:c4d2c674b77148720a6a@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T140500
-DTEND;TZID=Europe/Moscow:20261214T154000
-SUMMARY:История (Лекция)
-LOCATION:К-106
-DESCRIPTION:4 пара · Варавина А.В. · группы: О-Ис
- п-9-251
-END:VEVENT
-BEGIN:VEVENT
-UID:c8bf2f638ad8da2e2961@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261215T083000
-DTEND;TZID=Europe/Moscow:20261215T100500
-SUMMARY:экз.Основы редактирования документо
- в
-LOCATION:К-106
-DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
- Дп-11-261
-END:VEVENT
-BEGIN:VEVENT
 UID:c2230fa84aa87821db6f@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T122000
@@ -77,16 +26,6 @@ SUMMARY:Проектирование услуг на предприятия
 LOCATION:К-106
 DESCRIPTION:3 пара · Лазарева Н.В. · группы: ОЗ-С
  п-231
-END:VEVENT
-BEGIN:VEVENT
-UID:953d99f56e9d768fdf9c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T101500
-DTEND;TZID=Europe/Moscow:20261216T115000
-SUMMARY:Деловая культура (Практика)
-LOCATION:К-106
-DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
- Дп-11-261\, О-Тэис-11-261
 END:VEVENT
 BEGIN:VEVENT
 UID:d5fc34950db31a24d20e@tis-rooms
@@ -100,16 +39,6 @@ DESCRIPTION:2 пара · Семенова Н.В. · группы: О-МЭ-
  261
 END:VEVENT
 BEGIN:VEVENT
-UID:32ab79ee106c6337ce32@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T122000
-DTEND;TZID=Europe/Moscow:20261216T135500
-SUMMARY:Основы делопроизводства (Лекция)
-LOCATION:К-106
-DESCRIPTION:3 пара · Аверченко С.В. · группы: О-Д
- п-11-261
-END:VEVENT
-BEGIN:VEVENT
 UID:4488cc3716f4f33b7a24@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261216T122000
@@ -120,46 +49,6 @@ LOCATION:К-106
 DESCRIPTION:3 пара · Ионова А.Ч. · группы: О-МЭ-261
 END:VEVENT
 BEGIN:VEVENT
-UID:1494dab25e03a38333da@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T083000
-DTEND;TZID=Europe/Moscow:20261217T100500
-SUMMARY:Основы делопроизводства (Практика)
-LOCATION:К-106
-DESCRIPTION:1 пара · Аверченко С.В. · группы: О-Д
- п-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:12de4ca6ee1e58cf816d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T101500
-DTEND;TZID=Europe/Moscow:20261217T115000
-SUMMARY:Психология общения (Лекция)
-LOCATION:К-106
-DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
- Исп-9-251
-END:VEVENT
-BEGIN:VEVENT
-UID:494cf214682605e69f43@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T122000
-DTEND;TZID=Europe/Moscow:20261217T135500
-SUMMARY:Основы делопроизводства (Практика)
-LOCATION:К-106
-DESCRIPTION:3 пара · Аверченко С.В. · группы: О-Д
- п-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:6f98583e6990fad20d36@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261218T083000
-DTEND;TZID=Europe/Moscow:20261218T100500
-SUMMARY:экз.Архивное дело
-LOCATION:К-106
-DESCRIPTION:1 пара · Аверченко С.В. · группы: О-Д
- п-11-261
-END:VEVENT
-BEGIN:VEVENT
 UID:8eceeaf1e99c270d0bee@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261221T101500
@@ -168,26 +57,6 @@ SUMMARY:зчО.Теория организации
 LOCATION:К-106
 DESCRIPTION:2 пара · Семенова Н.В. · группы: ОЗ-М-
  261
-END:VEVENT
-BEGIN:VEVENT
-UID:fdba07354a3b49c5152d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T083000
-DTEND;TZID=Europe/Moscow:20261222T100500
-SUMMARY:Психология общения (Лекция)
-LOCATION:К-106
-DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
- Исп-9-251
-END:VEVENT
-BEGIN:VEVENT
-UID:37d94631c4c8eead1c52@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T101500
-DTEND;TZID=Europe/Moscow:20261222T115000
-SUMMARY:зчО.Деловая культура
-LOCATION:К-106
-DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
- Тэис-11-261
 END:VEVENT
 BEGIN:VEVENT
 UID:02fe72ac5ac41b10e9c4@tis-rooms
@@ -210,23 +79,116 @@ DESCRIPTION:3 пара · Ионова А.Ч. · группы: ОЗ-М-242\
  , ОЗ-Эбу-242\, ОЗ-Эпо-241\, ОЗ-Эпо-242
 END:VEVENT
 BEGIN:VEVENT
-UID:cd0aca69c795ae5aaac3@tis-rooms
+UID:87380399e2282b83c418@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261224T122000
-DTEND;TZID=Europe/Moscow:20261224T135500
-SUMMARY:зчО.Психология общения
+DTSTART;TZID=Europe/Moscow:20270112T101500
+DTEND;TZID=Europe/Moscow:20270112T115000
+SUMMARY:Информационно - коммуникационные те
+ хнологии в делопроизводстве (Лекция)
 LOCATION:К-106
-DESCRIPTION:3 пара · Красникова А.Р. · группы: О-
- Исп-9-251
+DESCRIPTION:2 пара · Аверченко С.В. · группы: О-Д
+ п-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:f18d178eb0546eb1121b@tis-rooms
+UID:affe0cd9f1d9545d7d06@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261225T083000
-DTEND;TZID=Europe/Moscow:20261225T100500
-SUMMARY:экз.Деловая культура
+DTSTART;TZID=Europe/Moscow:20270112T155000
+DTEND;TZID=Europe/Moscow:20270112T172500
+SUMMARY:Информационно - коммуникационные те
+ хнологии в делопроизводстве (Практика)
 LOCATION:К-106
-DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
- Дп-11-261
+DESCRIPTION:5 пара · Аверченко С.В. · группы: О-Д
+ п-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:92949bcb95b760b75eb3@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T101500
+DTEND;TZID=Europe/Moscow:20270113T115000
+SUMMARY:Систематизация и организация операт
+ ивного хранения документов и подготовка
+  дел для передачи в архи (Лекция)
+LOCATION:К-106
+DESCRIPTION:2 пара · Аверченко С.В. · группы: О-Д
+ п-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:9f485bb8838761fd933d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T122000
+DTEND;TZID=Europe/Moscow:20270113T135500
+SUMMARY:Систематизация и организация операт
+ ивного хранения документов и подготовка
+  дел для передачи в арх (Практика)
+LOCATION:К-106
+DESCRIPTION:3 пара · Аверченко С.В. · группы: О-Д
+ п-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:d05c7b316842dffc3f5c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T140500
+DTEND;TZID=Europe/Moscow:20270113T154000
+SUMMARY:Основы философии (Лекция)
+LOCATION:К-106
+DESCRIPTION:4 пара · Варавина А.В. · группы: О-Ис
+ п-11-251\, О-Исп-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:a14f4e2752e08c5cd226@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T155000
+DTEND;TZID=Europe/Moscow:20270113T172500
+SUMMARY:Правовое обеспечение профессиональ
+ ной деятельности / Социальная адаптация 
+ и основы социально - пра (Лекция)
+LOCATION:К-106
+DESCRIPTION:5 пара · Варавина А.В. · группы: О-Ис
+ п-11-251\, О-Исп-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:5f0e52a41d4238f54f3b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T101500
+DTEND;TZID=Europe/Moscow:20270114T115000
+SUMMARY:Информационно - коммуникационные те
+ хнологии в делопроизводстве (Лекция)
+LOCATION:К-106
+DESCRIPTION:2 пара · Аверченко С.В. · группы: О-Д
+ п-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:8dbda74e2d2fe5b35a1a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T122000
+DTEND;TZID=Europe/Moscow:20270114T135500
+SUMMARY:Систематизация и организация операт
+ ивного хранения документов и подготовка
+  дел для передачи в архи (Лекция)
+LOCATION:К-106
+DESCRIPTION:3 пара · Аверченко С.В. · группы: О-Д
+ п-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:c38005bbc6b8ac9489c1@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T083000
+DTEND;TZID=Europe/Moscow:20270115T100500
+SUMMARY:Основы финансовой грамотности (Лекц
+ ия)
+LOCATION:К-106
+DESCRIPTION:1 пара · Дикова Т.В. · группы: О-Дп-11-2
+ 61\, О-Тэис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:4a49b6a75c4524902f51@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T101500
+DTEND;TZID=Europe/Moscow:20270115T115000
+SUMMARY:Основы финансовой грамотности и пре
+ дпринимательства (Практика)
+LOCATION:К-106
+DESCRIPTION:2 пара · Дикова Т.В. · группы: О-Исп-9-
+ 251
 END:VEVENT
 END:VCALENDAR

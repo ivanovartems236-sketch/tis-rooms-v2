@@ -229,16 +229,6 @@ DESCRIPTION:7 пара · Фурсов В.А. · группы: О-МСЭ-26
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:00198acb0f907e74c8cb@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261218T101500
-DTEND;TZID=Europe/Moscow:20261218T115000
-SUMMARY:Биология (Лекция)
-LOCATION:К-201
-DESCRIPTION:2 пара · Чимонина И.В. · группы: О-Од
- л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
 UID:bcdab92e12157e89e63c@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261218T122000
@@ -358,16 +348,6 @@ SUMMARY:зач.Барное дело
 LOCATION:К-201
 DESCRIPTION:2 пара · Чимонина И.В. · группы: О-Сп-
  231\, ОЗ-Сп-231
-END:VEVENT
-BEGIN:VEVENT
-UID:eafd1652d7c8f3f72202@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T122000
-DTEND;TZID=Europe/Moscow:20261223T135500
-SUMMARY:зчО.Биология
-LOCATION:К-201
-DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Од
- л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 BEGIN:VEVENT
 UID:60c6a3b3c21a5aa3280c@tis-rooms

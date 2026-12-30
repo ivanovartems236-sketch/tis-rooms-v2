@@ -137,16 +137,6 @@ DESCRIPTION:2 пара · Ториков А.В. · группы: О-Ст-24
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:706a4b01fc2b3de5da8d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T122000
-DTEND;TZID=Europe/Moscow:20261217T135500
-SUMMARY:Биология (Лекция)
-LOCATION:К-204
-DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Од
- л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
 UID:0de5a417fcf879b20ff3@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261217T155000
@@ -225,16 +215,6 @@ SUMMARY:зач.Сервировка и декорирование стол
 LOCATION:К-204
 DESCRIPTION:2 пара · Чимонина И.В. · группы: О-Сп-
  241
-END:VEVENT
-BEGIN:VEVENT
-UID:95c74a6dcb62666835b9@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261221T122000
-DTEND;TZID=Europe/Moscow:20261221T135500
-SUMMARY:Биология (Лекция)
-LOCATION:К-204
-DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Од
- л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 BEGIN:VEVENT
 UID:ce89cb8e89b5dc54efed@tis-rooms
@@ -358,6 +338,16 @@ DESCRIPTION:1 пара · Фурсов В.А. · группы: З-Сп-261\
  -Т-261\, З-Т-262
 END:VEVENT
 BEGIN:VEVENT
+UID:cb87d13a674b50b63000@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T155000
+DTEND;TZID=Europe/Moscow:20270112T172500
+SUMMARY:Химия (Лекция)
+LOCATION:К-204
+DESCRIPTION:5 пара · Чимонина И.В. · группы: О-Од
+ л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
 UID:636529d7c44c0ad2dae7@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20270114T101500
@@ -388,5 +378,15 @@ SUMMARY:Профессиональная этика и этикет (Лек
  ция)
 LOCATION:К-204
 DESCRIPTION:1 пара · Ториков А.В. · группы: З-Т-262
+END:VEVENT
+BEGIN:VEVENT
+UID:19e09dc372379c784d1c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T155000
+DTEND;TZID=Europe/Moscow:20270115T172500
+SUMMARY:Химия (Лекция)
+LOCATION:К-204
+DESCRIPTION:5 пара · Чимонина И.В. · группы: О-Од
+ л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 END:VCALENDAR

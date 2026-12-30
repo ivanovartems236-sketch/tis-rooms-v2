@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//tis-rooms//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Сотников В.А. — ТИС
+X-WR-TIMEZONE:Europe/Moscow
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Moscow
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:MSK
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7350ae8f26129d321ac9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T101500
+DTEND;TZID=Europe/Moscow:20270112T115000
+SUMMARY:Информационная безопасность (Лекция
+ )
+LOCATION:К-501
+DESCRIPTION:2 пара · Сотников В.А. · группы: О-Ис
+ п-9-251
+END:VEVENT
+BEGIN:VEVENT
+UID:f60facb1f510cf29d3b6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T122000
+DTEND;TZID=Europe/Moscow:20270112T135500
+SUMMARY:Математическое моделирование (Лекци
+ я)
+LOCATION:К-406
+DESCRIPTION:3 пара · Сотников В.А. · группы: О-Ис
+ п-11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:e4b729729e94a3141e87@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T140500
+DTEND;TZID=Europe/Moscow:20270112T154000
+SUMMARY:Проектирование информационных сист
+ ем (Лекция)
+LOCATION:К-406
+DESCRIPTION:4 пара · Сотников В.А. · группы: О-Тэ
+ ис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:abfa7216016b9f090611@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T122000
+DTEND;TZID=Europe/Moscow:20270113T135500
+SUMMARY:Математическое моделирование (Лаб.)
+LOCATION:К-408
+DESCRIPTION:3 пара · Сотников В.А. · группы: О-Ис
+ п-11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:6c58759dbbf63c1c8334@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T140500
+DTEND;TZID=Europe/Moscow:20270113T154000
+SUMMARY:Проектирование информационных сист
+ ем (Практика)
+LOCATION:К-401
+DESCRIPTION:4 пара · Сотников В.А. · группы: О-Тэ
+ ис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:8c9bd19acce6a5870289@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T155000
+DTEND;TZID=Europe/Moscow:20270113T172500
+SUMMARY:Основы информационной безопасности 
+ (Практика)
+LOCATION:К-502
+DESCRIPTION:5 пара · Сотников В.А. · группы: О-Тэ
+ ис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:a8f5d01886e242687067@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T101500
+DTEND;TZID=Europe/Moscow:20270114T115000
+SUMMARY:Проектирование информационных сист
+ ем (Практика)
+LOCATION:К-401
+DESCRIPTION:2 пара · Сотников В.А. · группы: О-Тэ
+ ис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:89c131456d11d1a96adc@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T122000
+DTEND;TZID=Europe/Moscow:20270114T135500
+SUMMARY:Основы информационной безопасности 
+ (Лекция)
+LOCATION:К-501
+DESCRIPTION:3 пара · Сотников В.А. · группы: О-Тэ
+ ис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:c1667844d2795833c34d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T140500
+DTEND;TZID=Europe/Moscow:20270114T154000
+SUMMARY:Математическое моделирование (Практ
+ ика)
+LOCATION:К-406
+DESCRIPTION:4 пара · Сотников В.А. · группы: О-Ис
+ п-11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:7d3ef400b4a945ebeed0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T140500
+DTEND;TZID=Europe/Moscow:20270115T154000
+SUMMARY:Математическое моделирование (Лаб.)
+LOCATION:К-408
+DESCRIPTION:4 пара · Сотников В.А. · группы: О-Ис
+ п-11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
+END:VEVENT
+END:VCALENDAR

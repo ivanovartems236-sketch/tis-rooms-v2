@@ -92,16 +92,6 @@ DESCRIPTION:6 пара · Черепов П.В. · группы: О-МЭ-26
  1
 END:VEVENT
 BEGIN:VEVENT
-UID:b8fd1bfa6ea286c36451@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261218T140500
-DTEND;TZID=Europe/Moscow:20261218T154000
-SUMMARY:Информационные технологии (Лекция)
-LOCATION:К-501
-DESCRIPTION:4 пара · Черепов П.В. · группы: О-Исп-
- 9-251
-END:VEVENT
-BEGIN:VEVENT
 UID:c4cda59fc728dbbb1d8f@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261221T101500
@@ -110,17 +100,6 @@ SUMMARY:зач.Информатика
 LOCATION:К-501
 DESCRIPTION:2 пара · Саиег Т.Х. · группы: ОЗ-ИстТ-
  261
-END:VEVENT
-BEGIN:VEVENT
-UID:0bc50bdf5b5ba3a41a52@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261221T122000
-DTEND;TZID=Europe/Moscow:20261221T135500
-SUMMARY:экз.Обеспечение качества функционир
- ования компьютерных систем
-LOCATION:К-501
-DESCRIPTION:3 пара · Орлова А.Ю. · группы: О-Исп-9-
- 241
 END:VEVENT
 BEGIN:VEVENT
 UID:b81331e7f76b2f5e10f2@tis-rooms
@@ -185,5 +164,27 @@ SUMMARY:зач.Информатика
 LOCATION:К-501
 DESCRIPTION:2 пара · Саиег Т.Х. · группы: О-ИстТ-26
  1
+END:VEVENT
+BEGIN:VEVENT
+UID:b9e0ce5ab7a7fe64e55d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T101500
+DTEND;TZID=Europe/Moscow:20270112T115000
+SUMMARY:Информационная безопасность (Лекция
+ )
+LOCATION:К-501
+DESCRIPTION:2 пара · Сотников В.А. · группы: О-Ис
+ п-9-251
+END:VEVENT
+BEGIN:VEVENT
+UID:a4e19a43af1c084fd835@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T122000
+DTEND;TZID=Europe/Moscow:20270114T135500
+SUMMARY:Основы информационной безопасности 
+ (Лекция)
+LOCATION:К-501
+DESCRIPTION:3 пара · Сотников В.А. · группы: О-Тэ
+ ис-11-261
 END:VEVENT
 END:VCALENDAR

@@ -28,16 +28,6 @@ DESCRIPTION:2 пара · Чимонина И.В. · группы: О-Сп-
  241
 END:VEVENT
 BEGIN:VEVENT
-UID:f9770d7ad8f140c0c8fe@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T122000
-DTEND;TZID=Europe/Moscow:20261214T135500
-SUMMARY:Биология (Лекция)
-LOCATION:К-208
-DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Од
- л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
 UID:f2ece41f8157fb060585@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261214T140500
@@ -118,16 +108,6 @@ DESCRIPTION:2 пара · Чимонина И.В. · группы: О-Сп-
  241
 END:VEVENT
 BEGIN:VEVENT
-UID:785805c753e79e24d85c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T122000
-DTEND;TZID=Europe/Moscow:20261217T135500
-SUMMARY:Биология (Лекция)
-LOCATION:К-204
-DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Од
- л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
 UID:f2f37565c2aa68834cdd@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261217T122000
@@ -148,16 +128,6 @@ SUMMARY:Товароведение продовольственных то
 LOCATION:К-205
 DESCRIPTION:4 пара · Чимонина И.В. · группы: О-Сп-
  241
-END:VEVENT
-BEGIN:VEVENT
-UID:c8497bf72e52431e4cfe@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261218T101500
-DTEND;TZID=Europe/Moscow:20261218T115000
-SUMMARY:Биология (Лекция)
-LOCATION:К-201
-DESCRIPTION:2 пара · Чимонина И.В. · группы: О-Од
- л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 BEGIN:VEVENT
 UID:f947a57cbe94b4f4f2f6@tis-rooms
@@ -192,16 +162,6 @@ SUMMARY:зач.Сервировка и декорирование стол
 LOCATION:К-204
 DESCRIPTION:2 пара · Чимонина И.В. · группы: О-Сп-
  241
-END:VEVENT
-BEGIN:VEVENT
-UID:f97bfb1cc9cb182acd58@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261221T122000
-DTEND;TZID=Europe/Moscow:20261221T135500
-SUMMARY:Биология (Лекция)
-LOCATION:К-204
-DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Од
- л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 BEGIN:VEVENT
 UID:2bb64d5ccd9766846017@tis-rooms
@@ -260,16 +220,6 @@ DESCRIPTION:2 пара · Чимонина И.В. · группы: О-Сп-
  231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
-UID:3d592c1d132fcc4f2b67@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T122000
-DTEND;TZID=Europe/Moscow:20261223T135500
-SUMMARY:зчО.Биология
-LOCATION:К-201
-DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Од
- л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
 UID:e55d28162d41bdcd9da0@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261223T140500
@@ -311,5 +261,25 @@ SUMMARY:Человек и его потребности (Лекция)
 LOCATION:К-201
 DESCRIPTION:3 пара · Чимонина И.В. · группы: З-Т-26
  1\, З-Т-262
+END:VEVENT
+BEGIN:VEVENT
+UID:52d369b1d44b91334469@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T155000
+DTEND;TZID=Europe/Moscow:20270112T172500
+SUMMARY:Химия (Лекция)
+LOCATION:К-204
+DESCRIPTION:5 пара · Чимонина И.В. · группы: О-Од
+ л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:40681b3b4ae4eb122c48@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T155000
+DTEND;TZID=Europe/Moscow:20270115T172500
+SUMMARY:Химия (Лекция)
+LOCATION:К-204
+DESCRIPTION:5 пара · Чимонина И.В. · группы: О-Од
+ л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 END:VCALENDAR

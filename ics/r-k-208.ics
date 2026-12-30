@@ -28,16 +28,6 @@ DESCRIPTION:2 пара · Лазарева Н.В. · группы: О-Сж-
  231\, О-Сп-231\, О-Ст-231\, ОЗ-Сп-231
 END:VEVENT
 BEGIN:VEVENT
-UID:6f032f0842c3adcad8eb@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T122000
-DTEND;TZID=Europe/Moscow:20261214T135500
-SUMMARY:Биология (Лекция)
-LOCATION:К-208
-DESCRIPTION:3 пара · Чимонина И.В. · группы: О-Од
- л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
 UID:2aed111662c8b58cbd56@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261214T155000

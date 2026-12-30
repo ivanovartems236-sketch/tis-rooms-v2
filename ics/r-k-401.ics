@@ -140,18 +140,6 @@ DESCRIPTION:1 пара · Черепов П.В. · группы: ОЗ-Ис
  тТ-241
 END:VEVENT
 BEGIN:VEVENT
-UID:8680ec850f5c8e2ed2dc@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T101500
-DTEND;TZID=Europe/Moscow:20261217T115000
-SUMMARY:Организация документооборота и доку
- ментирование управленческой деятельнос
- ти (Практика)
-LOCATION:К-401
-DESCRIPTION:2 пара · Аверченко С.В. · группы: О-Д
- п-11-261
-END:VEVENT
-BEGIN:VEVENT
 UID:91c067ef739e2987db6d@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261217T122000
@@ -268,6 +256,16 @@ DESCRIPTION:2 пара · Орлова А.Ю. · группы: ОЗ-МИС
  Т-251
 END:VEVENT
 BEGIN:VEVENT
+UID:13e73d72e8f90078e254@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T140500
+DTEND;TZID=Europe/Moscow:20270112T154000
+SUMMARY:Компьютерные сети (Лекция)
+LOCATION:К-401
+DESCRIPTION:4 пара · Следский А.А. · группы: О-Ис
+ п-9-251
+END:VEVENT
+BEGIN:VEVENT
 UID:88268893b58b2ddfea50@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20270113T101500
@@ -276,6 +274,72 @@ SUMMARY:Информатика (Лаб.)
 LOCATION:К-401
 DESCRIPTION:2 пара · Саиег Т.Х. · группы: З-ИстТ-26
  1\, З-ИстТ-262
+END:VEVENT
+BEGIN:VEVENT
+UID:f86125c952feac6e303b@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T101500
+DTEND;TZID=Europe/Moscow:20270113T115000
+SUMMARY:Информационные технологии в професс
+ иональной деятельности (Практика)
+LOCATION:К-401
+DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-Т
+ эис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:16f5251f2f7fd1aa0740@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T122000
+DTEND;TZID=Europe/Moscow:20270113T135500
+SUMMARY:Разработка информационных систем (П
+ рактика)
+LOCATION:К-401
+DESCRIPTION:3 пара · Анкудинов К.А. · группы: О-Т
+ эис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:ccdd507e631a5a0dae73@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T140500
+DTEND;TZID=Europe/Moscow:20270113T154000
+SUMMARY:Проектирование информационных сист
+ ем (Практика)
+LOCATION:К-401
+DESCRIPTION:4 пара · Сотников В.А. · группы: О-Тэ
+ ис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:b79388b6a8f9c30b1dfc@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T101500
+DTEND;TZID=Europe/Moscow:20270114T115000
+SUMMARY:Проектирование информационных сист
+ ем (Практика)
+LOCATION:К-401
+DESCRIPTION:2 пара · Сотников В.А. · группы: О-Тэ
+ ис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:4a864240626d5cd1c16c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T083000
+DTEND;TZID=Europe/Moscow:20270115T100500
+SUMMARY:Архитектура аппаратных средств (Лек
+ ция)
+LOCATION:К-401
+DESCRIPTION:1 пара · Анкудинов К.А. · группы: О-И
+ сп-9-251
+END:VEVENT
+BEGIN:VEVENT
+UID:36261151e3e4cf91a938@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T101500
+DTEND;TZID=Europe/Moscow:20270115T115000
+SUMMARY:Разработка информационных систем (Л
+ екция)
+LOCATION:К-401
+DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-Т
+ эис-11-261
 END:VEVENT
 BEGIN:VEVENT
 UID:2a927e7fdeaec5b0b1c8@tis-rooms

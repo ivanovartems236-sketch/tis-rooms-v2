@@ -17,16 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:afae5b468baa4a862e3b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T140500
-DTEND;TZID=Europe/Moscow:20261214T154000
-SUMMARY:Физическая культура (Практика)
-LOCATION:СЗ
-DESCRIPTION:4 пара · Петров О.П. · группы: О-Одл-9-
- 261\, О-Тэис-11-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
 UID:9c6329c2675ccfcf3a6f@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T101500
@@ -38,16 +28,6 @@ DESCRIPTION:2 пара · Петров О.П. · группы: О-ИксМ-
  241\, О-ИстТ-241\, О-Ки-241\, О-Рт-241\, О-Сж-241\, О-Сп-
  241\, О-Ст-241\, ОЗ-ИксМ-241\, ОЗ-ИстТ-241\, ОЗ-Ки-241\
  , ОЗ-М-242\, ОЗ-Эбу-242\, ОЗ-Эпо-241\, ОЗ-Эпо-242
-END:VEVENT
-BEGIN:VEVENT
-UID:9d4560e61ea190d9e05f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261215T122000
-DTEND;TZID=Europe/Moscow:20261215T135500
-SUMMARY:Физическая культура (Практика)
-LOCATION:СЗ
-DESCRIPTION:3 пара · Петров О.П. · группы: О-Одл-9-
- 261\, О-Тэис-11-261\, О-Тэис-9-261\, О-Эбу-9-261
 END:VEVENT
 BEGIN:VEVENT
 UID:3ad00f58ef0894e43f02@tis-rooms
@@ -63,26 +43,6 @@ DESCRIPTION:4 пара · Петров О.П. · группы: О-ИксМ-
  51\, ОЗ-Эпо-252\, ОЗ-Эфк-252
 END:VEVENT
 BEGIN:VEVENT
-UID:96a19c05614cc5f1de8b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T122000
-DTEND;TZID=Europe/Moscow:20261217T135500
-SUMMARY:Физическая культура (Практика)
-LOCATION:СЗ
-DESCRIPTION:3 пара · Петров О.П. · группы: О-Исп-9-
- 251
-END:VEVENT
-BEGIN:VEVENT
-UID:a5b7250e76b7d06c5c6f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T140500
-DTEND;TZID=Europe/Moscow:20261217T154000
-SUMMARY:зач.Физическая культура
-LOCATION:СЗ
-DESCRIPTION:4 пара · Петров О.П. · группы: О-Тэис-
- 11-261
-END:VEVENT
-BEGIN:VEVENT
 UID:178d5d9171227613370d@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261218T101500
@@ -94,27 +54,6 @@ DESCRIPTION:2 пара · Петров О.П. · группы: О-ИксМ-
  261\, О-ИстТ-261\, О-Ки-261\, О-Рт-261\, О-Ст-261\, О-Тб-
  261\, О-Тм-261\, ОЗ-ИстТ-261\, ОЗ-Ки-261\, ОЗ-М-261\, ОЗ
  -М-262
-END:VEVENT
-BEGIN:VEVENT
-UID:f3d515662bfbac9a161e@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T083000
-DTEND;TZID=Europe/Moscow:20261222T100500
-SUMMARY:Физическая культура (Практика)
-LOCATION:СЗ
-DESCRIPTION:1 пара · Петров О.П. · группы: О-Исп-11
- -241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
-END:VEVENT
-BEGIN:VEVENT
-UID:834276e004278e4813a0@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T101500
-DTEND;TZID=Europe/Moscow:20261222T115000
-SUMMARY:зач.Физическая культура
-LOCATION:СЗ
-DESCRIPTION:2 пара · Петров О.П. · группы: О-Исп-11
- -241\, О-Исп-11-251\, О-Исп-9-231\, О-Исп-9-241\, О-Исп-9-
- 251\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
 END:VEVENT
 BEGIN:VEVENT
 UID:1b7f534240700bddba1e@tis-rooms
@@ -151,5 +90,38 @@ DESCRIPTION:1 пара · Петров О.П. · группы: О-ИксМ-
  241\, О-ИстТ-241\, О-Ки-241\, О-Рт-241\, О-Сж-241\, О-Сп-
  241\, О-Ст-241\, ОЗ-ИксМ-241\, ОЗ-ИстТ-241\, ОЗ-Ки-241\
  , ОЗ-М-242\, ОЗ-Эбу-242\, ОЗ-Эпо-241\, ОЗ-Эпо-242
+END:VEVENT
+BEGIN:VEVENT
+UID:ade882606c77627418ee@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T083000
+DTEND;TZID=Europe/Moscow:20270112T100500
+SUMMARY:Физическая культура (Лекция)
+LOCATION:СЗ
+DESCRIPTION:1 пара · Петров О.П. · группы: О-Исп-11
+ -241\, О-Исп-11-251\, О-Исп-9-231\, О-Исп-9-241\, О-Исп-9-
+ 251\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:c2ed28ce01272b7b4f22@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T140500
+DTEND;TZID=Europe/Moscow:20270115T154000
+SUMMARY:Физическая культура (Практика)
+LOCATION:СЗ
+DESCRIPTION:4 пара · Петров О.П. · группы: О-Дп-11-2
+ 61\, О-Одл-9-261\, О-Тэис-11-261\, О-Тэис-9-261\, О-Эбу-
+ 9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:05158a22b6f2f31519ae@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T155000
+DTEND;TZID=Europe/Moscow:20270115T172500
+SUMMARY:Физическая культура (Практика)
+LOCATION:СЗ
+DESCRIPTION:5 пара · Петров О.П. · группы: О-Исп-11
+ -241\, О-Исп-11-251\, О-Исп-9-231\, О-Исп-9-241\, О-Исп-9-
+ 251\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
 END:VEVENT
 END:VCALENDAR

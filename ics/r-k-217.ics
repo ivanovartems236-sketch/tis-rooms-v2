@@ -381,4 +381,35 @@ LOCATION:К-217
 DESCRIPTION:4 пара · Шведова Н.Н. · группы: ОЗ-М-26
  1
 END:VEVENT
+BEGIN:VEVENT
+UID:bc63e63e12e98a54ee02@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T083000
+DTEND;TZID=Europe/Moscow:20270112T100500
+SUMMARY:Основы бережливого производства (Ле
+ кция)
+LOCATION:К-217
+DESCRIPTION:1 пара · Ионова А.Ч. · группы: О-Дп-11-2
+ 61\, О-Тэис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:a3b568704eca3ac7d404@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T122000
+DTEND;TZID=Europe/Moscow:20270112T135500
+SUMMARY:Основы менеджмента (Лекция)
+LOCATION:К-217
+DESCRIPTION:3 пара · Шведова Н.Н. · группы: О-Дп-11
+ -261
+END:VEVENT
+BEGIN:VEVENT
+UID:1af77b041dfb146b8891@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T140500
+DTEND;TZID=Europe/Moscow:20270112T154000
+SUMMARY:Основы менеджмента (Практика)
+LOCATION:К-217
+DESCRIPTION:4 пара · Шведова Н.Н. · группы: О-Дп-11
+ -261
+END:VEVENT
 END:VCALENDAR

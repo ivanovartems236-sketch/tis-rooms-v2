@@ -17,17 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d58914727aee88164e66@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T101500
-DTEND;TZID=Europe/Moscow:20261214T115000
-SUMMARY:Иностранный язык в профессиональной
-  деятельности (Практика)
-LOCATION:К-301
-DESCRIPTION:2 пара · Дерепасова О.В. · группы: О-
- Дп-11-261
-END:VEVENT
-BEGIN:VEVENT
 UID:ce788f1ee3c731f29647@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261214T122000
@@ -89,17 +78,6 @@ SUMMARY:зач.Профессиональная коммуникация н
 LOCATION:К-301
 DESCRIPTION:6 пара · Смирнова Н.Г. · группы: О-МИ
  СТ-261\, ОЗ-МИСТ-261
-END:VEVENT
-BEGIN:VEVENT
-UID:49e46b30e70d45d65cc0@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T083000
-DTEND;TZID=Europe/Moscow:20261216T100500
-SUMMARY:Дискретная математика с элементами 
- математической логики (Лекция)
-LOCATION:К-301
-DESCRIPTION:1 пара · Хачатурян Р.Е. · группы: О-И
- сп-9-251
 END:VEVENT
 BEGIN:VEVENT
 UID:5db6514e8f2df8b57ebd@tis-rooms
@@ -233,16 +211,6 @@ DESCRIPTION:5 пара · Кудашина В.Л. · группы: О-МС
  Т-261
 END:VEVENT
 BEGIN:VEVENT
-UID:b9d51121c37db2168b78@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T101500
-DTEND;TZID=Europe/Moscow:20261223T115000
-SUMMARY:Деловая культура (Практика)
-LOCATION:К-301
-DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
- Дп-11-261
-END:VEVENT
-BEGIN:VEVENT
 UID:5e3191efb7c85edbc3af@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261223T140500
@@ -251,28 +219,6 @@ SUMMARY:зач.Химия
 LOCATION:К-301
 DESCRIPTION:4 пара · Левшенков В.Н. · группы: ОЗ-
  Ки-261
-END:VEVENT
-BEGIN:VEVENT
-UID:0473d784dfb357995ee4@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261224T083000
-DTEND;TZID=Europe/Moscow:20261224T100500
-SUMMARY:Дискретная математика с элементами 
- математической логики (Лекция)
-LOCATION:К-301
-DESCRIPTION:1 пара · Хачатурян Р.Е. · группы: О-И
- сп-9-251
-END:VEVENT
-BEGIN:VEVENT
-UID:dde79ff76f316cffe308@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261224T101500
-DTEND;TZID=Europe/Moscow:20261224T115000
-SUMMARY:зчО.Дискретная математика с элемент
- ами математической логики
-LOCATION:К-301
-DESCRIPTION:2 пара · Хачатурян Р.Е. · группы: О-И
- сп-9-251
 END:VEVENT
 BEGIN:VEVENT
 UID:23af0e7a109e890768fc@tis-rooms
@@ -306,6 +252,59 @@ SUMMARY:зач.Профессиональная коммуникация н
 LOCATION:К-301
 DESCRIPTION:5 пара · Кудашина В.Л. · группы: О-МС
  Э-261
+END:VEVENT
+BEGIN:VEVENT
+UID:b823c9c565db8c96e6cc@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T122000
+DTEND;TZID=Europe/Moscow:20270112T135500
+SUMMARY:Математический аппарат в отрасли ин
+ формационных технологий (Практика)
+LOCATION:К-301
+DESCRIPTION:3 пара · Хачатурян Р.Е. · группы: О-Т
+ эис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:78887963fb706ed0b17c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T083000
+DTEND;TZID=Europe/Moscow:20270113T100500
+SUMMARY:Иностранный язык в профессиональной
+  деятельности (Практика)
+LOCATION:К-301
+DESCRIPTION:1 пара · Дерепасова О.В. · группы: О-
+ Дп-11-261\, О-Исп-9-251\, О-Тэис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:9a886af91431649a6384@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T101500
+DTEND;TZID=Europe/Moscow:20270113T115000
+SUMMARY:Иностранный язык в профессиональной
+  деятельности. (Практика)
+LOCATION:К-301
+DESCRIPTION:2 пара · Дерепасова О.В. · группы: О-
+ Исп-11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:34116258062940c5ed6f@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T083000
+DTEND;TZID=Europe/Moscow:20270114T100500
+SUMMARY:Численные методы (Лекция)
+LOCATION:К-301
+DESCRIPTION:1 пара · Хачатурян Р.Е. · группы: О-И
+ сп-9-251
+END:VEVENT
+BEGIN:VEVENT
+UID:12de7fa69c58f946c558@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T101500
+DTEND;TZID=Europe/Moscow:20270114T115000
+SUMMARY:Элементы высшей математики (Лекция)
+LOCATION:К-301
+DESCRIPTION:2 пара · Хачатурян Р.Е. · группы: О-И
+ сп-9-251
 END:VEVENT
 BEGIN:VEVENT
 UID:138279f062d6763655f3@tis-rooms

@@ -17,57 +17,164 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e1a900fa7c15810f3ff5@tis-rooms
+UID:f0d59dfd7e4b3dc20561@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T083000
-DTEND;TZID=Europe/Moscow:20261214T100500
-SUMMARY:УП.04 Учебная практика "Сопровождение
-  и обслуживание программного обеспечени
- я компьютерных систем"
-LOCATION:
-DESCRIPTION:1 пара ·  · группы: О-Исп-9-241
-END:VEVENT
-BEGIN:VEVENT
-UID:408b589bafcf3030eec8@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261221T122000
-DTEND;TZID=Europe/Moscow:20261221T135500
-SUMMARY:экз.Обеспечение качества функционир
- ования компьютерных систем
-LOCATION:К-501
-DESCRIPTION:3 пара · Орлова А.Ю. · группы: О-Исп-9-
- 241
-END:VEVENT
-BEGIN:VEVENT
-UID:cb2656c840fe10012821@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T101500
-DTEND;TZID=Europe/Moscow:20261222T115000
-SUMMARY:зач.Физическая культура
+DTSTART;TZID=Europe/Moscow:20270112T083000
+DTEND;TZID=Europe/Moscow:20270112T100500
+SUMMARY:Физическая культура (Лекция)
 LOCATION:СЗ
-DESCRIPTION:2 пара · Петров О.П. · группы: О-Исп-9-
+DESCRIPTION:1 пара · Петров О.П. · группы: О-Исп-9-
  241
 END:VEVENT
 BEGIN:VEVENT
-UID:5e21afe9a5dc90844c04@tis-rooms
+UID:e2da2ab3dbc6f228f89e@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T083000
-DTEND;TZID=Europe/Moscow:20261223T100500
-SUMMARY:экз.Внедрение и поддержка компьютер
- ных систем
-LOCATION:К-502
-DESCRIPTION:1 пара · Следский А.А. · группы: О-Ис
+DTSTART;TZID=Europe/Moscow:20270112T101500
+DTEND;TZID=Europe/Moscow:20270112T115000
+SUMMARY:Системное программирование (Лекция)
+LOCATION:К-406
+DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-И
+ сп-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:8bb1d4d8a46032fd7794@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T122000
+DTEND;TZID=Europe/Moscow:20270112T135500
+SUMMARY:Системное программирование (Практик
+ а)
+LOCATION:К-408
+DESCRIPTION:3 пара · Анкудинов К.А. · группы: О-И
+ сп-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:f16bf31f201049732ee4@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T101500
+DTEND;TZID=Europe/Moscow:20270113T115000
+SUMMARY:Разработка мобильных приложений (Ле
+ кция)
+LOCATION:К-406
+DESCRIPTION:2 пара · Следский А.А. · группы: О-Ис
  п-9-241
 END:VEVENT
 BEGIN:VEVENT
-UID:f189f9c852508c98642c@tis-rooms
+UID:f69b2102f093db46e09c@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261225T083000
-DTEND;TZID=Europe/Moscow:20261225T100500
-SUMMARY:экз."Экзамен по модулю ""Разработка\, 
- администрирование и защита баз данных"""
+DTSTART;TZID=Europe/Moscow:20270113T122000
+DTEND;TZID=Europe/Moscow:20270113T135500
+SUMMARY:Разработка мобильных приложений (Пр
+ актика)
+LOCATION:К-406
+DESCRIPTION:3 пара · Следский А.А. · группы: О-Ис
+ п-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:5a7ebabd6bfdc14f2a10@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T140500
+DTEND;TZID=Europe/Moscow:20270113T154000
+SUMMARY:Основы философии (Лекция)
+LOCATION:К-106
+DESCRIPTION:4 пара · Варавина А.В. · группы: О-Ис
+ п-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:3dc41f843e8009dc1b23@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T155000
+DTEND;TZID=Europe/Moscow:20270113T172500
+SUMMARY:Правовое обеспечение профессиональ
+ ной деятельности / Социальная адаптация 
+ и основы социально - пра (Лекция)
+LOCATION:К-106
+DESCRIPTION:5 пара · Варавина А.В. · группы: О-Ис
+ п-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:d987824cefe7c5584b9a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T101500
+DTEND;TZID=Europe/Moscow:20270114T115000
+SUMMARY:Системное программирование (Лекция)
+LOCATION:К-406
+DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-И
+ сп-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:4914624953430810271e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T122000
+DTEND;TZID=Europe/Moscow:20270114T135500
+SUMMARY:Разработка программных модулей (Лек
+ ция)
+LOCATION:К-406
+DESCRIPTION:3 пара · Баранова Т.М. · группы: О-Ис
+ п-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:69b7b3a03924872ab835@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T140500
+DTEND;TZID=Europe/Moscow:20270114T154000
+SUMMARY:Разработка программных модулей (Пра
+ ктика)
 LOCATION:К-408
-DESCRIPTION:1 пара · Архипов В.В.\, Следский А.А. 
- · группы: О-Исп-9-241
+DESCRIPTION:4 пара · Баранова Т.М. · группы: О-Ис
+ п-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:b8dd148511965c754994@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T155000
+DTEND;TZID=Europe/Moscow:20270114T172500
+SUMMARY:Поддержка и тестирование программны
+ х модулей (Лекция)
+LOCATION:К-408
+DESCRIPTION:5 пара · Баранова Т.М. · группы: О-Ис
+ п-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:0be1ce29660d61c75e96@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T101500
+DTEND;TZID=Europe/Moscow:20270115T115000
+SUMMARY:Разработка программных модулей (Лек
+ ция)
+LOCATION:К-406
+DESCRIPTION:2 пара · Баранова Т.М. · группы: О-Ис
+ п-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:157aa11dae3f46c3f5c9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T122000
+DTEND;TZID=Europe/Moscow:20270115T135500
+SUMMARY:Системное программирование (Практик
+ а)
+LOCATION:К-406
+DESCRIPTION:3 пара · Анкудинов К.А. · группы: О-И
+ сп-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:81a9376a89f9299a0bf9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T140500
+DTEND;TZID=Europe/Moscow:20270115T154000
+SUMMARY:Разработка программных модулей (Пра
+ ктика)
+LOCATION:К-406
+DESCRIPTION:4 пара · Баранова Т.М. · группы: О-Ис
+ п-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:fc034a27793c7f52d22a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T155000
+DTEND;TZID=Europe/Moscow:20270115T172500
+SUMMARY:Физическая культура (Практика)
+LOCATION:СЗ
+DESCRIPTION:5 пара · Петров О.П. · группы: О-Исп-9-
+ 241
 END:VEVENT
 END:VCALENDAR

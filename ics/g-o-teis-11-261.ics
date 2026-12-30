@@ -17,229 +17,189 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ebe4df5b964a6b9c732b@tis-rooms
+UID:f558a7186549fc619085@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T122000
-DTEND;TZID=Europe/Moscow:20261214T135500
-SUMMARY:История России (Лекция)
-LOCATION:К-308
-DESCRIPTION:3 пара · Варавина А.В. · группы: О-Тэ
+DTSTART;TZID=Europe/Moscow:20270112T083000
+DTEND;TZID=Europe/Moscow:20270112T100500
+SUMMARY:Основы бережливого производства (Ле
+ кция)
+LOCATION:К-217
+DESCRIPTION:1 пара · Ионова А.Ч. · группы: О-Тэис-
+ 11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:fd7689fee8548c0fe539@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T101500
+DTEND;TZID=Europe/Moscow:20270112T115000
+SUMMARY:Безопасность жизнедеятельности (Лек
+ ция)
+LOCATION:К-606
+DESCRIPTION:2 пара · Петров О.П. · группы: О-Тэис-
+ 11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:45b33d8a40f8dc1b5d64@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T122000
+DTEND;TZID=Europe/Moscow:20270112T135500
+SUMMARY:Математический аппарат в отрасли ин
+ формационных технологий (Практика)
+LOCATION:К-301
+DESCRIPTION:3 пара · Хачатурян Р.Е. · группы: О-Т
+ эис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:d7c8af65b8c4f0c3b109@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T140500
+DTEND;TZID=Europe/Moscow:20270112T154000
+SUMMARY:Проектирование информационных сист
+ ем (Лекция)
+LOCATION:К-406
+DESCRIPTION:4 пара · Сотников В.А. · группы: О-Тэ
  ис-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:b9a675f9fdae7f097175@tis-rooms
+UID:30affe31577157df6579@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T140500
-DTEND;TZID=Europe/Moscow:20261214T154000
-SUMMARY:Физическая культура (Практика)
-LOCATION:СЗ
-DESCRIPTION:4 пара · Петров О.П. · группы: О-Тэис-
- 11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:490d4a2fd16147d8e774@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261215T083000
-DTEND;TZID=Europe/Moscow:20261215T100500
-SUMMARY:Операционные системы и среды (Практи
- ка)
-LOCATION:К-406
-DESCRIPTION:1 пара · Анкудинов К.А. · группы: О-Т
- эис-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:720dce27e7e166f3bc01@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261215T101500
-DTEND;TZID=Europe/Moscow:20261215T115000
-SUMMARY:Основы алгоритмизации и программиро
- вания (Лекция)
-LOCATION:К-408
-DESCRIPTION:2 пара · Литвин Д.Б. · группы: О-Тэис-
- 11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:41e7fd3c6a28cb196410@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261215T122000
-DTEND;TZID=Europe/Moscow:20261215T135500
-SUMMARY:Физическая культура (Практика)
-LOCATION:СЗ
-DESCRIPTION:3 пара · Петров О.П. · группы: О-Тэис-
- 11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:6079d9140e90885ea59d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261215T140500
-DTEND;TZID=Europe/Moscow:20261215T154000
-SUMMARY:Базы данных (Практика)
-LOCATION:В-202
-DESCRIPTION:4 пара · Архипов В.В. · группы: О-Тэи
- с-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:c7776e77010973f1c963@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T101500
-DTEND;TZID=Europe/Moscow:20261216T115000
-SUMMARY:Деловая культура (Практика)
-LOCATION:К-106
-DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
+DTSTART;TZID=Europe/Moscow:20270113T083000
+DTEND;TZID=Europe/Moscow:20270113T100500
+SUMMARY:Иностранный язык в профессиональной
+  деятельности (Практика)
+LOCATION:К-301
+DESCRIPTION:1 пара · Дерепасова О.В. · группы: О-
  Тэис-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:741c1554b6d8dfd384ce@tis-rooms
+UID:d332c1bebc0cc946bb02@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T122000
-DTEND;TZID=Europe/Moscow:20261216T135500
-SUMMARY:Базы данных (Практика)
-LOCATION:В-202
-DESCRIPTION:3 пара · Архипов В.В. · группы: О-Тэи
- с-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:404330aa51529db60f03@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T083000
-DTEND;TZID=Europe/Moscow:20261217T100500
-SUMMARY:Операционные системы и среды (Лекция
- )
-LOCATION:К-406
-DESCRIPTION:1 пара · Анкудинов К.А. · группы: О-Т
- эис-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:4edde9124be011be7d87@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T101500
-DTEND;TZID=Europe/Moscow:20261217T115000
-SUMMARY:Архитектура аппаратных средств и ос
- новы сетевых технологий (Лекция)
-LOCATION:К-408
+DTSTART;TZID=Europe/Moscow:20270113T101500
+DTEND;TZID=Europe/Moscow:20270113T115000
+SUMMARY:Информационные технологии в професс
+ иональной деятельности (Практика)
+LOCATION:К-401
 DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-Т
  эис-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:d8e0180260b7af8f1037@tis-rooms
+UID:a7661755d9de120a6114@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T122000
-DTEND;TZID=Europe/Moscow:20261217T135500
-SUMMARY:Архитектура аппаратных средств и ос
- новы сетевых технологий (Практика)
-LOCATION:К-408
+DTSTART;TZID=Europe/Moscow:20270113T122000
+DTEND;TZID=Europe/Moscow:20270113T135500
+SUMMARY:Разработка информационных систем (П
+ рактика)
+LOCATION:К-401
 DESCRIPTION:3 пара · Анкудинов К.А. · группы: О-Т
  эис-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:377be1b8d0f0740443e6@tis-rooms
+UID:6065665635add78317aa@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T140500
-DTEND;TZID=Europe/Moscow:20261217T154000
-SUMMARY:зач.Физическая культура
-LOCATION:СЗ
-DESCRIPTION:4 пара · Петров О.П. · группы: О-Тэис-
- 11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:f243c5718df75f582a74@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261218T083000
-DTEND;TZID=Europe/Moscow:20261218T100500
-SUMMARY:Базы данных (Лекция)
-LOCATION:В-202
-DESCRIPTION:1 пара · Архипов В.В. · группы: О-Тэи
- с-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:7f1c36ca454e58be3425@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261218T101500
-DTEND;TZID=Europe/Moscow:20261218T115000
-SUMMARY:Базы данных (Практика)
-LOCATION:В-202
-DESCRIPTION:2 пара · Архипов В.В. · группы: О-Тэи
- с-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:7559c7686e107adfd33b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261221T083000
-DTEND;TZID=Europe/Moscow:20261221T100500
-SUMMARY:экз.Операционные системы и среды
-LOCATION:К-408
-DESCRIPTION:1 пара · Анкудинов К.А. · группы: О-Т
- эис-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:8b808816d6196e9e28ab@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T083000
-DTEND;TZID=Europe/Moscow:20261222T100500
-SUMMARY:зчО.Архитектура аппаратных средств 
- и основы сетевых технологий
-LOCATION:К-408
-DESCRIPTION:1 пара · Анкудинов К.А. · группы: О-Т
- эис-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:e7016d8b999b195a2a98@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T101500
-DTEND;TZID=Europe/Moscow:20261222T115000
-SUMMARY:зчО.Деловая культура
-LOCATION:К-106
-DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
- Тэис-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:24ad492b2593c41be956@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T083000
-DTEND;TZID=Europe/Moscow:20261223T100500
-SUMMARY:Базы данных (Практика)
-LOCATION:В-202
-DESCRIPTION:1 пара · Архипов В.В. · группы: О-Тэи
- с-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:d34259976015fc9f5eb9@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T101500
-DTEND;TZID=Europe/Moscow:20261223T115000
-SUMMARY:Базы данных (Практика)
-LOCATION:В-202
-DESCRIPTION:2 пара · Архипов В.В. · группы: О-Тэи
- с-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:d85ebd2d0015493fb871@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T122000
-DTEND;TZID=Europe/Moscow:20261223T135500
-SUMMARY:зчО.История России
-LOCATION:К-308
-DESCRIPTION:3 пара · Варавина А.В. · группы: О-Тэ
+DTSTART;TZID=Europe/Moscow:20270113T140500
+DTEND;TZID=Europe/Moscow:20270113T154000
+SUMMARY:Проектирование информационных сист
+ ем (Практика)
+LOCATION:К-401
+DESCRIPTION:4 пара · Сотников В.А. · группы: О-Тэ
  ис-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:87ce5293622a14e2522d@tis-rooms
+UID:f837c71246b99e41ddd5@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261224T101500
-DTEND;TZID=Europe/Moscow:20261224T115000
-SUMMARY:Базы данных (Лекция)
-LOCATION:В-202
-DESCRIPTION:2 пара · Архипов В.В. · группы: О-Тэи
- с-11-261
+DTSTART;TZID=Europe/Moscow:20270113T155000
+DTEND;TZID=Europe/Moscow:20270113T172500
+SUMMARY:Основы информационной безопасности 
+ (Практика)
+LOCATION:К-502
+DESCRIPTION:5 пара · Сотников В.А. · группы: О-Тэ
+ ис-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:5d1b4cec6f8dc4905a7f@tis-rooms
+UID:a84b63a71e2447a43b36@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261225T083000
-DTEND;TZID=Europe/Moscow:20261225T100500
-SUMMARY:экз.Базы данных
-LOCATION:В-202
-DESCRIPTION:1 пара · Архипов В.В. · группы: О-Тэи
- с-11-261
+DTSTART;TZID=Europe/Moscow:20270114T101500
+DTEND;TZID=Europe/Moscow:20270114T115000
+SUMMARY:Проектирование информационных сист
+ ем (Практика)
+LOCATION:К-401
+DESCRIPTION:2 пара · Сотников В.А. · группы: О-Тэ
+ ис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:fb2726e1b40e66fced9d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T122000
+DTEND;TZID=Europe/Moscow:20270114T135500
+SUMMARY:Основы информационной безопасности 
+ (Лекция)
+LOCATION:К-501
+DESCRIPTION:3 пара · Сотников В.А. · группы: О-Тэ
+ ис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:11c66bd1fdec993e159e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T140500
+DTEND;TZID=Europe/Moscow:20270114T154000
+SUMMARY:Основы бережливого производства (Пр
+ актика)
+LOCATION:К-210
+DESCRIPTION:4 пара · Ионова А.Ч. · группы: О-Тэис-
+ 11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:4cd3ca748949bf456bc4@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T155000
+DTEND;TZID=Europe/Moscow:20270114T172500
+SUMMARY:Основы бережливого производства (Пр
+ актика)
+LOCATION:К-210
+DESCRIPTION:5 пара · Ионова А.Ч. · группы: О-Тэис-
+ 11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:26d5d997c689a8e65eb0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T083000
+DTEND;TZID=Europe/Moscow:20270115T100500
+SUMMARY:Основы финансовой грамотности (Лекц
+ ия)
+LOCATION:К-106
+DESCRIPTION:1 пара · Дикова Т.В. · группы: О-Тэис-
+ 11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:7db118f4ee5cb59aca00@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T101500
+DTEND;TZID=Europe/Moscow:20270115T115000
+SUMMARY:Разработка информационных систем (Л
+ екция)
+LOCATION:К-401
+DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-Т
+ эис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:4e5af0716818c5f59c79@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T122000
+DTEND;TZID=Europe/Moscow:20270115T135500
+SUMMARY:Безопасность жизнедеятельности (Пра
+ ктика)
+LOCATION:К-606
+DESCRIPTION:3 пара · Петров О.П. · группы: О-Тэис-
+ 11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:e4d9c0b03212d72d40fe@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T140500
+DTEND;TZID=Europe/Moscow:20270115T154000
+SUMMARY:Физическая культура (Практика)
+LOCATION:СЗ
+DESCRIPTION:4 пара · Петров О.П. · группы: О-Тэис-
+ 11-261
 END:VEVENT
 END:VCALENDAR

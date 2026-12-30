@@ -50,17 +50,6 @@ LOCATION:К-408
 DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: ОЗ-Рт-231
 END:VEVENT
 BEGIN:VEVENT
-UID:149a6a49b43aa1e0590d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261215T101500
-DTEND;TZID=Europe/Moscow:20261215T115000
-SUMMARY:Основы алгоритмизации и программиро
- вания (Лекция)
-LOCATION:К-408
-DESCRIPTION:2 пара · Литвин Д.Б. · группы: О-Исп-9-
- 251\, О-Тэис-11-261
-END:VEVENT
-BEGIN:VEVENT
 UID:3be36df9b9cba03faeb2@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T122000
@@ -133,28 +122,6 @@ LOCATION:К-408
 DESCRIPTION:1 пара · Дюдюн Д.Е. · группы: О-Рт-241
 END:VEVENT
 BEGIN:VEVENT
-UID:786aff3be4ff63fa4344@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T101500
-DTEND;TZID=Europe/Moscow:20261217T115000
-SUMMARY:Архитектура аппаратных средств и ос
- новы сетевых технологий (Лекция)
-LOCATION:К-408
-DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-Т
- эис-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:9169a24896af59e0a771@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T122000
-DTEND;TZID=Europe/Moscow:20261217T135500
-SUMMARY:Архитектура аппаратных средств и ос
- новы сетевых технологий (Практика)
-LOCATION:К-408
-DESCRIPTION:3 пара · Анкудинов К.А. · группы: О-Т
- эис-11-261
-END:VEVENT
-BEGIN:VEVENT
 UID:f6bb61c362f0f00bf781@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261218T083000
@@ -175,37 +142,6 @@ LOCATION:К-408
 DESCRIPTION:2 пара · Дюдюн Д.Е. · группы: О-Рт-251
 END:VEVENT
 BEGIN:VEVENT
-UID:e4eaaf71bdb7f68f37bb@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261221T083000
-DTEND;TZID=Europe/Moscow:20261221T100500
-SUMMARY:экз.Операционные системы и среды
-LOCATION:К-408
-DESCRIPTION:1 пара · Анкудинов К.А. · группы: О-И
- сп-9-251\, О-Тэис-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:13fe132bfba2615401fd@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T083000
-DTEND;TZID=Europe/Moscow:20261222T100500
-SUMMARY:зчО.Архитектура аппаратных средств 
- и основы сетевых технологий
-LOCATION:К-408
-DESCRIPTION:1 пара · Анкудинов К.А. · группы: О-Т
- эис-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:7abbf726a0c770bfcc87@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T101500
-DTEND;TZID=Europe/Moscow:20261222T115000
-SUMMARY:Информатика (Лекция)
-LOCATION:К-408
-DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-О
- дл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
 UID:a1b257f4d35dabede5bd@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261224T101500
@@ -217,14 +153,99 @@ DESCRIPTION:2 пара · Орлова А.Ю. · группы: О-ИстТ-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:9fecd67441c15de8da6c@tis-rooms
+UID:dc9e8d04761e592692a4@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261225T083000
-DTEND;TZID=Europe/Moscow:20261225T100500
-SUMMARY:экз."Экзамен по модулю ""Разработка\, 
- администрирование и защита баз данных"""
+DTSTART;TZID=Europe/Moscow:20270112T122000
+DTEND;TZID=Europe/Moscow:20270112T135500
+SUMMARY:Системное программирование (Практик
+ а)
 LOCATION:К-408
-DESCRIPTION:1 пара · Архипов В.В.\, Следский А.А. 
- · группы: О-Исп-11-251\, О-Исп-9-241
+DESCRIPTION:3 пара · Анкудинов К.А. · группы: О-И
+ сп-11-251\, О-Исп-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:069f1510b92b14505967@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T122000
+DTEND;TZID=Europe/Moscow:20270113T135500
+SUMMARY:Математическое моделирование (Лаб.)
+LOCATION:К-408
+DESCRIPTION:3 пара · Сотников В.А. · группы: О-Ис
+ п-11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:b922f767a3c7c72084ad@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T083000
+DTEND;TZID=Europe/Moscow:20270114T100500
+SUMMARY:Инструментальные средства разработ
+ ки программного обеспечения (Лекция)
+LOCATION:К-408
+DESCRIPTION:1 пара · Баранова Т.М. · группы: О-Ис
+ п-11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:5a0c82e8afd6cd7eb00a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T101500
+DTEND;TZID=Europe/Moscow:20270114T115000
+SUMMARY:Инструментальные средства разработ
+ ки программного обеспечения (Лаб.)
+LOCATION:К-408
+DESCRIPTION:2 пара · Баранова Т.М. · группы: О-Ис
+ п-11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:e75c81d885348d0905cf@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T122000
+DTEND;TZID=Europe/Moscow:20270114T135500
+SUMMARY:Информатика (Лекция)
+LOCATION:К-408
+DESCRIPTION:3 пара · Анкудинов К.А. · группы: О-О
+ дл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:a650a239f91ee857275d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T140500
+DTEND;TZID=Europe/Moscow:20270114T154000
+SUMMARY:Разработка программных модулей (Пра
+ ктика)
+LOCATION:К-408
+DESCRIPTION:4 пара · Баранова Т.М. · группы: О-Ис
+ п-11-251\, О-Исп-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:a546e2f0483e74f8623d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T155000
+DTEND;TZID=Europe/Moscow:20270114T172500
+SUMMARY:Поддержка и тестирование программны
+ х модулей (Лекция)
+LOCATION:К-408
+DESCRIPTION:5 пара · Баранова Т.М. · группы: О-Ис
+ п-11-251\, О-Исп-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:bddeb52b274557d22225@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T122000
+DTEND;TZID=Europe/Moscow:20270115T135500
+SUMMARY:Инструментальные средства разработ
+ ки программного обеспечения (Лекция)
+LOCATION:К-408
+DESCRIPTION:3 пара · Баранова Т.М. · группы: О-Ис
+ п-11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:8ecf2c14b29fad8a9ffe@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T140500
+DTEND;TZID=Europe/Moscow:20270115T154000
+SUMMARY:Математическое моделирование (Лаб.)
+LOCATION:К-408
+DESCRIPTION:4 пара · Сотников В.А. · группы: О-Ис
+ п-11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
 END:VEVENT
 END:VCALENDAR

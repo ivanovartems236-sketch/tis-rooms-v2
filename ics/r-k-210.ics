@@ -249,4 +249,36 @@ LOCATION:К-210
 DESCRIPTION:4 пара · Зайченко И.А. · группы: ОЗ-М-
  252
 END:VEVENT
+BEGIN:VEVENT
+UID:e83119bb61fba6133f13@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T083000
+DTEND;TZID=Europe/Moscow:20270114T100500
+SUMMARY:Основы менеджмента (Лекция)
+LOCATION:К-210
+DESCRIPTION:1 пара · Шведова Н.Н. · группы: О-Дп-11
+ -261
+END:VEVENT
+BEGIN:VEVENT
+UID:ff8a111620a00c98d79e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T140500
+DTEND;TZID=Europe/Moscow:20270114T154000
+SUMMARY:Основы бережливого производства (Пр
+ актика)
+LOCATION:К-210
+DESCRIPTION:4 пара · Ионова А.Ч. · группы: О-Дп-11-2
+ 61\, О-Тэис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:2e3cec6f72a372d03fd0@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T155000
+DTEND;TZID=Europe/Moscow:20270114T172500
+SUMMARY:Основы бережливого производства (Пр
+ актика)
+LOCATION:К-210
+DESCRIPTION:5 пара · Ионова А.Ч. · группы: О-Дп-11-2
+ 61\, О-Тэис-11-261
+END:VEVENT
 END:VCALENDAR

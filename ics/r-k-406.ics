@@ -39,17 +39,6 @@ DESCRIPTION:3 пара · Шепеть И.П. · группы: О-ИстТ-
  241
 END:VEVENT
 BEGIN:VEVENT
-UID:ca40596590d94e61118f@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261215T083000
-DTEND;TZID=Europe/Moscow:20261215T100500
-SUMMARY:Операционные системы и среды (Практи
- ка)
-LOCATION:К-406
-DESCRIPTION:1 пара · Анкудинов К.А. · группы: О-И
- сп-9-251\, О-Тэис-11-261
-END:VEVENT
-BEGIN:VEVENT
 UID:fb76ef75f8bb2fc8b664@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261215T101500
@@ -94,16 +83,6 @@ DESCRIPTION:1 пара · Шепеть И.П. · группы: О-ИстТ-
  231
 END:VEVENT
 BEGIN:VEVENT
-UID:3ca758740cdb313b2cfd@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T101500
-DTEND;TZID=Europe/Moscow:20261216T115000
-SUMMARY:Информатика (Лекция)
-LOCATION:К-406
-DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-О
- дл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
-END:VEVENT
-BEGIN:VEVENT
 UID:d0c12f4064edfc042bad@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261216T122000
@@ -123,17 +102,6 @@ SUMMARY:Современные проблемы науки и произв
 LOCATION:К-406
 DESCRIPTION:5 пара · Черепов П.В. · группы: О-МИС
  Т-261
-END:VEVENT
-BEGIN:VEVENT
-UID:b7d03e05adfa6c5646b0@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T083000
-DTEND;TZID=Europe/Moscow:20261217T100500
-SUMMARY:Операционные системы и среды (Лекция
- )
-LOCATION:К-406
-DESCRIPTION:1 пара · Анкудинов К.А. · группы: О-И
- сп-9-251\, О-Тэис-11-261
 END:VEVENT
 BEGIN:VEVENT
 UID:066df42ff9ab8ee7f076@tis-rooms
@@ -198,18 +166,6 @@ DESCRIPTION:1 пара · Литвин Д.Б. · группы: О-ИксМ-
  251\, О-ИстТ-251\, О-Рт-251
 END:VEVENT
 BEGIN:VEVENT
-UID:c8f849205d319a739ed9@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T101500
-DTEND;TZID=Europe/Moscow:20261222T115000
-SUMMARY:Организация документооборота и доку
- ментирование управленческой деятельнос
- ти (Практика)
-LOCATION:К-406
-DESCRIPTION:2 пара · Аверченко С.В. · группы: О-Д
- п-11-261
-END:VEVENT
-BEGIN:VEVENT
 UID:074efc52d7488e517ca1@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261224T083000
@@ -262,6 +218,70 @@ DESCRIPTION:5 пара · Черепов П.В. · группы: З-Ист
  Т-261\, З-ИстТ-262
 END:VEVENT
 BEGIN:VEVENT
+UID:cfa1675dcd9e4fbec50d@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T083000
+DTEND;TZID=Europe/Moscow:20270112T100500
+SUMMARY:Информатика (Лекция)
+LOCATION:К-406
+DESCRIPTION:1 пара · Анкудинов К.А. · группы: О-О
+ дл-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:c093c9672e9cae8c6566@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T101500
+DTEND;TZID=Europe/Moscow:20270112T115000
+SUMMARY:Системное программирование (Лекция)
+LOCATION:К-406
+DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-И
+ сп-11-251\, О-Исп-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:38493b252165524f4744@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T122000
+DTEND;TZID=Europe/Moscow:20270112T135500
+SUMMARY:Математическое моделирование (Лекци
+ я)
+LOCATION:К-406
+DESCRIPTION:3 пара · Сотников В.А. · группы: О-Ис
+ п-11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:831abb470ed417cd5541@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T140500
+DTEND;TZID=Europe/Moscow:20270112T154000
+SUMMARY:Проектирование информационных сист
+ ем (Лекция)
+LOCATION:К-406
+DESCRIPTION:4 пара · Сотников В.А. · группы: О-Тэ
+ ис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:457f3eb8de7153ea578c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T101500
+DTEND;TZID=Europe/Moscow:20270113T115000
+SUMMARY:Разработка мобильных приложений (Ле
+ кция)
+LOCATION:К-406
+DESCRIPTION:2 пара · Следский А.А. · группы: О-Ис
+ п-11-251\, О-Исп-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:3816352d3a1d9087edf9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T122000
+DTEND;TZID=Europe/Moscow:20270113T135500
+SUMMARY:Разработка мобильных приложений (Пр
+ актика)
+LOCATION:К-406
+DESCRIPTION:3 пара · Следский А.А. · группы: О-Ис
+ п-11-251\, О-Исп-9-241
+END:VEVENT
+BEGIN:VEVENT
 UID:2aff45f92d47716f3e66@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20270114T083000
@@ -283,6 +303,16 @@ DESCRIPTION:2 пара · Черепов П.В. · группы: З-Ист
  Т-261\, З-ИстТ-262
 END:VEVENT
 BEGIN:VEVENT
+UID:9aa7fdc138b62a5e68f4@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T101500
+DTEND;TZID=Europe/Moscow:20270114T115000
+SUMMARY:Системное программирование (Лекция)
+LOCATION:К-406
+DESCRIPTION:2 пара · Анкудинов К.А. · группы: О-И
+ сп-11-251\, О-Исп-9-241
+END:VEVENT
+BEGIN:VEVENT
 UID:231b15f558453f57dc9e@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20270114T122000
@@ -292,5 +322,71 @@ SUMMARY:Основы проектной деятельности (Прак
 LOCATION:К-406
 DESCRIPTION:3 пара · Гончаров В.Н. / Черепов П.В. 
  · группы: З-ИстТ-261\, З-ИстТ-262
+END:VEVENT
+BEGIN:VEVENT
+UID:7c199af31b98f10ac7a6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T122000
+DTEND;TZID=Europe/Moscow:20270114T135500
+SUMMARY:Разработка программных модулей (Лек
+ ция)
+LOCATION:К-406
+DESCRIPTION:3 пара · Баранова Т.М. · группы: О-Ис
+ п-11-251\, О-Исп-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:535df0c028bbedeea4f2@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T140500
+DTEND;TZID=Europe/Moscow:20270114T154000
+SUMMARY:Математическое моделирование (Практ
+ ика)
+LOCATION:К-406
+DESCRIPTION:4 пара · Сотников В.А. · группы: О-Ис
+ п-11-241\, О-Исп-9-231\, ОЗ-Исп-11-231\, ОЗ-Исп-9-221
+END:VEVENT
+BEGIN:VEVENT
+UID:96cc5c1db775398be656@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T083000
+DTEND;TZID=Europe/Moscow:20270115T100500
+SUMMARY:Поддержка и тестирование программны
+ х модулей (Практика)
+LOCATION:К-406
+DESCRIPTION:1 пара · Баранова Т.М. · группы: О-Ис
+ п-11-251
+END:VEVENT
+BEGIN:VEVENT
+UID:c6b481ca4b85ea79b66e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T101500
+DTEND;TZID=Europe/Moscow:20270115T115000
+SUMMARY:Разработка программных модулей (Лек
+ ция)
+LOCATION:К-406
+DESCRIPTION:2 пара · Баранова Т.М. · группы: О-Ис
+ п-11-251\, О-Исп-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:4330dd928cf0528432cb@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T122000
+DTEND;TZID=Europe/Moscow:20270115T135500
+SUMMARY:Системное программирование (Практик
+ а)
+LOCATION:К-406
+DESCRIPTION:3 пара · Анкудинов К.А. · группы: О-И
+ сп-11-251\, О-Исп-9-241
+END:VEVENT
+BEGIN:VEVENT
+UID:e0a59004379da542ed12@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T140500
+DTEND;TZID=Europe/Moscow:20270115T154000
+SUMMARY:Разработка программных модулей (Пра
+ ктика)
+LOCATION:К-406
+DESCRIPTION:4 пара · Баранова Т.М. · группы: О-Ис
+ п-11-251\, О-Исп-9-241
 END:VEVENT
 END:VCALENDAR

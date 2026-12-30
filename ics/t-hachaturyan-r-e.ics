@@ -17,17 +17,6 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2e573880bb190dad7d5d@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T083000
-DTEND;TZID=Europe/Moscow:20261216T100500
-SUMMARY:Дискретная математика с элементами 
- математической логики (Лекция)
-LOCATION:К-301
-DESCRIPTION:1 пара · Хачатурян Р.Е. · группы: О-И
- сп-9-251
-END:VEVENT
-BEGIN:VEVENT
 UID:0a9609c3322b79a18299@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261216T101500
@@ -38,16 +27,6 @@ DESCRIPTION:2 пара · Хачатурян Р.Е. · группы: О-И
  ксМ-261\, О-ИстТ-261\, О-Ки-261\, О-Рт-261\, О-Ст-261\, 
  О-Тб-261\, О-Тм-261\, ОЗ-ИстТ-261\, ОЗ-Ки-261\, ОЗ-М-26
  1\, ОЗ-М-262
-END:VEVENT
-BEGIN:VEVENT
-UID:24545caf1291a407e53a@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T122000
-DTEND;TZID=Europe/Moscow:20261216T135500
-SUMMARY:Элементы высшей математики (Лекция)
-LOCATION:К-306
-DESCRIPTION:3 пара · Хачатурян Р.Е. · группы: О-И
- сп-9-251
 END:VEVENT
 BEGIN:VEVENT
 UID:2022eaae5d401e7fd866@tis-rooms
@@ -74,28 +53,6 @@ DESCRIPTION:2 пара · Хачатурян Р.Е. · группы: О-И
  1\, ОЗ-М-262
 END:VEVENT
 BEGIN:VEVENT
-UID:9e4613c51a77214a1ca5@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261224T083000
-DTEND;TZID=Europe/Moscow:20261224T100500
-SUMMARY:Дискретная математика с элементами 
- математической логики (Лекция)
-LOCATION:К-301
-DESCRIPTION:1 пара · Хачатурян Р.Е. · группы: О-И
- сп-9-251
-END:VEVENT
-BEGIN:VEVENT
-UID:c8aea3ae4025ded4685a@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261224T101500
-DTEND;TZID=Europe/Moscow:20261224T115000
-SUMMARY:зчО.Дискретная математика с элемент
- ами математической логики
-LOCATION:К-301
-DESCRIPTION:2 пара · Хачатурян Р.Е. · группы: О-И
- сп-9-251
-END:VEVENT
-BEGIN:VEVENT
 UID:ba443efebf5469dd9b09@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20270112T122000
@@ -108,5 +65,36 @@ DESCRIPTION:3 пара · Хачатурян Р.Е. · группы: З-И
  \, З-Ст-261\, З-Ст-262\, З-Сэ-261\, З-Сэ-262\, З-Т-261\, З-
  Т-262\, З-Тб-261\, З-Тб-262\, З-Ти-261\, З-Тм-261\, З-Тм-2
  62
+END:VEVENT
+BEGIN:VEVENT
+UID:6613f11e59b31ccd0fb9@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T122000
+DTEND;TZID=Europe/Moscow:20270112T135500
+SUMMARY:Математический аппарат в отрасли ин
+ формационных технологий (Практика)
+LOCATION:К-301
+DESCRIPTION:3 пара · Хачатурян Р.Е. · группы: О-Т
+ эис-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:50fc26b6249c332fa506@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T083000
+DTEND;TZID=Europe/Moscow:20270114T100500
+SUMMARY:Численные методы (Лекция)
+LOCATION:К-301
+DESCRIPTION:1 пара · Хачатурян Р.Е. · группы: О-И
+ сп-9-251
+END:VEVENT
+BEGIN:VEVENT
+UID:5d16dd78969fdd489a2e@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270114T101500
+DTEND;TZID=Europe/Moscow:20270114T115000
+SUMMARY:Элементы высшей математики (Лекция)
+LOCATION:К-301
+DESCRIPTION:2 пара · Хачатурян Р.Е. · группы: О-И
+ сп-9-251
 END:VEVENT
 END:VCALENDAR

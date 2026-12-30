@@ -17,203 +17,201 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dac885c60d06382d2d7a@tis-rooms
+UID:c10866782ee0f1eb99af@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T083000
-DTEND;TZID=Europe/Moscow:20261214T100500
-SUMMARY:Организация документооборота и доку
- ментирование управленческой деятельнос
- ти (Лекция)
-LOCATION:К-107
-DESCRIPTION:1 пара · Аверченко С.В. · группы: О-Д
+DTSTART;TZID=Europe/Moscow:20270112T083000
+DTEND;TZID=Europe/Moscow:20270112T100500
+SUMMARY:Основы бережливого производства (Ле
+ кция)
+LOCATION:К-217
+DESCRIPTION:1 пара · Ионова А.Ч. · группы: О-Дп-11-2
+ 61
+END:VEVENT
+BEGIN:VEVENT
+UID:ce5bb613cf14fdb785c3@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T101500
+DTEND;TZID=Europe/Moscow:20270112T115000
+SUMMARY:Информационно - коммуникационные те
+ хнологии в делопроизводстве (Лекция)
+LOCATION:К-106
+DESCRIPTION:2 пара · Аверченко С.В. · группы: О-Д
  п-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:61695e29961cebf0d6f8@tis-rooms
+UID:4963b0aff99c34bcd55d@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T101500
-DTEND;TZID=Europe/Moscow:20261214T115000
+DTSTART;TZID=Europe/Moscow:20270112T122000
+DTEND;TZID=Europe/Moscow:20270112T135500
+SUMMARY:Основы менеджмента (Лекция)
+LOCATION:К-217
+DESCRIPTION:3 пара · Шведова Н.Н. · группы: О-Дп-11
+ -261
+END:VEVENT
+BEGIN:VEVENT
+UID:4e61813d8abfd8f50342@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T140500
+DTEND;TZID=Europe/Moscow:20270112T154000
+SUMMARY:Основы менеджмента (Практика)
+LOCATION:К-217
+DESCRIPTION:4 пара · Шведова Н.Н. · группы: О-Дп-11
+ -261
+END:VEVENT
+BEGIN:VEVENT
+UID:805c71a075a6d7372aab@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270112T155000
+DTEND;TZID=Europe/Moscow:20270112T172500
+SUMMARY:Информационно - коммуникационные те
+ хнологии в делопроизводстве (Практика)
+LOCATION:К-106
+DESCRIPTION:5 пара · Аверченко С.В. · группы: О-Д
+ п-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:fd1ca43e3dc5d7ae25b6@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T083000
+DTEND;TZID=Europe/Moscow:20270113T100500
 SUMMARY:Иностранный язык в профессиональной
   деятельности (Практика)
 LOCATION:К-301
-DESCRIPTION:2 пара · Дерепасова О.В. · группы: О-
+DESCRIPTION:1 пара · Дерепасова О.В. · группы: О-
  Дп-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:1cdb00f4dea9b460de66@tis-rooms
+UID:028b449d4ef241c898fd@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T122000
-DTEND;TZID=Europe/Moscow:20261214T135500
-SUMMARY:История России (Лекция)
-LOCATION:К-308
-DESCRIPTION:3 пара · Варавина А.В. · группы: О-Дп-
- 11-261
+DTSTART;TZID=Europe/Moscow:20270113T101500
+DTEND;TZID=Europe/Moscow:20270113T115000
+SUMMARY:Систематизация и организация операт
+ ивного хранения документов и подготовка
+  дел для передачи в архи (Лекция)
+LOCATION:К-106
+DESCRIPTION:2 пара · Аверченко С.В. · группы: О-Д
+ п-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:a64deadc7ec0c19d14e9@tis-rooms
+UID:7118e5bc2f3fc7ac231a@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T140500
-DTEND;TZID=Europe/Moscow:20261214T154000
-SUMMARY:Архивное дело (Практика)
+DTSTART;TZID=Europe/Moscow:20270113T122000
+DTEND;TZID=Europe/Moscow:20270113T135500
+SUMMARY:Систематизация и организация операт
+ ивного хранения документов и подготовка
+  дел для передачи в арх (Практика)
+LOCATION:К-106
+DESCRIPTION:3 пара · Аверченко С.В. · группы: О-Д
+ п-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:2a157d379408e3a629d2@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T140500
+DTEND;TZID=Europe/Moscow:20270113T154000
+SUMMARY:Информационно - коммуникационные те
+ хнологии в делопроизводстве (Практика)
 LOCATION:К-107
 DESCRIPTION:4 пара · Аверченко С.В. · группы: О-Д
  п-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:be98dab87d8bcf281eb3@tis-rooms
+UID:79b7ed00556cdd54f5f4@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261215T083000
-DTEND;TZID=Europe/Moscow:20261215T100500
-SUMMARY:экз.Основы редактирования документо
- в
-LOCATION:К-106
-DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
- Дп-11-261
+DTSTART;TZID=Europe/Moscow:20270114T083000
+DTEND;TZID=Europe/Moscow:20270114T100500
+SUMMARY:Основы менеджмента (Лекция)
+LOCATION:К-210
+DESCRIPTION:1 пара · Шведова Н.Н. · группы: О-Дп-11
+ -261
 END:VEVENT
 BEGIN:VEVENT
-UID:d3ef2aeddf835f370373@tis-rooms
+UID:a23a46b76d2b066e354a@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T083000
-DTEND;TZID=Europe/Moscow:20261216T100500
-SUMMARY:Организация документооборота и доку
- ментирование управленческой деятельнос
- ти (Практика)
-LOCATION:К-502
-DESCRIPTION:1 пара · Аверченко С.В. · группы: О-Д
+DTSTART;TZID=Europe/Moscow:20270114T101500
+DTEND;TZID=Europe/Moscow:20270114T115000
+SUMMARY:Информационно - коммуникационные те
+ хнологии в делопроизводстве (Лекция)
+LOCATION:К-106
+DESCRIPTION:2 пара · Аверченко С.В. · группы: О-Д
  п-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:084a6eef1566728cfb71@tis-rooms
+UID:9e103ef6c381d1f4fa9a@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T101500
-DTEND;TZID=Europe/Moscow:20261216T115000
-SUMMARY:Деловая культура (Практика)
-LOCATION:К-106
-DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
- Дп-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:654f68cf97ff87bbc7ac@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T122000
-DTEND;TZID=Europe/Moscow:20261216T135500
-SUMMARY:Основы делопроизводства (Лекция)
+DTSTART;TZID=Europe/Moscow:20270114T122000
+DTEND;TZID=Europe/Moscow:20270114T135500
+SUMMARY:Систематизация и организация операт
+ ивного хранения документов и подготовка
+  дел для передачи в архи (Лекция)
 LOCATION:К-106
 DESCRIPTION:3 пара · Аверченко С.В. · группы: О-Д
  п-11-261
 END:VEVENT
 BEGIN:VEVENT
-UID:390e9cbf2f38f2485114@tis-rooms
+UID:c2afcecb96be37bbf81a@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T083000
-DTEND;TZID=Europe/Moscow:20261217T100500
-SUMMARY:Основы делопроизводства (Практика)
-LOCATION:К-106
-DESCRIPTION:1 пара · Аверченко С.В. · группы: О-Д
- п-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:192efcf92d9c1563c924@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T101500
-DTEND;TZID=Europe/Moscow:20261217T115000
-SUMMARY:Организация документооборота и доку
- ментирование управленческой деятельнос
- ти (Практика)
-LOCATION:К-401
-DESCRIPTION:2 пара · Аверченко С.В. · группы: О-Д
- п-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:dee3cbe7874443fee202@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T122000
-DTEND;TZID=Europe/Moscow:20261217T135500
-SUMMARY:Основы делопроизводства (Практика)
-LOCATION:К-106
-DESCRIPTION:3 пара · Аверченко С.В. · группы: О-Д
- п-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:c7726afb4ff667ebb1dd@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261217T140500
-DTEND;TZID=Europe/Moscow:20261217T154000
-SUMMARY:Физическая культура (Практика)
-LOCATION:
-DESCRIPTION:4 пара · Петров О.П. С / З · группы: О-
- Дп-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:98a52f18aab81e0aac33@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261218T083000
-DTEND;TZID=Europe/Moscow:20261218T100500
-SUMMARY:экз.Архивное дело
-LOCATION:К-106
-DESCRIPTION:1 пара · Аверченко С.В. · группы: О-Д
- п-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:125d433f8ff639843ddb@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261221T083000
-DTEND;TZID=Europe/Moscow:20261221T100500
-SUMMARY:экз.Основы делопроизводства
-LOCATION:К-107
-DESCRIPTION:1 пара · Аверченко С.В. · группы: О-Д
- п-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:563a6b7c8c71a5e9798c@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261222T101500
-DTEND;TZID=Europe/Moscow:20261222T115000
-SUMMARY:Организация документооборота и доку
- ментирование управленческой деятельнос
- ти (Практика)
-LOCATION:К-406
-DESCRIPTION:2 пара · Аверченко С.В. · группы: О-Д
- п-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:aa0e827f06d90a07fcbc@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T101500
-DTEND;TZID=Europe/Moscow:20261223T115000
-SUMMARY:Деловая культура (Практика)
-LOCATION:К-301
-DESCRIPTION:2 пара · Красникова А.Р. · группы: О-
- Дп-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:244b66d1c85953af6bc1@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T122000
-DTEND;TZID=Europe/Moscow:20261223T135500
-SUMMARY:зчО.История России
-LOCATION:К-308
-DESCRIPTION:3 пара · Варавина А.В. · группы: О-Дп-
- 11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:877f75642bbf3c01ffd1@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261224T101500
-DTEND;TZID=Europe/Moscow:20261224T115000
-SUMMARY:зчО.Безопасность жизнедеятельности
-LOCATION:К-606
-DESCRIPTION:2 пара · Петров О.П. · группы: О-Дп-11-2
+DTSTART;TZID=Europe/Moscow:20270114T140500
+DTEND;TZID=Europe/Moscow:20270114T154000
+SUMMARY:Основы бережливого производства (Пр
+ актика)
+LOCATION:К-210
+DESCRIPTION:4 пара · Ионова А.Ч. · группы: О-Дп-11-2
  61
 END:VEVENT
 BEGIN:VEVENT
-UID:10fba94ae65973b9a086@tis-rooms
+UID:9f9b95258e2bc275aacd@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261225T083000
-DTEND;TZID=Europe/Moscow:20261225T100500
-SUMMARY:экз.Деловая культура
+DTSTART;TZID=Europe/Moscow:20270114T155000
+DTEND;TZID=Europe/Moscow:20270114T172500
+SUMMARY:Основы бережливого производства (Пр
+ актика)
+LOCATION:К-210
+DESCRIPTION:5 пара · Ионова А.Ч. · группы: О-Дп-11-2
+ 61
+END:VEVENT
+BEGIN:VEVENT
+UID:0d78956aefa132542582@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T083000
+DTEND;TZID=Europe/Moscow:20270115T100500
+SUMMARY:Основы финансовой грамотности (Лекц
+ ия)
 LOCATION:К-106
-DESCRIPTION:1 пара · Красникова А.Р. · группы: О-
- Дп-11-261
+DESCRIPTION:1 пара · Дикова Т.В. · группы: О-Дп-11-2
+ 61
+END:VEVENT
+BEGIN:VEVENT
+UID:94e176347413e368e36a@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T101500
+DTEND;TZID=Europe/Moscow:20270115T115000
+SUMMARY:Информационно - коммуникационные те
+ хнологии в делопроизводстве (Лекция)
+LOCATION:К-107
+DESCRIPTION:2 пара · Аверченко С.В. · группы: О-Д
+ п-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:bdb8b0ce1058880ca616@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T122000
+DTEND;TZID=Europe/Moscow:20270115T135500
+SUMMARY:Систематизация и организация операт
+ ивного хранения документов и подготовка
+  дел для передачи в арх (Практика)
+LOCATION:К-107
+DESCRIPTION:3 пара · Аверченко С.В. · группы: О-Д
+ п-11-261
+END:VEVENT
+BEGIN:VEVENT
+UID:64b1718667ea81210847@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270115T140500
+DTEND;TZID=Europe/Moscow:20270115T154000
+SUMMARY:Физическая культура (Практика)
+LOCATION:СЗ
+DESCRIPTION:4 пара · Петров О.П. · группы: О-Дп-11-2
+ 61
 END:VEVENT
 END:VCALENDAR

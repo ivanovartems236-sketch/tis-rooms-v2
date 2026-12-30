@@ -46,18 +46,6 @@ DESCRIPTION:4 пара · Левшенков В.Н. · группы: О-И
  ксМ-261\, О-Рт-261
 END:VEVENT
 BEGIN:VEVENT
-UID:6f4ce859650da92d26a5@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261216T083000
-DTEND;TZID=Europe/Moscow:20261216T100500
-SUMMARY:Организация документооборота и доку
- ментирование управленческой деятельнос
- ти (Практика)
-LOCATION:К-502
-DESCRIPTION:1 пара · Аверченко С.В. · группы: О-Д
- п-11-261
-END:VEVENT
-BEGIN:VEVENT
 UID:ae196a008775b113876c@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261216T101500
@@ -174,17 +162,6 @@ DESCRIPTION:2 пара · Следский А.А. · группы: О-Ис
  тТ-231
 END:VEVENT
 BEGIN:VEVENT
-UID:b29f84f22f347a18492e@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261221T122000
-DTEND;TZID=Europe/Moscow:20261221T135500
-SUMMARY:экз.Обеспечение качества функционир
- ования компьютерных систем
-LOCATION:К-502
-DESCRIPTION:3 пара · Орлова А.Ю. · группы: О-Исп-11
- -251
-END:VEVENT
-BEGIN:VEVENT
 UID:1be20bf1cae8402311b5@tis-rooms
 DTSTAMP:20260901T000000Z
 DTSTART;TZID=Europe/Moscow:20261222T101500
@@ -215,17 +192,6 @@ SUMMARY:зач.Геоинформационные системы
 LOCATION:К-502
 DESCRIPTION:4 пара · Литвин Д.Б. · группы: О-ИстТ-
  231
-END:VEVENT
-BEGIN:VEVENT
-UID:fd38fd444a7b42295596@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T083000
-DTEND;TZID=Europe/Moscow:20261223T100500
-SUMMARY:экз.Внедрение и поддержка компьютер
- ных систем
-LOCATION:К-502
-DESCRIPTION:1 пара · Следский А.А. · группы: О-Ис
- п-11-251\, О-Исп-9-241
 END:VEVENT
 BEGIN:VEVENT
 UID:976918c7f2c747389944@tis-rooms
@@ -269,14 +235,15 @@ DESCRIPTION:3 пара · Черепов П.В. · группы: О-Ист
  Т-261\, ОЗ-ИстТ-261
 END:VEVENT
 BEGIN:VEVENT
-UID:f9412951faeda78a6d5e@tis-rooms
+UID:75b52b490dc0758aebcc@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261225T083000
-DTEND;TZID=Europe/Moscow:20261225T100500
-SUMMARY:экз.Информационные технологии
+DTSTART;TZID=Europe/Moscow:20270113T155000
+DTEND;TZID=Europe/Moscow:20270113T172500
+SUMMARY:Основы информационной безопасности 
+ (Практика)
 LOCATION:К-502
-DESCRIPTION:1 пара · Черепов П.В. · группы: О-Исп-
- 9-251
+DESCRIPTION:5 пара · Сотников В.А. · группы: О-Тэ
+ ис-11-261
 END:VEVENT
 BEGIN:VEVENT
 UID:4a49b059000da11c231b@tis-rooms

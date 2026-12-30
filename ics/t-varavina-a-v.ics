@@ -17,43 +17,55 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0330f5ba166f4a5da993@tis-rooms
+UID:0ece889c482d43c2a10d@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T101500
-DTEND;TZID=Europe/Moscow:20261214T115000
-SUMMARY:История (Практика)
-LOCATION:К-106
-DESCRIPTION:2 пара · Варавина А.В. · группы: О-Ис
- п-9-251
-END:VEVENT
-BEGIN:VEVENT
-UID:d47eb788f2e2ca588f6b@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T122000
-DTEND;TZID=Europe/Moscow:20261214T135500
-SUMMARY:История России (Лекция)
-LOCATION:К-308
-DESCRIPTION:3 пара · Варавина А.В. · группы: О-Дп-
- 11-261\, О-Тэис-11-261
-END:VEVENT
-BEGIN:VEVENT
-UID:5e8b2d8f6574fb882438@tis-rooms
-DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261214T140500
-DTEND;TZID=Europe/Moscow:20261214T154000
+DTSTART;TZID=Europe/Moscow:20270113T083000
+DTEND;TZID=Europe/Moscow:20270113T100500
 SUMMARY:История (Лекция)
+LOCATION:К-308
+DESCRIPTION:1 пара · Варавина А.В. · группы: О-Од
+ л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:9ca6930e9f91f11042c8@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T101500
+DTEND;TZID=Europe/Moscow:20270113T115000
+SUMMARY:История (Лекция)
+LOCATION:К-308
+DESCRIPTION:2 пара · Варавина А.В. · группы: О-Од
+ л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:721c35347520793a8761@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T122000
+DTEND;TZID=Europe/Moscow:20270113T135500
+SUMMARY:Обществознание (Лекция)
+LOCATION:К-308
+DESCRIPTION:3 пара · Варавина А.В. · группы: О-Од
+ л-9-261\, О-Тэис-9-261\, О-Эбу-9-261
+END:VEVENT
+BEGIN:VEVENT
+UID:cb97bbb8ed3609959e7c@tis-rooms
+DTSTAMP:20260901T000000Z
+DTSTART;TZID=Europe/Moscow:20270113T140500
+DTEND;TZID=Europe/Moscow:20270113T154000
+SUMMARY:Основы философии (Лекция)
 LOCATION:К-106
 DESCRIPTION:4 пара · Варавина А.В. · группы: О-Ис
- п-9-251
+ п-11-251\, О-Исп-9-241
 END:VEVENT
 BEGIN:VEVENT
-UID:235e267560fa5e2dd2d8@tis-rooms
+UID:4bfde7290c64cccb726a@tis-rooms
 DTSTAMP:20260901T000000Z
-DTSTART;TZID=Europe/Moscow:20261223T122000
-DTEND;TZID=Europe/Moscow:20261223T135500
-SUMMARY:зчО.История России
-LOCATION:К-308
-DESCRIPTION:3 пара · Варавина А.В. · группы: О-Дп-
- 11-261\, О-Тэис-11-261
+DTSTART;TZID=Europe/Moscow:20270113T155000
+DTEND;TZID=Europe/Moscow:20270113T172500
+SUMMARY:Правовое обеспечение профессиональ
+ ной деятельности / Социальная адаптация 
+ и основы социально - пра (Лекция)
+LOCATION:К-106
+DESCRIPTION:5 пара · Варавина А.В. · группы: О-Ис
+ п-11-251\, О-Исп-9-241
 END:VEVENT
 END:VCALENDAR
